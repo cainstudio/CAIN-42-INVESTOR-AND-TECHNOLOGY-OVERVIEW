@@ -49,7 +49,7 @@ On the hosted service, blocking is **off by default**: CAIN decides and records,
 
 ## The three largest gaps
 From a platform inspection on 17 December 2026:
-1. **No common system.** Each engine has its own task format, operations and memory. A common core is in development.
+1. **No common system.** Each engine has its own task format, operations and memory. A [common core](https://github.com/cainstudio/cain42-common-core) now joins them for four kinds of outside puzzle. One engine solves 90 of 685 development tasks from five outside benchmarks; its two parts alone solve 78 and 77. These are development tasks; the final test has not run. Shared memory has shown no gain so far.
 2. **Very little outside evaluation.** Without a language model, CAIN's own engine solved 10 of 400 ARC-AGI-1 and 0 of 120 ARC-AGI-2 public evaluation tasks.
 3. **No transfer between real domains.** No matched test shows something learned in one real domain helping in another.
 
