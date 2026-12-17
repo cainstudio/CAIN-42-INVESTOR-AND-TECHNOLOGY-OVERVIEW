@@ -5,6 +5,7 @@ heads = lambda p: {slug(h) for h in re.findall(r"^#+ (.+)$", re.sub(r"```.*?```"
 bad, web = [], {}
 for p in glob.glob("*.md"):
     for l in re.findall(r"\]\(([^)\s]+)\)", open(p).read()):
+        if l.startswith("mailto:"): continue
         if l.startswith("http"): web.setdefault(l.split("#")[0], p); continue
         f, _, a = l.partition("#"); f = f or p
         if not os.path.exists(f) or (a and a not in heads(f)): bad.append(f"{p}: {l}")
