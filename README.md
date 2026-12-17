@@ -1,0 +1,107 @@
+# CAIN-42
+## Building the Infrastructure for General Intelligence
+**An AGI research and development platform by FIRME AI CORPORATION.** It develops and tests methods that learn, invent and pass on what they find, and it publishes proof that others can check.
+
+> **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED.** CAIN-42 is pursuing general intelligence. It has not achieved it. RSI means recursive self-improvement.
+
+| In 30 seconds | |
+|---|---|
+| **What is it?** | One platform for building intelligent systems, testing whether they really improved, and controlling what they may do |
+| **What is the problem?** | AI teams often cannot tell a real improvement from more compute or luck, or prove what their agents were allowed to do |
+| **What makes it different?** | Every claim is tested against a fair rival, with the pass mark set first. Failures are published too |
+| **What exists today?** | Working research engines, public experiments, a live decision service, and checkers anyone can run |
+| **Where is it going?** | One system that beats its separate parts on unfamiliar problems, inside a platform that teams pay for |
+| **How does it make money?** | Studio subscriptions, MCPGate licences and assessments. [Business case](BUSINESS_CASE.md) |
+
+**[Run it yourself](DEMOS.md) · [Evidence](#what-the-evidence-shows) · [Next 12 months](MILESTONES.md) · [Business case](BUSINESS_CASE.md) · [Architecture](ARCHITECTURE.md) · [Audit](AUDIT.md)**
+
+## WHAT EXISTS TODAY
+| Working now | See it |
+|---|---|
+| **A live service that allows or blocks an agent's action** | [One command](DEMOS.md#1-ask-the-live-decision-service) |
+| **The whole loop in miniature:** search, learn, invent, inherit, transfer, with permits and records | [Demo and 24-seed study](https://github.com/cainstudio/cain42-unified-loop-demo) |
+| **Engines that pass knowledge to later generations** and repay the cost while their world stays the same | [CIE-1, v1.0.0](https://github.com/cainstudio/cain42-cie-1-inheritance-study/releases/tag/v1.0.0) |
+| **A local lab for fair experiments:** freeze a plan, run rivals on equal terms, export proof | [CAIN Studio Lab preview](https://github.com/cainstudio/cain-studio-lab) |
+| **Signed records of blocked and allowed tool calls** | [MCPGate evidence](https://github.com/cainstudio/cain-42-mcpgate) |
+| **A public research record**, including failures and corrections | [Research headquarters](https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14) |
+
+**Not built yet:** one integrated system tested on outside tasks, and the hosted Studio workspace for experiments.
+
+## WHAT MAKES CAIN-42 DIFFERENT
+```mermaid
+flowchart LR
+  G["Intelligence research"] --> I["Find and invent"] --> T["Fair test at equal compute"]
+  T -->|passes| H["Inherit"] --> G
+  T -->|fails| F["Publish the failure"] --> G
+  P["Permits: CAIN decides, MCPGate enforces"] -.-> I
+  T --> E["Evidence anyone can check"]
+```
+1. **Improvement has to survive a fair rival.** A higher score bought with more compute does not count.
+2. **Knowledge is inherited, and the inheritance is tested,** including when it does harm.
+3. **The improver itself is on trial.** We ask whether a system gets better at improving, not only better at tasks.
+4. **Action needs permission, and leaves a record.** Agent proposes → CAIN decides → MCPGate enforces → system executes → evidence remembers.
+5. **You do not have to trust us.** Plans, raw data and checkers are public.
+
+Each part exists elsewhere. The bet is on joining them, and so far **joining them has not been shown to beat the best single part.**
+
+## WHAT THE EVIDENCE SHOWS
+| Question | Answer today | Evidence |
+|---|---|---|
+| Does it learn from its own work? | **Yes, where tasks share structure:** 9 to 14 more solved per 100 | [ONJOB-1](https://github.com/cainstudio/cain42-onjob-1-learning-study) |
+| Does inherited knowledge help? | **Yes, in a stable world:** +12.9 points. It fades or harms when the world changes | [CIE-1](https://github.com/cainstudio/cain42-cie-1-inheritance-study) |
+| Does knowledge carry to another domain? | **In one small demo, by design:** +26.0 points. Not shown between real domains | [Unified loop](https://github.com/cainstudio/cain42-unified-loop-demo) |
+| Does the whole beat its parts? | **No:** +0.7 points in the demo, pass mark 3 | [Unified loop](https://github.com/cainstudio/cain42-unified-loop-demo) |
+| Does the improver improve itself? | **Not shown.** A matched test is running, and early signs point to no. Three outside systems report positive results | [IMPROVER-1](https://github.com/cainstudio/cain42-improver-1-self-improvement-test), [comparison](https://github.com/cainstudio/cain42-project-genesis-omega/blob/main/competitors/COMPETITOR_INTELLIGENCE_REPORT.md) |
+| Is it general? | **No:** 10 of 400 ARC-AGI-1 and 0 of 120 ARC-AGI-2 puzzles, without a language model | [Capability ledger](https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/blob/main/evolution/capabilities/README.md) |
+| Does CAIN add to a strong language model? | **Not shown:** 0 and 1 extra of 164 coding tasks | [Capability ledger](https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/blob/main/evolution/capabilities/README.md) |
+| Does the gate hold? | **Against our own attacks:** 12 of 12 blocked. No outside test | [MCPGate](https://github.com/cainstudio/cain-42-mcpgate) |
+
+Most results come from puzzles we made. [Every claim with the evidence against it](https://github.com/cainstudio/cainstudio/blob/main/CLAIMS.md).
+
+**Checked by people outside:** [Amanda](https://github.com/cainstudio/cain-42-external-review-ledger) signed a paid offline review of published files (165 checks, 100 repositories). [Darla Brown](https://zenodo.org/records/25246277) signed a reproduction of one older engine, KSR-81R (run output not public yet). Neither covers the newer studies above, which are internal.
+
+## THE NEXT 12 MONTHS
+**Goals, not results.** [Baselines, tests and finish lines](MILESTONES.md).
+
+| Milestone | Today | Goal |
+|---|---|---|
+| 1. One system beats its parts | Not met | At least 3 points on outside tasks, equal compute |
+| 2. Unfamiliar tasks | 10 of 400, 0 of 120 | Beats fair baselines in 3 outside fields, and adds 5 points to a strong model |
+| 3. Improver improves itself | Test running | Passes in two different studies |
+| 4. Outside reruns | One, of an older engine | Three, of recent studies, with public output |
+| 5. Outside security test | None | One, with findings fixed |
+| 6. Studio research workspace | Local preview | 8 of 10 outside users finish a comparison alone |
+| 7. Paying pilots | None shown yet | 3, with 1 renewed |
+
+## Products
+| | Role | State |
+|---|---|---|
+| **[CAIN Studio](https://cainstudio.online/)** | Where people build and test intelligent systems | Live site and decision service. Experiments: [local preview](https://github.com/cainstudio/cain-studio-lab) only |
+| **[MCPGate](https://mcpgate.online/)** | Enforces decisions inside the customer's systems | Public evidence, private code. Hosted blocking is [off until turned on](https://cainstudio.online/not-yet) |
+| **[ClawX](https://clawx.click/evidence/)** | Local agent interface and human approval | Public evidence registry. No public demo of approvals |
+
+## Business in brief
+**First customers:** teams shipping AI agents that must satisfy a buyer's security review. **Then:** AI labs, universities and enterprise research teams that need fair experiments.
+**Revenue:** not disclosed. Validated demand: none shown yet. The hosted service has published plans. Prices and packages are [listed separately from guesses](BUSINESS_CASE.md).
+**Why it could become large:** if AI systems keep improving and acting on their own, someone must measure the improvement and control the action. **Why it might not:** large vendors are entering, and our scientific advantage is unproven.
+
+## Main risks
+- The central research question may come out negative.
+- Nearly all evidence is internal and on made-up tasks. AI agents (mainly Claude) design and check much of it.
+- No certification, no outside security test, no patents filed.
+- A small team and a small compute budget.
+
+## What more funding would speed up
+Outside proof first, then fair tests with strong models, then first pilots, then legal and certification work. [Details](BUSINESS_CASE.md#what-more-money-would-speed-up). This page gives no terms and **is not an offer to sell securities.**
+
+## Where to go next
+| You are | Start with |
+|---|---|
+| **An investor** | [Business case](BUSINESS_CASE.md), [milestones](MILESTONES.md), [audit](AUDIT.md) |
+| **A technical reviewer** | [Demos](DEMOS.md), then [architecture](ARCHITECTURE.md) |
+| **A researcher** | [How to challenge a result](https://github.com/cainstudio/cainstudio/blob/main/RESEARCHERS.md) |
+| **A possible customer** | [Assessment](https://cainstudio.online/assessment/) or [book a demo](https://cainstudio.online/book-demo) |
+
+**Contact:** [book a meeting](https://cainstudio.online/book-demo) and say that it is an investor inquiry. Security reports: [policy](https://cainstudio.online/.well-known/security.txt).
+
+**Newest research program:** [five connected improvement loops](https://github.com/cainstudio/CAIN42-OMEGA-ULTIMATE-RSI-INTELLIGENCE-LOOPS), opened today. Exact versions of everything cited are in [EVIDENCE.md](EVIDENCE.md). Work status is in [STATUS.md](STATUS.md).

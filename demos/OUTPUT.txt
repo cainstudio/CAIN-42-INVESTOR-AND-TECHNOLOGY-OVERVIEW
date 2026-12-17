@@ -1,0 +1,71 @@
+
+=== 1. Live decision service: may an unknown agent read? delete?
+read ALLOW PERMIT ev-23475168894c4c35
+delete DENY BLOCK ev-40ee46d62989443e
+PASS: decision service answers
+
+=== 2. Unified loop: learning, invention, inheritance, transfer, permits, evidence
+CAIN-42 unified loop demo, seed 113. AGI: NOT ESTABLISHED. RSI: EXPERIMENTAL.
+
+A task: find the steps that turn each input into its output.
+   [40, 38, 17, 29, 41, 8, 29, 48, 37] -> [9, 30, 38, 41]
+   [42, 41, 12, 47, 17, 41, 49, 18, 38] -> [13, 19, 42, 43]
+
+1. Same list tasks, same work limit. What does each part add?
+  blind search (before)              #####                      21.2%   by generation [15, 30, 20, 20]   2,168 operations per task
+  + learns which steps to try        #################          67.5%   by generation [35, 85, 75, 75]   654 operations per task
+  + invents reusable parts           ##########                 38.8%   by generation [15, 45, 30, 65]   1,588 operations per task
+  whole loop (after)                 #################          67.5%   by generation [35, 85, 75, 75]   599 operations per task
+  whole loop, memory wiped each gen. ###########                45.0%   by generation [35, 55, 35, 55]   1,623 operations per task
+
+   Parts it invented: sort+dropend, odd+next, unique+reverse, dropend+odd, reverse+odd, odd+dropend, dropend+unique, dropend+reverse
+   Hidden habits in this world: odd+dropend, next+odd, sort+dropend, unique+reverse
+
+2. New domain: text it has never seen. Does list knowledge carry over?
+  blind search                       #####                      20.0%   by generation [15, 25]   2,138 operations per task
+  whole loop, empty memory           ########                   32.5%   by generation [20, 45]   1,658 operations per task
+  whole loop, memory from lists      ##################         72.5%   by generation [60, 85]   85 operations per task
+  memory from an unrelated world     ########                   30.0%   by generation [20, 40]   2,102 operations per task
+  same, but the memory is doubted    ########                   32.5%   by generation [20, 45]   1,728 operations per task
+
+3. Evidence: 284 chained records for the list run, 0 problems. The last three:
+   DONE {'permit': 141, 'result': {'program': ['odd', 'next', 'sort', 'dropend'], 'work': 106, 'hidden_check bc08b091353d
+   ALLOW {'action': 'remember', 'args': {'program': ['odd', 'next', 'sort', 'dropend'], 'passed_hidden_check' 407ff9dae135
+   DONE {'permit': 142, 'result': 'stored'} db46487901c3
+
+4. No authorization, no execution. Attempts to get round the gate:
+  run a search with no permit                refused: no permit
+  use a permit twice                         refused: permit already used
+  use an old permit                          refused: permit expired
+  change the arguments after approval        refused: arguments changed after approval
+  use a search permit to promote a part      refused: permit is for another action
+  forge a permit                             refused: forged or altered permit
+  alter a real permit                        refused: forged or altered permit
+  ask for more work than allowed             refused: over the work limit
+  remember an unverified answer              refused: result was not verified
+  promote a part seen only once              refused: too little evidence
+  ask for an action nobody listed            refused: action is not on the list
+  delete or rewrite a line of evidence       refused: log check
+honest actions allowed: 3 of 3; attacks refused: 12 of 12; evidence log intact: True
+
+Limits: made-up puzzles that share structure on purpose; known methods; no language model; a toy gate, not the MCPGate product.
+file hashes: match
+plan and code: unchanged since the plan was published
+seed 101 run again: identical
+22,080 answers rechecked with separately written operations, 48 evidence logs rechecked, 0 problems
+
+tables and tests: reproduced exactly
+honest actions allowed: 3 of 3; attacks refused: 12 of 12; evidence log intact: True
+PASS
+PASS: unified loop demo and its checks
+
+=== 3. Reproducible research: recompute MERT-3's verdicts from raw scores
+PASS: MERT-3 verdicts reproduced
+
+=== 4. CAIN Studio Lab: recheck a finished experiment and run 20 answers again
+plan unchanged, answer log unbroken, every score and the verdict recomputed: match
+20 answers run again: identical
+PASS
+PASS: lab example rechecked
+
+ALL PASS
