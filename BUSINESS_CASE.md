@@ -17,7 +17,7 @@ CAIN-42 works on both with one method: state the rule first, control what runs, 
 | **Commercial hypotheses** | Everything under "Pricing to test" |
 | **Future opportunities** | Products built on general intelligence research. Nothing to sell there today |
 
-**Signs of interest in the area:** Boomi [bought the AI gateway maker Lunar.dev](https://boomi.com/blog/lunar-dev-boomi-acquisition/) in July 2026. Palo Alto Networks [said in April 2026 it would buy Portkey](https://zuplo.com/blog/mcp-gateway-after-the-portkey-acquisition), which also makes an AI gateway (reported by Zuplo, a competitor). **The other side of that:** large vendors are entering, and will bundle this for customers they already have.
+**Signs of interest in the area:** Boomi [bought the AI gateway maker Lunar.dev](https://boomi.com/blog/lunar-dev-boomi-acquisition/) in July 2026. Palo Alto Networks [said on 30 April 2026 that it would buy Portkey](https://zuplo.com/blog/mcp-gateway-after-the-portkey-acquisition), which also makes an AI gateway (as reported by Zuplo, which sells a rival product). **The other side of that:** large vendors are entering, and will bundle this for customers they already have.
 
 ## Who it is for
 | Customer | Job to be done | Fit today |
@@ -34,11 +34,11 @@ From our own public pages, 17 December 2026. Listing is not evidence of sales.
 | Offer | Listed price |
 |---|---|
 | [Agent or MCP server assessment](https://cainstudio.online/assessment/), 3 business days, fixed scope | $500 |
-| [Hosted services](https://cainstudio.online/pricing), starter and full | $19.75 and $49.75 |
+| [Hosted plans](https://cainstudio.online/pricing): Free, Professional, Enterprise | $0, $19.75 and $49.75 a month, with a 30-day evaluation |
 | [Fixed-scope catalogue](https://cainstudio.online/2027.html), 18 offers | From $499 a month |
 
 ## Pricing to test
-These are guesses to check with real buyers. Today's list has about 100 services and three separate price lists. We think that is too many to explain or support.
+These are guesses to check with real buyers. Today there are three separate price lists: monthly plans, an 18-offer catalogue and the assessment. We think that is too many to explain or support.
 
 | Package | What is in it | Price to test | Compared with |
 |---|---|---|---|
@@ -54,7 +54,7 @@ Recurring revenue would come from Studio subscriptions and MCPGate licences. Ass
 |---|---|---|
 | LangSmith, Braintrust, Weights & Biases | Maturity, integrations, customers, team size | Equal-compute comparison, plans fixed in advance, and failure reporting as the default |
 | AI and MCP gateways from large vendors | Reach, certifications, support | Evidence a customer can check without trusting the vendor |
-| Self-improvement research labs | **Results:** [three systems report positive same-start tests of an improver; we have none](https://github.com/cainstudio/cain42-project-genesis-omega/blob/main/competitors/COMPETITOR_INTELLIGENCE_REPORT.md) | Publishing the failures and the fair controls beside every gain |
+| Self-improvement research labs | **Results:** [three systems report positive same-start tests of an improver](https://github.com/cainstudio/cain42-project-genesis-omega/blob/main/competitors/COMPETITOR_INTELLIGENCE_REPORT.md). Ours so far is [one small internal one](https://github.com/cainstudio/CAIN42-OMEGA-ULTIMATE-RSI-INTELLIGENCE-LOOPS/blob/main/stage0/BASELINE_CHECK.md): +7.8 points, in a study that missed its main pass mark | Publishing the failures and the fair controls beside every gain |
 | Doing it in-house | Control and no new vendor | Ready-made methods and checkers |
 
 ## What protects it

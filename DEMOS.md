@@ -38,7 +38,7 @@ python3 demo.py 113  # one typical run
 
 ## 3. Follow a complete self-improvement experiment
 [IMPROVER-1](https://github.com/cainstudio/cain42-improver-1-self-improvement-test) asks whether an improver that improves itself becomes a better improver. The plan, code and [reading rules](https://github.com/cainstudio/cain42-project-genesis-omega/blob/main/QUALIFICATION_LADDER.md) were public before its final runs.
-**Expect** the result there when the runs finish, whatever it is. **Limits:** running on 17 December 2026; early signs point to no.
+**Expect** the result there when the runs finish, whatever it is. **Limits:** running on 17 December 2026. Early signs: the changed improver is better at improving solvers, but not at improving improvers.
 
 ## 4. Recheck the inheritance study
 ```bash

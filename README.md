@@ -51,7 +51,7 @@ Each part exists elsewhere. The bet is on joining them, and so far **joining the
 | Does inherited knowledge help? | **Yes, in a stable world:** +12.9 points. It fades or harms when the world changes | [CIE-1](https://github.com/cainstudio/cain42-cie-1-inheritance-study) |
 | Does knowledge carry to another domain? | **In one small demo, by design:** +26.0 points. Not shown between real domains | [Unified loop](https://github.com/cainstudio/cain42-unified-loop-demo) |
 | Does the whole beat its parts? | **No:** +0.7 points in the demo, pass mark 3 | [Unified loop](https://github.com/cainstudio/cain42-unified-loop-demo) |
-| Does the improver improve itself? | **Not shown.** A matched test is running, and early signs point to no. Three outside systems report positive results | [IMPROVER-1](https://github.com/cainstudio/cain42-improver-1-self-improvement-test), [comparison](https://github.com/cainstudio/cain42-project-genesis-omega/blob/main/competitors/COMPETITOR_INTELLIGENCE_REPORT.md) |
+| Does the improver improve itself? | **Not shown.** A matched test is running. Early signs: better at improving solvers, not at improving improvers. Three outside systems report positive results | [IMPROVER-1](https://github.com/cainstudio/cain42-improver-1-self-improvement-test), [comparison](https://github.com/cainstudio/cain42-project-genesis-omega/blob/main/competitors/COMPETITOR_INTELLIGENCE_REPORT.md) |
 | Is it general? | **No:** 10 of 400 ARC-AGI-1 and 0 of 120 ARC-AGI-2 puzzles, without a language model | [Capability ledger](https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/blob/main/evolution/capabilities/README.md) |
 | Does CAIN add to a strong language model? | **Not shown:** 0 and 1 extra of 164 coding tasks | [Capability ledger](https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/blob/main/evolution/capabilities/README.md) |
 | Does the gate hold? | **Against our own attacks:** 12 of 12 blocked. No outside test | [MCPGate](https://github.com/cainstudio/cain-42-mcpgate) |
@@ -67,7 +67,7 @@ Most results come from puzzles we made. [Every claim with the evidence against i
 |---|---|---|
 | 1. One system beats its parts | Not met | At least 3 points on outside tasks, equal compute |
 | 2. Unfamiliar tasks | 10 of 400, 0 of 120 | Beats fair baselines in 3 outside fields, and adds 5 points to a strong model |
-| 3. Improver improves itself | Test running | Passes in two different studies |
+| 3. A better improver, made by itself | Test running | Passes in two different studies |
 | 4. Outside reruns | One, of an older engine | Three, of recent studies, with public output |
 | 5. Outside security test | None | One, with findings fixed |
 | 6. Studio research workspace | Local preview | 8 of 10 outside users finish a comparison alone |
