@@ -102,6 +102,6 @@ Outside proof first, then fair tests with strong models, then first pilots, then
 | **A researcher** | [How to challenge a result](https://github.com/cainstudio/cainstudio/blob/main/RESEARCHERS.md) |
 | **A possible customer** | [Assessment](https://cainstudio.online/assessment/) or [book a demo](https://cainstudio.online/book-demo) |
 
-**Contact:** [book a meeting](https://cainstudio.online/book-demo) and say that it is an investor inquiry. Security reports: [policy](https://cainstudio.online/.well-known/security.txt).
+**Investor contact:** [talosai2026@gmail.com](mailto:talosai2026@gmail.com), or [book a meeting](https://cainstudio.online/book-demo) and say that it is an investor inquiry. Security reports: [policy](https://cainstudio.online/.well-known/security.txt).
 
 **Newest research program:** [five connected improvement loops](https://github.com/cainstudio/CAIN42-OMEGA-ULTIMATE-RSI-INTELLIGENCE-LOOPS), opened today. Exact versions of everything cited are in [EVIDENCE.md](EVIDENCE.md). Work status is in [STATUS.md](STATUS.md).
