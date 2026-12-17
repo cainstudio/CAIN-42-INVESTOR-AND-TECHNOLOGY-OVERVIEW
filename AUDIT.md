@@ -13,7 +13,7 @@
 | Area | Working and checked | Experimental | Planned or missing |
 |---|---|---|---|
 | Intelligence | 7 of 20 general abilities [shown in narrow settings](https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/blob/main/evolution/capabilities/README.md) | Common core | Outside benchmarks with a good score; planning; calibrated confidence |
-| Self-improvement | Learning and inheritance in stable made-up worlds | [IMPROVER-1](https://github.com/cainstudio/cain42-improver-1-self-improvement-test), running | Any passed test that the improver itself improves |
+| Self-improvement | Learning and inheritance in stable made-up worlds | [IMPROVER-1](https://github.com/cainstudio/cain42-improver-1-self-improvement-test): the improver got better, but not by improving itself | Any passed test that the improver itself improves |
 | Integration | [Small demo](https://github.com/cainstudio/cain42-unified-loop-demo) | Common core | One system that beats its parts on outside tasks |
 | CAIN Studio | Website, docs, live decision service | [Local lab preview](https://github.com/cainstudio/cain-studio-lab) | Hosted workspace for experiments |
 | MCPGate | Signed records: 8 of 8 study packages passed their checkers today | | Public code or trial; outside security test |

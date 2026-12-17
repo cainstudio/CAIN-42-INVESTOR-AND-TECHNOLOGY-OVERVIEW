@@ -1,0 +1,602 @@
+{
+ "status": "PROPOSED. Not a budget, not an offer, and not money received.",
+ "prepared": "2026-12-17",
+ "currency": "USD",
+ "categories": [
+  "Model research and training",
+  "Compute and infrastructure",
+  "Evaluation and outside review",
+  "Research and engineering people",
+  "Product development",
+  "Security and enterprise readiness",
+  "Customer acquisition",
+  "Legal, IP and company records",
+  "Operating reserve"
+ ],
+ "stages": [
+  "A. Foundation",
+  "B. Model improvement",
+  "C. RSI validation",
+  "D. Product",
+  "E. Commercial proof",
+  "F. Scale"
+ ],
+ "scenarios": [
+  {
+   "amount": 25000,
+   "months": 6,
+   "by_category": {
+    "Model research and training": 5000,
+    "Compute and infrastructure": 2000,
+    "Evaluation and outside review": 5000,
+    "Research and engineering people": 0,
+    "Product development": 2000,
+    "Security and enterprise readiness": 3000,
+    "Customer acquisition": 2000,
+    "Legal, IP and company records": 4000,
+    "Operating reserve": 2000
+   },
+   "by_stage": {
+    "A. Foundation": 9000,
+    "B. Model improvement": 10000,
+    "C. RSI validation": 0,
+    "D. Product": 2000,
+    "E. Commercial proof": 2000,
+    "F. Scale": 0
+   },
+   "category_to_stage": {
+    "Model research and training": {
+     "A. Foundation": 0,
+     "B. Model improvement": 5000,
+     "C. RSI validation": 0,
+     "D. Product": 0,
+     "E. Commercial proof": 0,
+     "F. Scale": 0
+    },
+    "Compute and infrastructure": {
+     "A. Foundation": 2000,
+     "B. Model improvement": 0,
+     "C. RSI validation": 0,
+     "D. Product": 0,
+     "E. Commercial proof": 0,
+     "F. Scale": 0
+    },
+    "Evaluation and outside review": {
+     "A. Foundation": 0,
+     "B. Model improvement": 5000,
+     "C. RSI validation": 0,
+     "D. Product": 0,
+     "E. Commercial proof": 0,
+     "F. Scale": 0
+    },
+    "Research and engineering people": {
+     "A. Foundation": 0,
+     "B. Model improvement": 0,
+     "C. RSI validation": 0,
+     "D. Product": 0,
+     "E. Commercial proof": 0,
+     "F. Scale": 0
+    },
+    "Product development": {
+     "A. Foundation": 0,
+     "B. Model improvement": 0,
+     "C. RSI validation": 0,
+     "D. Product": 2000,
+     "E. Commercial proof": 0,
+     "F. Scale": 0
+    },
+    "Security and enterprise readiness": {
+     "A. Foundation": 3000,
+     "B. Model improvement": 0,
+     "C. RSI validation": 0,
+     "D. Product": 0,
+     "E. Commercial proof": 0,
+     "F. Scale": 0
+    },
+    "Customer acquisition": {
+     "A. Foundation": 0,
+     "B. Model improvement": 0,
+     "C. RSI validation": 0,
+     "D. Product": 0,
+     "E. Commercial proof": 2000,
+     "F. Scale": 0
+    },
+    "Legal, IP and company records": {
+     "A. Foundation": 4000,
+     "B. Model improvement": 0,
+     "C. RSI validation": 0,
+     "D. Product": 0,
+     "E. Commercial proof": 0,
+     "F. Scale": 0
+    }
+   },
+   "buys": "Rented GPU time for several small model rounds, one paid review of the method, basic security fixes, a lawyer's first review of ownership and licences",
+   "removes": "No GPU of our own, and no finished legal review of ownership and licences",
+   "experiments": "Two to four model rounds on a 9-billion-parameter model, each with a limit fixed beforehand",
+   "engineering": "No new staff. Repairs and simpler setup only",
+   "product": "One written pilot offer for MCPGate",
+   "measure": "One finished M0 against M1 comparison with public raw answers, whatever the result. Legal review finished",
+   "risk": "No money for people, so delivery depends on the present team"
+  },
+  {
+   "amount": 50000,
+   "months": 8,
+   "by_category": {
+    "Model research and training": 9000,
+    "Compute and infrastructure": 4000,
+    "Evaluation and outside review": 9000,
+    "Research and engineering people": 8000,
+    "Product development": 4000,
+    "Security and enterprise readiness": 5000,
+    "Customer acquisition": 3000,
+    "Legal, IP and company records": 5000,
+    "Operating reserve": 3000
+   },
+   "by_stage": {
+    "A. Foundation": 14000,
+    "B. Model improvement": 22000,
+    "C. RSI validation": 0,
+    "D. Product": 8000,
+    "E. Commercial proof": 3000,
+    "F. Scale": 0
+   },
+   "category_to_stage": {
+    "Model research and training": {
+     "A. Foundation": 0,
+     "B. Model improvement": 9000,
+     "C. RSI validation": 0,
+     "D. Product": 0,
+     "E. Commercial proof": 0,
+     "F. Scale": 0
+    },
+    "Compute and infrastructure": {
+     "A. Foundation": 4000,
+     "B. Model improvement": 0,
+     "C. RSI validation": 0,
+     "D. Product": 0,
+     "E. Commercial proof": 0,
+     "F. Scale": 0
+    },
+    "Evaluation and outside review": {
+     "A. Foundation": 0,
+     "B. Model improvement": 9000,
+     "C. RSI validation": 0,
+     "D. Product": 0,
+     "E. Commercial proof": 0,
+     "F. Scale": 0
+    },
+    "Research and engineering people": {
+     "A. Foundation": 0,
+     "B. Model improvement": 4000,
+     "C. RSI validation": 0,
+     "D. Product": 4000,
+     "E. Commercial proof": 0,
+     "F. Scale": 0
+    },
+    "Product development": {
+     "A. Foundation": 0,
+     "B. Model improvement": 0,
+     "C. RSI validation": 0,
+     "D. Product": 4000,
+     "E. Commercial proof": 0,
+     "F. Scale": 0
+    },
+    "Security and enterprise readiness": {
+     "A. Foundation": 5000,
+     "B. Model improvement": 0,
+     "C. RSI validation": 0,
+     "D. Product": 0,
+     "E. Commercial proof": 0,
+     "F. Scale": 0
+    },
+    "Customer acquisition": {
+     "A. Foundation": 0,
+     "B. Model improvement": 0,
+     "C. RSI validation": 0,
+     "D. Product": 0,
+     "E. Commercial proof": 3000,
+     "F. Scale": 0
+    },
+    "Legal, IP and company records": {
+     "A. Foundation": 5000,
+     "B. Model improvement": 0,
+     "C. RSI validation": 0,
+     "D. Product": 0,
+     "E. Commercial proof": 0,
+     "F. Scale": 0
+    }
+   },
+   "buys": "The same, plus about two months of part-time help and a second paid review",
+   "removes": "Too few hands to run research and product work together",
+   "experiments": "Four to six model rounds, the last with a second kind of task",
+   "engineering": "Studio Lab made usable by an outsider",
+   "product": "Five outside users try Studio Lab",
+   "measure": "The model result repeated with fresh seeds, or given up in public. Five recorded user trials",
+   "risk": "One failed round uses a large part of the research money"
+  },
+  {
+   "amount": 100000,
+   "months": 12,
+   "by_category": {
+    "Model research and training": 16000,
+    "Compute and infrastructure": 7000,
+    "Evaluation and outside review": 15000,
+    "Research and engineering people": 25000,
+    "Product development": 8000,
+    "Security and enterprise readiness": 9000,
+    "Customer acquisition": 6000,
+    "Legal, IP and company records": 8000,
+    "Operating reserve": 6000
+   },
+   "by_stage": {
+    "A. Foundation": 18500,
+    "B. Model improvement": 21750,
+    "C. RSI validation": 26500,
+    "D. Product": 18750,
+    "E. Commercial proof": 8500,
+    "F. Scale": 0
+   },
+   "category_to_stage": {
+    "Model research and training": {
+     "A. Foundation": 0,
+     "B. Model improvement": 8000,
+     "C. RSI validation": 8000,
+     "D. Product": 0,
+     "E. Commercial proof": 0,
+     "F. Scale": 0
+    },
+    "Compute and infrastructure": {
+     "A. Foundation": 3500,
+     "B. Model improvement": 0,
+     "C. RSI validation": 3500,
+     "D. Product": 0,
+     "E. Commercial proof": 0,
+     "F. Scale": 0
+    },
+    "Evaluation and outside review": {
+     "A. Foundation": 0,
+     "B. Model improvement": 7500,
+     "C. RSI validation": 7500,
+     "D. Product": 0,
+     "E. Commercial proof": 0,
+     "F. Scale": 0
+    },
+    "Research and engineering people": {
+     "A. Foundation": 2500,
+     "B. Model improvement": 6250,
+     "C. RSI validation": 7500,
+     "D. Product": 6250,
+     "E. Commercial proof": 2500,
+     "F. Scale": 0
+    },
+    "Product development": {
+     "A. Foundation": 0,
+     "B. Model improvement": 0,
+     "C. RSI validation": 0,
+     "D. Product": 8000,
+     "E. Commercial proof": 0,
+     "F. Scale": 0
+    },
+    "Security and enterprise readiness": {
+     "A. Foundation": 4500,
+     "B. Model improvement": 0,
+     "C. RSI validation": 0,
+     "D. Product": 4500,
+     "E. Commercial proof": 0,
+     "F. Scale": 0
+    },
+    "Customer acquisition": {
+     "A. Foundation": 0,
+     "B. Model improvement": 0,
+     "C. RSI validation": 0,
+     "D. Product": 0,
+     "E. Commercial proof": 6000,
+     "F. Scale": 0
+    },
+    "Legal, IP and company records": {
+     "A. Foundation": 8000,
+     "B. Model improvement": 0,
+     "C. RSI validation": 0,
+     "D. Product": 0,
+     "E. Commercial proof": 0,
+     "F. Scale": 0
+    }
+   },
+   "buys": "A part-time engineer, matched model and RSI studies, an outside security test of small scope, a first pilot's setup",
+   "removes": "No outside security test, and no second study of the improver",
+   "experiments": "A model program with two task types, and a second improver study that can show whether improving itself matters",
+   "engineering": "One training and test pipeline in place of separate scripts",
+   "product": "First paid pilot offered to named prospects",
+   "measure": "Two planned studies finished and published. Security report summary public. One paid pilot signed, or the reasons buyers gave",
+   "risk": "A negative science result leaves only the evaluation and control products to fund"
+  },
+  {
+   "amount": 250000,
+   "months": 15,
+   "by_category": {
+    "Model research and training": 35000,
+    "Compute and infrastructure": 15000,
+    "Evaluation and outside review": 30000,
+    "Research and engineering people": 90000,
+    "Product development": 20000,
+    "Security and enterprise readiness": 20000,
+    "Customer acquisition": 13000,
+    "Legal, IP and company records": 12000,
+    "Operating reserve": 15000
+   },
+   "by_stage": {
+    "A. Foundation": 38500,
+    "B. Model improvement": 55000,
+    "C. RSI validation": 67000,
+    "D. Product": 52500,
+    "E. Commercial proof": 22000,
+    "F. Scale": 0
+   },
+   "category_to_stage": {
+    "Model research and training": {
+     "A. Foundation": 0,
+     "B. Model improvement": 17500,
+     "C. RSI validation": 17500,
+     "D. Product": 0,
+     "E. Commercial proof": 0,
+     "F. Scale": 0
+    },
+    "Compute and infrastructure": {
+     "A. Foundation": 7500,
+     "B. Model improvement": 0,
+     "C. RSI validation": 7500,
+     "D. Product": 0,
+     "E. Commercial proof": 0,
+     "F. Scale": 0
+    },
+    "Evaluation and outside review": {
+     "A. Foundation": 0,
+     "B. Model improvement": 15000,
+     "C. RSI validation": 15000,
+     "D. Product": 0,
+     "E. Commercial proof": 0,
+     "F. Scale": 0
+    },
+    "Research and engineering people": {
+     "A. Foundation": 9000,
+     "B. Model improvement": 22500,
+     "C. RSI validation": 27000,
+     "D. Product": 22500,
+     "E. Commercial proof": 9000,
+     "F. Scale": 0
+    },
+    "Product development": {
+     "A. Foundation": 0,
+     "B. Model improvement": 0,
+     "C. RSI validation": 0,
+     "D. Product": 20000,
+     "E. Commercial proof": 0,
+     "F. Scale": 0
+    },
+    "Security and enterprise readiness": {
+     "A. Foundation": 10000,
+     "B. Model improvement": 0,
+     "C. RSI validation": 0,
+     "D. Product": 10000,
+     "E. Commercial proof": 0,
+     "F. Scale": 0
+    },
+    "Customer acquisition": {
+     "A. Foundation": 0,
+     "B. Model improvement": 0,
+     "C. RSI validation": 0,
+     "D. Product": 0,
+     "E. Commercial proof": 13000,
+     "F. Scale": 0
+    },
+    "Legal, IP and company records": {
+     "A. Foundation": 12000,
+     "B. Model improvement": 0,
+     "C. RSI validation": 0,
+     "D. Product": 0,
+     "E. Commercial proof": 0,
+     "F. Scale": 0
+    }
+   },
+   "buys": "One full-time engineer or two part-time, a larger open model, a full-scope security test, support for pilots",
+   "removes": "One person holding most of the knowledge",
+   "experiments": "Model rounds at about 30 billion parameters, a parent and child test for three generations",
+   "engineering": "Hosted research workspace, first version",
+   "product": "MCPGate installed at two pilot customers",
+   "measure": "3 paid pilots and 1 renewal. 8 of 10 outside users finish a comparison alone",
+   "risk": "Hiring takes longer than planned"
+  },
+  {
+   "amount": 500000,
+   "months": 18,
+   "by_category": {
+    "Model research and training": 70000,
+    "Compute and infrastructure": 30000,
+    "Evaluation and outside review": 50000,
+    "Research and engineering people": 200000,
+    "Product development": 40000,
+    "Security and enterprise readiness": 35000,
+    "Customer acquisition": 25000,
+    "Legal, IP and company records": 20000,
+    "Operating reserve": 30000
+   },
+   "by_stage": {
+    "A. Foundation": 63000,
+    "B. Model improvement": 88000,
+    "C. RSI validation": 116000,
+    "D. Product": 78500,
+    "E. Commercial proof": 37500,
+    "F. Scale": 87000
+   },
+   "category_to_stage": {
+    "Model research and training": {
+     "A. Foundation": 0,
+     "B. Model improvement": 28000,
+     "C. RSI validation": 31500,
+     "D. Product": 0,
+     "E. Commercial proof": 0,
+     "F. Scale": 10500
+    },
+    "Compute and infrastructure": {
+     "A. Foundation": 9000,
+     "B. Model improvement": 0,
+     "C. RSI validation": 12000,
+     "D. Product": 0,
+     "E. Commercial proof": 0,
+     "F. Scale": 9000
+    },
+    "Evaluation and outside review": {
+     "A. Foundation": 0,
+     "B. Model improvement": 20000,
+     "C. RSI validation": 22500,
+     "D. Product": 0,
+     "E. Commercial proof": 0,
+     "F. Scale": 7500
+    },
+    "Research and engineering people": {
+     "A. Foundation": 20000,
+     "B. Model improvement": 40000,
+     "C. RSI validation": 50000,
+     "D. Product": 40000,
+     "E. Commercial proof": 20000,
+     "F. Scale": 30000
+    },
+    "Product development": {
+     "A. Foundation": 0,
+     "B. Model improvement": 0,
+     "C. RSI validation": 0,
+     "D. Product": 28000,
+     "E. Commercial proof": 0,
+     "F. Scale": 12000
+    },
+    "Security and enterprise readiness": {
+     "A. Foundation": 14000,
+     "B. Model improvement": 0,
+     "C. RSI validation": 0,
+     "D. Product": 10500,
+     "E. Commercial proof": 0,
+     "F. Scale": 10500
+    },
+    "Customer acquisition": {
+     "A. Foundation": 0,
+     "B. Model improvement": 0,
+     "C. RSI validation": 0,
+     "D. Product": 0,
+     "E. Commercial proof": 17500,
+     "F. Scale": 7500
+    },
+    "Legal, IP and company records": {
+     "A. Foundation": 20000,
+     "B. Model improvement": 0,
+     "C. RSI validation": 0,
+     "D. Product": 0,
+     "E. Commercial proof": 0,
+     "F. Scale": 0
+    }
+   },
+   "buys": "Two full-time people, repeated model programs, continuous security work, sales help",
+   "removes": "Research and product compete for the same people",
+   "experiments": "The method tested on a second model family, and on tasks from outside the company",
+   "engineering": "Scheduled reruns of every headline result",
+   "product": "Studio and MCPGate sold as one package",
+   "measure": "One gain over a strong model that holds on outside tasks, or a public decision to stop that line. Costs to serve a customer known",
+   "risk": "Spending grows before revenue does"
+  },
+  {
+   "amount": 1000000,
+   "months": 24,
+   "by_category": {
+    "Model research and training": 150000,
+    "Compute and infrastructure": 60000,
+    "Evaluation and outside review": 90000,
+    "Research and engineering people": 420000,
+    "Product development": 80000,
+    "Security and enterprise readiness": 60000,
+    "Customer acquisition": 50000,
+    "Legal, IP and company records": 35000,
+    "Operating reserve": 55000
+   },
+   "by_stage": {
+    "A. Foundation": 119000,
+    "B. Model improvement": 180000,
+    "C. RSI validation": 237000,
+    "D. Product": 158000,
+    "E. Commercial proof": 77000,
+    "F. Scale": 174000
+   },
+   "category_to_stage": {
+    "Model research and training": {
+     "A. Foundation": 0,
+     "B. Model improvement": 60000,
+     "C. RSI validation": 67500,
+     "D. Product": 0,
+     "E. Commercial proof": 0,
+     "F. Scale": 22500
+    },
+    "Compute and infrastructure": {
+     "A. Foundation": 18000,
+     "B. Model improvement": 0,
+     "C. RSI validation": 24000,
+     "D. Product": 0,
+     "E. Commercial proof": 0,
+     "F. Scale": 18000
+    },
+    "Evaluation and outside review": {
+     "A. Foundation": 0,
+     "B. Model improvement": 36000,
+     "C. RSI validation": 40500,
+     "D. Product": 0,
+     "E. Commercial proof": 0,
+     "F. Scale": 13500
+    },
+    "Research and engineering people": {
+     "A. Foundation": 42000,
+     "B. Model improvement": 84000,
+     "C. RSI validation": 105000,
+     "D. Product": 84000,
+     "E. Commercial proof": 42000,
+     "F. Scale": 63000
+    },
+    "Product development": {
+     "A. Foundation": 0,
+     "B. Model improvement": 0,
+     "C. RSI validation": 0,
+     "D. Product": 56000,
+     "E. Commercial proof": 0,
+     "F. Scale": 24000
+    },
+    "Security and enterprise readiness": {
+     "A. Foundation": 24000,
+     "B. Model improvement": 0,
+     "C. RSI validation": 0,
+     "D. Product": 18000,
+     "E. Commercial proof": 0,
+     "F. Scale": 18000
+    },
+    "Customer acquisition": {
+     "A. Foundation": 0,
+     "B. Model improvement": 0,
+     "C. RSI validation": 0,
+     "D. Product": 0,
+     "E. Commercial proof": 35000,
+     "F. Scale": 15000
+    },
+    "Legal, IP and company records": {
+     "A. Foundation": 35000,
+     "B. Model improvement": 0,
+     "C. RSI validation": 0,
+     "D. Product": 0,
+     "E. Commercial proof": 0,
+     "F. Scale": 0
+    }
+   },
+   "buys": "Three to four full-time people, larger training runs, certification work when a buyer needs it",
+   "removes": "Too small a team for enterprise customers",
+   "experiments": "Five or more generations with both axes measured, rerun by unpaid outsiders",
+   "engineering": "Support, monitoring and recovery that a company can rely on",
+   "product": "Repeatable installation without the founder",
+   "measure": "Recurring revenue that covers the cost of serving those customers. Two recent studies rerun by outsiders with public output",
+   "risk": "The research question may still come out negative, whatever is spent"
+  }
+ ]
+}

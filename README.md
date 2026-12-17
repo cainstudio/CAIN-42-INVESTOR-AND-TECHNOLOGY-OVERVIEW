@@ -1,4 +1,4 @@
-# CAIN-42
+# CAIN-42 | THE INTELLIGENCE EVOLUTION OBSERVATORY
 ## Building the Infrastructure for General Intelligence
 **An AGI research and development platform by FIRME AI CORPORATION.** It develops and tests methods that learn, invent and pass on what they find, and it publishes proof that others can check.
 
@@ -13,7 +13,30 @@
 | **Where is it going?** | One system that beats its separate parts on unfamiliar problems, inside a platform that teams pay for |
 | **How does it make money?** | Studio subscriptions, MCPGate licences and assessments. [Business case](BUSINESS_CASE.md) |
 
-**[Run it yourself](DEMOS.md) · [Evidence](#what-the-evidence-shows) · [Next 12 months](MILESTONES.md) · [Business case](BUSINESS_CASE.md) · [Architecture](ARCHITECTURE.md) · [Audit](AUDIT.md)**
+## Find your way
+| | | |
+|---|---|---|
+| 1 | **Start here** | [What exists today](#what-exists-today) |
+| 2 | **The organism** | [Architecture](ARCHITECTURE.md) |
+| 3 | **Live research** | [What is running now](#live-research) |
+| 4 | **Evolution timeline** | [Every experiment in the register](https://github.com/cainstudio/CAIN42-GENERATIONAL-RSI/blob/main/experiments.json), failures included |
+| 5 | **RSI evidence** | [Dashboard: solving and improving, measured apart](https://cainstudio.github.io/CAIN42-GENERATIONAL-RSI/) |
+| 6 | **Model improvement** | [First test: not run yet](#live-research) |
+| 7 | **Generation ladder** | [G0 to G10, with what was shown](https://github.com/cainstudio/CAIN42-GENERATIONAL-RSI#the-ladder-g0-to-g10) |
+| 8 | **Capital allocation** | [What $25,000 to $1,000,000 would do](capital/SCENARIOS.md) |
+| 9 | **Investor milestones** | [Stages and stop rules](capital/STAGES.md), [scorecard](capital/SCORECARD.md), [spending ledger](capital/LEDGER.md) |
+| 10 | **Reproducibility** | [Run it yourself](DEMOS.md), [exact versions](EVIDENCE.md) |
+| 11 | **Products** | [CAIN Studio, MCPGate, ClawX](#products) |
+| 12 | **Data room** | [What a buyer would ask for](ACQUISITION_READINESS.md). Company documents are private |
+| 13 | **Risks and limits** | [Main risks](#main-risks), [audit](AUDIT.md) |
+| 14 | **The future** | [12, 24 and 36 months](capital/PLAN_12_24_36.md), [milestones](MILESTONES.md) |
+
+## Live research
+| Study | Question | State, 17 December 2026 |
+|---|---|---|
+| **Model improvement** | Can CAIN's method make a 9-billion-parameter open model a better coder, against fair rivals? | Plan and code in final checks. No model trained yet. The limit is $50 |
+| **Common core** | Does one joined engine beat its parts on outside puzzles? | Development done; [final test not run](https://github.com/cainstudio/cain42-common-core) |
+| **IMPROVER-1** | Does an improver that improves itself become better at improving? | [Finished today](https://github.com/cainstudio/cain42-improver-1-self-improvement-test): better, but not because it improved itself |
 
 ## WHAT EXISTS TODAY
 | Working now | See it |
@@ -48,7 +71,7 @@ Each part exists elsewhere. The bet is on joining them, and so far **joining the
 | Does knowledge carry to another domain? | **In one small demo, by design:** +26.0 points. Not shown between real domains | [Unified loop](https://github.com/cainstudio/cain42-unified-loop-demo) |
 | Does the whole beat its parts? | **Not shown.** In the demo, no: +0.7 points, pass mark 3. One engine solves 90 of 685 development tasks from five outside benchmarks; its two parts alone solve 78 and 77 (development tasks, final test not run) | [Unified loop](https://github.com/cainstudio/cain42-unified-loop-demo), [common core](https://github.com/cainstudio/cain42-common-core) |
 | Does learning repay its cost? | **In three of four conditions of one study,** by 2.0 to 18.9 points. It lost 2.9 when tasks shared nothing. Other studies did not repay | [Learning cost](https://github.com/cainstudio/CAIN42-GENERATIONAL-RSI/blob/main/LEARNING_COST.md) |
-| Does the improver improve itself? | **Not shown.** A matched test is running. Early signs: better at improving solvers, not at improving improvers. Three outside systems report positive results | [IMPROVER-1](https://github.com/cainstudio/cain42-improver-1-self-improvement-test), [comparison](https://github.com/cainstudio/cain42-project-genesis-omega/blob/main/competitors/COMPETITOR_INTELLIGENCE_REPORT.md) |
+| Does the improver improve itself? | **Not shown.** An improver became better at improving solvers (4.1 to 5.1 more solved per 100, also on new kinds in the same made-up worlds), but improving itself was not the reason: the original did as well making the same edits. The main test narrowly failed: +0.9992 and +1.31 points, pass mark 1.0 in both scorings. Three outside systems report positive results | [IMPROVER-1](https://github.com/cainstudio/cain42-improver-1-self-improvement-test), [comparison](https://github.com/cainstudio/cain42-project-genesis-omega/blob/main/competitors/COMPETITOR_INTELLIGENCE_REPORT.md) |
 | Is it general? | **No:** 10 of 400 ARC-AGI-1 and 0 of 120 ARC-AGI-2 puzzles, without a language model | [Capability ledger](https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/blob/main/evolution/capabilities/README.md) |
 | Does CAIN add to a strong language model? | **Not shown:** 0 and 1 extra of 164 coding tasks | [Capability ledger](https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/blob/main/evolution/capabilities/README.md) |
 | Does the gate hold? | **Against our own attacks:** 12 of 12 blocked. No outside test | [MCPGate](https://github.com/cainstudio/cain-42-mcpgate) |
@@ -64,7 +87,7 @@ Most results come from puzzles we made. [Every claim with the evidence against i
 |---|---|---|
 | 1. One system beats its parts | Not met | At least 3 points on outside tasks, equal compute |
 | 2. Unfamiliar tasks | 10 of 400, 0 of 120 | Beats fair baselines in 3 outside fields, and adds 5 points to a strong model |
-| 3. A better improver, made by itself | Test running | Passes in two different studies |
+| 3. A better improver, made by itself | Not shown: first study failed its main test | Passes in two different studies |
 | 4. Outside reruns | One, of an older engine | Three, of recent studies, with public output |
 | 5. Outside security test | None | One, with findings fixed |
 | 6. Studio research workspace | Local preview | 8 of 10 outside users finish a comparison alone |
@@ -89,7 +112,7 @@ Most results come from puzzles we made. [Every claim with the evidence against i
 - A small team and a small compute budget.
 
 ## What more funding would speed up
-Outside proof first, then fair tests with strong models, then first pilots, then legal and certification work. [Details](BUSINESS_CASE.md#what-more-money-would-speed-up). This page gives no terms and **is not an offer to sell securities.**
+Legal review first, then outside proof, then first pilots, then larger tests with strong models. [Six illustrative amounts](capital/SCENARIOS.md), each adding up exactly. This page gives no terms and **is not an offer to sell securities.**
 
 ## Where to go next
 | You are | Start with |

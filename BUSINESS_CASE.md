@@ -70,11 +70,13 @@ Recurring revenue would come from Studio subscriptions and MCPGate licences. Ass
 The single building blocks (signing, hash chains, permits, program search) are well known. A capable team could rebuild them.
 
 ## What more money would speed up
-No amount, terms or offer is given here. In order of how much doubt each one removes:
-1. **Outside proof:** an independent security test, and support for people who rerun our studies. Reproductions stay unpaid.
-2. **Fair tests with strong models:** compute and model access, to find out whether CAIN adds anything to a good language model.
+No terms or offer are given here. In this order:
+1. **Legal review:** ownership, licences, patents and trademarks.
+2. **Outside proof:** an outside security test, and better kits for people who rerun our studies. Reproductions stay unpaid.
 3. **First pilots:** the Studio workspace, simpler packaging and customer support.
-4. **Readiness:** legal work on company records, patents and trademarks, then certification once a buyer needs it.
+4. **Fair tests with strong models:** compute and model access, to find out whether CAIN adds anything to a good language model.
+
+[Six illustrative amounts](capital/SCENARIOS.md) show what each would pay for.
 
 Each item maps to a [milestone](MILESTONES.md) with a public finish line.
 

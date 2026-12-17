@@ -32,7 +32,7 @@ flowchart TB
 | Planning and execution | Steps toward a distant goal | **No controlled test on an outside planning benchmark** |
 | Experiment and invention | Candidate parts, evidence for each | Tested in CIE-1 and [HIERCOMP-2](https://github.com/cainstudio/cain42-hiercomp-2-inverse-rsi) |
 | Evaluation | Plan, seeds, raw answers, verdict | Working: every recent study ships its plan, raw data and checker |
-| Recursive improvement | An improver in, a changed improver out | [IMPROVER-1](https://github.com/cainstudio/cain42-improver-1-self-improvement-test) is testing it now |
+| Recursive improvement | An improver in, a changed improver out | [IMPROVER-1](https://github.com/cainstudio/cain42-improver-1-self-improvement-test): a better improver came out, but improving itself was not the reason |
 | Authorization | Action and arguments in, ALLOW or DENY out | [Live public endpoint](DEMOS.md#1-ask-the-live-decision-service). Most research engines do not run through it |
 | Evidence | Chained or signed records | Working, with offline checkers |
 

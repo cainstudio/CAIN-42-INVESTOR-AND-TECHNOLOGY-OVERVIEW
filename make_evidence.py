@@ -1,7 +1,7 @@
 """Writes EVIDENCE.md: the exact version of every repository the hub relies on. Run before each release."""
 import json, re, subprocess
 USE = [("cain42-unified-loop-demo", "Unified loop demo and study"), ("cain-studio-lab", "Local lab for fair experiments"), ("cain42-cie-1-inheritance-study", "Inheritance across generations"),
- ("cain42-onjob-1-learning-study", "Learning from its own work"), ("cain42-mert-3-feedback-study", "Recompute-it-yourself example"), ("cain42-improver-1-self-improvement-test", "Improver test (running on 17 December 2026)"),
+ ("cain42-onjob-1-learning-study", "Learning from its own work"), ("cain42-mert-3-feedback-study", "Recompute-it-yourself example"), ("cain42-improver-1-self-improvement-test", "Improver test, finished 17 December 2026"),
  ("cain42-project-genesis-omega", "Comparison with other labs; qualification ladder"), ("cain42-agi-rsi-superorganism-evidence-2026-12-14", "Research headquarters and capability ledger"), ("cain42-hiercomp-2-inverse-rsi", "Inventing reusable parts"),
  ("cain-42-claim-governed-memory", "Shared memory study"), ("cain-42-mcpgate", "Signed enforcement records"), ("cain-43-independent-reproduction", "KSR-81R kit, rerun by an outsider"), ("cain-42-external-review-ledger", "Amanda's signed review"), ("cain42-common-core", "One engine for outside puzzles (development)"), ("CAIN42-GENERATIONAL-RSI", "Generations on two axes"), ("CAIN42-OMEGA-ULTIMATE-RSI-INTELLIGENCE-LOOPS", "Check of older numbers; five-loop program"), ("cainstudio", "Profile and claim registry")]
 gh = lambda p, q: subprocess.run(["gh", "api", p, "-q", q], capture_output=True, text=True).stdout.strip()
