@@ -21,6 +21,7 @@
 | **A live service that allows or blocks an agent's action** | [One command](DEMOS.md#1-ask-the-live-decision-service) |
 | **The whole loop in miniature:** search, learn, invent, inherit, transfer, with permits and records | [Demo and 24-seed study](https://github.com/cainstudio/cain42-unified-loop-demo) |
 | **Engines that pass knowledge to later generations** and repay the cost while their world stays the same | [CIE-1, v1.0.0](https://github.com/cainstudio/cain42-cie-1-inheritance-study/releases/tag/v1.0.0) |
+| **A registry and dashboard of generations,** scored on solving and improving separately | [Dashboard](https://cainstudio.github.io/CAIN42-GENERATIONAL-RSI/), [code](https://github.com/cainstudio/CAIN42-GENERATIONAL-RSI) |
 | **A local lab for fair experiments:** freeze a plan, run rivals on equal terms, export proof | [CAIN Studio Lab preview](https://github.com/cainstudio/cain-studio-lab) |
 | **Signed records of blocked and allowed tool calls** | [MCPGate evidence](https://github.com/cainstudio/cain-42-mcpgate) |
 | **A public research record**, including failures and corrections | [Research headquarters](https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14) |
@@ -28,14 +29,7 @@
 **Not built yet:** one integrated system tested on outside tasks, and the hosted Studio workspace for experiments.
 
 ## WHAT MAKES CAIN-42 DIFFERENT
-```mermaid
-flowchart LR
-  G["Intelligence research"] --> I["Find and invent"] --> T["Fair test at equal compute"]
-  T -->|passes| H["Inherit"] --> G
-  T -->|fails| F["Publish the failure"] --> G
-  P["Permits: CAIN decides, MCPGate enforces"] -.-> I
-  T --> E["Evidence anyone can check"]
-```
+![Diagram: research engines feed fair tests, what passes is inherited and feeds the engines. Supported by CAIN Studio, MCPGate, ClawX and public evidence](assets/platform.svg)
 1. **Improvement has to survive a fair rival.** A higher score bought with more compute does not count.
 2. **Knowledge is inherited, and the inheritance is tested,** including when it does harm.
 3. **The improver itself is on trial.** We ask whether a system gets better at improving, not only better at tasks.
@@ -49,6 +43,7 @@ Each part exists elsewhere. The bet is on joining them, and so far **joining the
 |---|---|---|
 | Does it learn from its own work? | **Yes, where tasks share structure:** 9 to 14 more solved per 100 | [ONJOB-1](https://github.com/cainstudio/cain42-onjob-1-learning-study) |
 | Does inherited knowledge help? | **Yes, in a stable world:** +12.9 points. It fades or harms when the world changes | [CIE-1](https://github.com/cainstudio/cain42-cie-1-inheritance-study) |
+| Do gains speed up over generations? | **No.** In the stable world they slowed. When the world changed, generations got worse | [Generations](https://github.com/cainstudio/CAIN42-GENERATIONAL-RSI/blob/main/REPORT.md) |
 | Does knowledge carry to another domain? | **In one small demo, by design:** +26.0 points. Not shown between real domains | [Unified loop](https://github.com/cainstudio/cain42-unified-loop-demo) |
 | Does the whole beat its parts? | **No:** +0.7 points in the demo, pass mark 3 | [Unified loop](https://github.com/cainstudio/cain42-unified-loop-demo) |
 | Does the improver improve itself? | **Not shown.** A matched test is running. Early signs: better at improving solvers, not at improving improvers. Three outside systems report positive results | [IMPROVER-1](https://github.com/cainstudio/cain42-improver-1-self-improvement-test), [comparison](https://github.com/cainstudio/cain42-project-genesis-omega/blob/main/competitors/COMPETITOR_INTELLIGENCE_REPORT.md) |
