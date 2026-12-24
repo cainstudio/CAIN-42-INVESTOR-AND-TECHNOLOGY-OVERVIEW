@@ -13,11 +13,18 @@
 | **Where is it going?** | One system that beats its separate parts on unfamiliar problems, inside a platform that teams pay for |
 | **How does it make money?** | Studio subscriptions, MCPGate licences and assessments. [Business case](BUSINESS_CASE.md) |
 
-## Audit result, 24 December 2026: three PASS, two certificates
+## Audit result, 24 December 2026: two certificates, confirmed twice, and three PASS
 
-**Grokbot's fifth audit gave CAIN-42 three PASS attestations, a separate PASS for nine of our security libraries, and two formal certificates.** It worked on its own Linux machine, from fresh anonymous copies of our public repositories, deleted our published RSI-X outputs and regenerated all 200 covered files identically.
+**Grokbot certified the reproducibility and the evidence integrity of CAIN-42 twice, in its fifth and sixth audits.** The fifth also gave three PASS attestations and a separate PASS to nine of our eleven audited security repositories. Grokbot worked on its own Linux machine from public copies, and regenerated all 200 covered RSI-X files identically.
 
-| Area | Second | Third | Fourth | **Fifth** |
+| Certificate | Fifth audit | **Sixth audit** |
+|---|---|---|
+| Reproducibility | CERTIFIED | **CERTIFIED** |
+| Evidence and release integrity | CERTIFIED | **CERTIFIED** |
+| Security of the public libraries | NOT CERTIFIED: 11 open test cases | **NOT CERTIFIED:** 16 new test cases in two libraries. The 11 are fixed |
+| Overall public release | NOT CERTIFIED | **NOT CERTIFIED:** blocked only by the line above |
+
+| Attestation | Second | Third | Fourth | **Fifth (latest)** |
 |---|---|---|---|---|
 | Rerunning the RSI-X campaigns: 200 of 200 covered files identical | ADVERSE | QUALIFIED | PASS | **PASS** |
 | Evidence integrity: every one of 64 forged copies rejected | ADVERSE | ADVERSE | QUALIFIED | **PASS** |
@@ -25,14 +32,9 @@
 | Security fixes: 9 of 11 repositories PASS on their own | ADVERSE | QUALIFIED | QUALIFIED | **QUALIFIED** |
 | Overall opinion | ADVERSE | ADVERSE | QUALIFIED | **QUALIFIED** |
 
-| Certificate | Verdict |
-|---|---|
-| Reproducibility | **CERTIFIED** |
-| Evidence and release integrity | **CERTIFIED** |
-| Security of the public libraries | NOT CERTIFIED: 11 open test cases in two libraries |
-| Overall public release | NOT CERTIFIED: needs all three above |
+**Next.** CAIN has fixed all 16 test cases in version 0.5.0 of the two libraries. **Nobody outside CAIN has retested them yet**; a seventh audit is the next step.
 
-**What this means.** Our published numbers for these two studies come out the same when our code is run again, and altered copies are detected. It does not show recursive self-improvement or AGI, and Grokbot states that it is not independent scientific replication. The RSE-3 result itself is negative. Grokbot is an external AI auditor working at our request; it reports no payment and no control by us. [Full result, exact versions, signing key and open points](https://github.com/cainstudio/cain-42-rsi-x/blob/main/FIFTH_SCAN_RESULT.md).
+**What this means.** Our published numbers for these two studies come out the same when our code is run again, and altered copies are detected. It does not show recursive self-improvement or AGI, and Grokbot states that it is not independent scientific replication. The RSE-3 result itself is negative. Grokbot is an external AI auditor working at our request; it reports no payment and no control by us. [Sixth audit: full result and limits](AUDIT_SCAN_6.md) · [Fifth audit](https://github.com/cainstudio/cain-42-rsi-x/blob/main/FIFTH_SCAN_RESULT.md).
 
 ## Find your way
 | | | |
@@ -110,7 +112,7 @@ Most results come from puzzles we made. [Every claim with the evidence against i
 | 2. Unfamiliar tasks | 10 of 400, 0 of 120 | Beats fair baselines in 3 outside fields, and adds 5 points to a strong model |
 | 3. A better improver, made by itself | Not shown: first study failed its main test | Passes in two different studies |
 | 4. Outside reruns | One, of an older engine | Three, of recent studies, with public output |
-| 5. Outside security test | AI audit of 11 public repositories: [QUALIFIED](#audit-result-24-december-2026-three-pass-two-certificates). None by people, none of the product | One, with findings fixed |
+| 5. Outside security test | AI audit of 11 public repositories: [9 PASS, 2 QUALIFIED](#audit-result-24-december-2026-two-certificates-confirmed-twice-and-three-pass). None by people, none of the product | One, with findings fixed |
 | 6. Studio research workspace | Local preview | 8 of 10 outside users finish a comparison alone |
 | 7. Paying pilots | None shown yet | 3, with 1 renewed |
 
@@ -129,7 +131,7 @@ Most results come from puzzles we made. [Every claim with the evidence against i
 ## Main risks
 - The central research question may come out negative.
 - Nearly all evidence is internal and on made-up tasks. AI agents (mainly Claude) design and check much of it.
-- No certification, no security test by outside people, no patents filed.
+- No industry certification such as SOC 2 or ISO 27001, no security test by outside people, no patents filed. The two certificates above come from an AI auditor.
 - A small team and a small compute budget.
 
 ## What more funding would speed up
@@ -138,7 +140,7 @@ Legal review first, then outside proof, then first pilots, then larger tests wit
 ## Where to go next
 | You are | Start with |
 |---|---|
-| **An investor** | [Business case](BUSINESS_CASE.md), [milestones](MILESTONES.md), [audit](AUDIT.md) |
+| **An investor** | [Business case](BUSINESS_CASE.md), [milestones](MILESTONES.md), [latest outside audit](AUDIT_SCAN_6.md), [self-assessment](AUDIT.md) |
 | **A technical reviewer** | [Demos](DEMOS.md), then [architecture](ARCHITECTURE.md) |
 | **A researcher** | [How to challenge a result](https://github.com/cainstudio/cainstudio/blob/main/RESEARCHERS.md) |
 | **A possible customer** | [Assessment](https://cainstudio.online/assessment/) or [book a demo](https://cainstudio.online/book-demo) |
