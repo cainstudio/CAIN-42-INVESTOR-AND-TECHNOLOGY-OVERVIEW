@@ -114,7 +114,7 @@ Most results come from puzzles we made. [Every claim with the evidence against i
 | 2. Unfamiliar tasks | 10 of 400, 0 of 120 | Beats fair baselines in 3 outside fields, and adds 5 points to a strong model |
 | 3. A better improver, made by itself | Not shown: first study failed its main test | Passes in two different studies |
 | 4. Outside reruns | One, of an older engine | Three, of recent studies, with public output |
-| 5. Outside security test | AI audit of 11 public repositories: [10 PASS, 1 QUALIFIED](#audit-result-24-december-2026-two-certificates-confirmed-three-times-and-three-pass). None by people, none of the product | One, with findings fixed |
+| 5. Outside security test | AI audit of 11 public repositories: [10 PASS, 1 QUALIFIED](#audit-result-24-december-2026-two-certificates-confirmed-four-times-and-three-pass). None by people, none of the product | One, with findings fixed |
 | 6. Studio research workspace | Local preview | 8 of 10 outside users finish a comparison alone |
 | 7. Paying pilots | None shown yet | 3, with 1 renewed |
 
