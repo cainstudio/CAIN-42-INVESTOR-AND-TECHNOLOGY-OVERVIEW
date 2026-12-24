@@ -1,4 +1,6 @@
 # Sixth Grokbot audit, 24 December 2026
+> A newer audit exists: [seventh audit](AUDIT_SCAN_7.md). It confirmed that all 16 cases below are fixed.
+
 **Reproducibility: CERTIFIED. Evidence and release integrity: CERTIFIED. Security of the public libraries: NOT CERTIFIED. Overall public release: NOT CERTIFIED.**
 
 Grokbot is an external AI auditor. It worked at our request, on its own Linux machine and with its own signing keys, and reports no payment and no control by us. It judged by the same written criteria as in the fifth audit. This page is CAIN's summary of its report.
