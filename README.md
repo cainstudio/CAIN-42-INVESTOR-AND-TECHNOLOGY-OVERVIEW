@@ -13,6 +13,20 @@
 | **Where is it going?** | One system that beats its separate parts on unfamiliar problems, inside a platform that teams pay for |
 | **How does it make money?** | Studio subscriptions, MCPGate licences and assessments. [Business case](BUSINESS_CASE.md) |
 
+## Audit result, 24 December 2026: two PASS, no ADVERSE
+
+Grokbot, an AI auditor working at our request, finished its fourth audit of our public repositories. The second audit ended ADVERSE.
+
+| Area | Second | Third | **Fourth** |
+|---|---|---|---|
+| Rerunning the RSI-X campaigns: 200 of 200 covered files identical | ADVERSE | QUALIFIED | **PASS** |
+| Rerunning the RSE-3 study: every row matches the corrected table | not tested | QUALIFIED | **PASS** |
+| Evidence integrity | ADVERSE | ADVERSE | **QUALIFIED** |
+| Security fixes in 11 repositories | ADVERSE | QUALIFIED | **QUALIFIED** |
+| Overall opinion | ADVERSE | ADVERSE | **QUALIFIED** |
+
+**What this means.** Our published numbers for these two studies come out the same when our code is run again. It does not show recursive self-improvement or AGI, and it is not independent scientific replication. The RSE-3 result itself is negative. [Scope, exact versions, fixes and open points](https://github.com/cainstudio/cain-42-rsi-x/blob/main/FIFTH_SCAN_README.md).
+
 ## Find your way
 | | | |
 |---|---|---|
@@ -89,7 +103,7 @@ Most results come from puzzles we made. [Every claim with the evidence against i
 | 2. Unfamiliar tasks | 10 of 400, 0 of 120 | Beats fair baselines in 3 outside fields, and adds 5 points to a strong model |
 | 3. A better improver, made by itself | Not shown: first study failed its main test | Passes in two different studies |
 | 4. Outside reruns | One, of an older engine | Three, of recent studies, with public output |
-| 5. Outside security test | None | One, with findings fixed |
+| 5. Outside security test | AI audit of 11 public repositories: [QUALIFIED](#audit-result-24-december-2026-two-pass-no-adverse). None by people, none of the product | One, with findings fixed |
 | 6. Studio research workspace | Local preview | 8 of 10 outside users finish a comparison alone |
 | 7. Paying pilots | None shown yet | 3, with 1 renewed |
 
@@ -108,7 +122,7 @@ Most results come from puzzles we made. [Every claim with the evidence against i
 ## Main risks
 - The central research question may come out negative.
 - Nearly all evidence is internal and on made-up tasks. AI agents (mainly Claude) design and check much of it.
-- No certification, no outside security test, no patents filed.
+- No certification, no security test by outside people, no patents filed.
 - A small team and a small compute budget.
 
 ## What more funding would speed up
