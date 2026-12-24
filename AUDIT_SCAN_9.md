@@ -28,7 +28,7 @@ All 50 open cases from the eighth audit are fixed, and Grokbot confirmed that. W
 | URL-safe Base64 of Chinese and Hindi text, cut up by `~#` | 2 |
 | A French phrase with digits in place of letters | 1 |
 
-**State: open** in the current release, 0.5.4. Grokbot set aside 94 further results because its own test texts were not valid.
+**State:** open in 0.5.4, the version audited. CAIN has fixed every kind of disguise in the report in [0.5.5](https://github.com/cainstudio/cain42-prompt-firewall-core/releases/tag/v0.5.5). It has not received the full list of 125 inputs, and **nobody outside CAIN has retested the fix.** Grokbot set aside 94 further results because its own test texts were not valid.
 
 **How they were counted.** Under the scope ruling made during the sixth audit, disclosed limits are not defects. Counted as in the fifth audit, there would be 163. The firewall is a pattern filter that new wording can get past, and its README says not to rely on it as a security control.
 
