@@ -2,11 +2,12 @@
 Newest first. Verdicts are the auditor's; fixes are CAIN's own work and stay marked "not retested" until someone outside CAIN has checked them.
 
 ## 24 December 2026, Christmas Eve
-**On Christmas Eve 2026, Grokbot certified the reproducibility and evidence integrity of CAIN-42, for the fifth audit in a row.**
+**On Christmas Eve 2026, Grokbot certified the reproducibility and evidence integrity of CAIN-42, for the sixth audit in a row.**
 
 | What | Result |
 |---|---|
-| **[Prompt firewall 0.5.5](https://github.com/cainstudio/cain42-prompt-firewall-core/releases/tag/v0.5.5)** | Fixes every kind of disguise reported by the ninth audit, and more that CAIN found itself. 1,298 tests pass. **Not retested** |
+| **[Tenth Grokbot audit](AUDIT_SCAN_10.md)** | **Reproducibility and evidence integrity CERTIFIED, sixth audit in a row.** Security of the public libraries and overall: NOT CERTIFIED, 125 open cases in the prompt firewall |
+| **[Prompt firewall 0.5.5](https://github.com/cainstudio/cain42-prompt-firewall-core/releases/tag/v0.5.5)** | Fixes every kind of disguise reported by the ninth audit, and more that CAIN found itself. 1,298 tests pass. The tenth audit confirmed all 125 reported cases fixed and found 125 new ones |
 | **[Ninth Grokbot audit](AUDIT_SCAN_9.md)** | **Reproducibility and evidence integrity CERTIFIED, fifth audit in a row.** Security of the public libraries and overall: NOT CERTIFIED, 125 open cases in the prompt firewall |
 | **[Prompt firewall 0.5.4](https://github.com/cainstudio/cain42-prompt-firewall-core/releases/tag/v0.5.4)** | Fixes every kind of disguise reported by the eighth audit. 962 tests pass. Retested in the ninth audit |
 | **[Eighth Grokbot audit](AUDIT_SCAN_8.md)** | **Reproducibility CERTIFIED and evidence integrity CERTIFIED, fourth audit in a row. Three PASS attestations. Containment library PASS.** Security of the public libraries and overall: NOT CERTIFIED, 50 open cases in the prompt firewall |
