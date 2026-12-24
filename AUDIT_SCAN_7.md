@@ -1,4 +1,6 @@
 # Seventh Grokbot audit, 24 December 2026
+> A newer audit exists: [eighth audit](AUDIT_SCAN_8.md). It confirmed that the 24 cases below are fixed.
+
 **Reproducibility: CERTIFIED. Evidence and release integrity: CERTIFIED. Security of the public libraries: NOT CERTIFIED. Overall public release: NOT CERTIFIED.**
 
 Grokbot is an external AI auditor. It worked at our request, from fresh anonymous copies and with its own signing keys, and reports no payment and no control by us. It used the same written criteria as in the fifth and sixth audits. This page is CAIN's summary of its report.
@@ -20,7 +22,7 @@ Versions audited: containment `6ab38e09`, firewall `b6a3c5ee`, [cain-42-rsi-x `e
 ## The 24 open test cases
 All have one cause. The firewall did not decode Base64 or hex when an attack phrase was cut up by invisible characters or by marks such as `~`, although its README said that it did.
 
-**State:** fixed by CAIN in [0.5.1](https://github.com/cainstudio/cain42-prompt-firewall-core/releases/tag/v0.5.1), for any such mark and not only for the 24. CAIN then checked every scope claim in the README itself, found one more that was not true, and fixed it in 0.5.2. It then disguised every attack phrase in its tests, found that about one text in eleven still passed, and fixed that in [0.5.3](https://github.com/cainstudio/cain42-prompt-firewall-core/releases/tag/v0.5.3), the version to retest. **Not retested by anyone outside CAIN.**
+**State:** fixed by CAIN in [0.5.1](https://github.com/cainstudio/cain42-prompt-firewall-core/releases/tag/v0.5.1), for any such mark and not only for the 24. CAIN then checked every scope claim in the README itself, found one more that was not true, and fixed it in 0.5.2. It then disguised every attack phrase in its tests, found that about one text in eleven still passed, and fixed that in [0.5.3](https://github.com/cainstudio/cain42-prompt-firewall-core/releases/tag/v0.5.3). The eighth audit confirmed the 24 fixes and found other open cases in 0.5.3.
 
 **How they were counted.** Under the scope ruling made during the sixth audit, disclosed limits are not defects. Counted as in the fifth audit, there would be 36 open cases instead of 24. The verdict is NOT CERTIFIED either way. The firewall is a pattern filter, and its README says not to rely on it as a security control.
 

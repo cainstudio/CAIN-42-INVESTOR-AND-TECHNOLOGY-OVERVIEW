@@ -13,18 +13,18 @@
 | **Where is it going?** | One system that beats its separate parts on unfamiliar problems, inside a platform that teams pay for |
 | **How does it make money?** | Studio subscriptions, MCPGate licences and assessments. [Business case](BUSINESS_CASE.md) |
 
-## Audit result, 24 December 2026: two certificates, confirmed three times, and three PASS
+## Audit result, 24 December 2026: two certificates, confirmed four times, and three PASS
 
-**On Christmas Eve 2026, Grokbot certified the reproducibility and evidence integrity of CAIN-42.** It did so in three audits in a row. In the latest, the seventh, it also repeated three PASS attestations, and passed our containment library with 0 open defects. Counting the fifth and seventh audits together, 10 of the 11 audited security repositories have a PASS of their own. Grokbot worked from fresh anonymous copies, and regenerated all 200 covered RSI-X files identically.
+**On Christmas Eve 2026, Grokbot certified the reproducibility and evidence integrity of CAIN-42.** It did so in four audits in a row. In the latest, the eighth, it also repeated three PASS attestations, and passed our containment library with 0 open defects. Counting the fifth, seventh and eighth audits together, 10 of the 11 audited security repositories have a PASS of their own. Grokbot worked from fresh anonymous copies, and regenerated all 200 covered RSI-X files identically.
 
-| Certificate | Fifth audit | Sixth audit | **Seventh audit** |
-|---|---|---|---|
-| Reproducibility | CERTIFIED | CERTIFIED | **CERTIFIED** |
-| Evidence and release integrity | CERTIFIED | CERTIFIED | **CERTIFIED** |
-| Security of the public libraries | NOT CERTIFIED: 11 open test cases | NOT CERTIFIED: 16 open test cases | **NOT CERTIFIED:** 24 open test cases with one cause, in the prompt firewall. The earlier ones are fixed |
-| Overall public release | NOT CERTIFIED | NOT CERTIFIED | **NOT CERTIFIED:** blocked only by the line above |
+| Certificate | Fifth audit | Sixth audit | Seventh audit | **Eighth audit** |
+|---|---|---|---|---|
+| Reproducibility | CERTIFIED | CERTIFIED | CERTIFIED | **CERTIFIED** |
+| Evidence and release integrity | CERTIFIED | CERTIFIED | CERTIFIED | **CERTIFIED** |
+| Security of the public libraries | NOT CERTIFIED: 11 open test cases | NOT CERTIFIED: 16 open test cases | NOT CERTIFIED: 24 open test cases | **NOT CERTIFIED:** 50 open test cases, all in the prompt firewall. The earlier ones are fixed |
+| Overall public release | NOT CERTIFIED | NOT CERTIFIED | NOT CERTIFIED | **NOT CERTIFIED:** blocked only by the line above |
 
-| Attestation | Third | Fourth | Fifth | **Seventh** |
+| Attestation | Third | Fourth | Fifth and seventh | **Eighth** |
 |---|---|---|---|---|
 | Rerunning the RSI-X campaigns: 200 of 200 covered files identical | QUALIFIED | PASS | PASS | **PASS** |
 | Evidence integrity: every one of 64 forged copies rejected | ADVERSE | QUALIFIED | PASS | **PASS** |
@@ -34,9 +34,9 @@
 
 The sixth audit did not assess the attestations. The second audit was ADVERSE.
 
-**Next.** CAIN has fixed the cause of the 24 test cases; the current release is prompt firewall 0.5.3. **Nobody outside CAIN has retested it yet**; an eighth audit is the next step.
+**Next.** CAIN is working on the 50 test cases, which are open in the current prompt firewall release, 0.5.3. A ninth audit will follow the fix.
 
-**What this means.** Our published numbers for these two studies come out the same when our code is run again, and altered copies are detected. It does not show recursive self-improvement or AGI, and it is not independent scientific replication. The RSE-3 result itself is negative. Grokbot is an external AI auditor working at our request; it reports no payment and no control by us. [Seventh audit: full result and limits](AUDIT_SCAN_7.md) · [Sixth](AUDIT_SCAN_6.md) · [Fifth](https://github.com/cainstudio/cain-42-rsi-x/blob/main/FIFTH_SCAN_RESULT.md).
+**What this means.** Our published numbers for these two studies come out the same when our code is run again, and altered copies are detected. It does not show recursive self-improvement or AGI, and it is not independent scientific replication. The RSE-3 result itself is negative. Grokbot is an external AI auditor working at our request; it reports no payment and no control by us. [Eighth audit: full result and limits](AUDIT_SCAN_8.md) · [Seventh](AUDIT_SCAN_7.md) · [Sixth](AUDIT_SCAN_6.md) · [Fifth](https://github.com/cainstudio/cain-42-rsi-x/blob/main/FIFTH_SCAN_RESULT.md).
 
 ## Find your way
 | | | |
@@ -142,7 +142,7 @@ Legal review first, then outside proof, then first pilots, then larger tests wit
 ## Where to go next
 | You are | Start with |
 |---|---|
-| **An investor** | [Business case](BUSINESS_CASE.md), [milestones](MILESTONES.md), [latest outside audit](AUDIT_SCAN_7.md), [self-assessment](AUDIT.md) |
+| **An investor** | [Business case](BUSINESS_CASE.md), [milestones](MILESTONES.md), [latest outside audit](AUDIT_SCAN_8.md), [self-assessment](AUDIT.md) |
 | **A technical reviewer** | [Demos](DEMOS.md), then [architecture](ARCHITECTURE.md) |
 | **A researcher** | [How to challenge a result](https://github.com/cainstudio/cainstudio/blob/main/RESEARCHERS.md) |
 | **A possible customer** | [Assessment](https://cainstudio.online/assessment/) or [book a demo](https://cainstudio.online/book-demo) |
