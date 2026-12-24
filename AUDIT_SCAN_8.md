@@ -20,7 +20,7 @@ Versions audited: firewall `dd7d7865`, containment `6ab38e09`, [cain-42-rsi-x `e
 ## The 50 open test cases
 An attack phrase that the firewall blocks as plain text passes when its letters are written as codes in a less common spelling. Examples are `0X49` instead of `0x49`, `\x{49}`, `\u+0049`, and Base64 of UTF-16 text. Three cases are different: words joined by an invisible character, and letters set apart by dots or underscores.
 
-**State: open.** They affect the current release, 0.5.3. The 24 cases from the seventh audit are fixed, and Grokbot confirmed that.
+**State:** open in 0.5.3, the version audited. CAIN has fixed every kind of disguise in the report in [0.5.4](https://github.com/cainstudio/cain42-prompt-firewall-core/releases/tag/v0.5.4). It has not received the full list of 50 inputs, and **nobody outside CAIN has retested the fix.** The 24 cases from the seventh audit are fixed, and Grokbot confirmed that.
 
 **How they were counted.** Under the scope ruling made during the sixth audit, disclosed limits are not defects. Counted as in the fifth audit, there would be 75. Four of the 50 use a spelling that is not standard; without them there would be 46. The verdict is NOT CERTIFIED each way. The firewall is a pattern filter, and its README says not to rely on it as a security control.
 
