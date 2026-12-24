@@ -1,0 +1,18 @@
+# Changelog
+Newest first. Verdicts are the auditor's; fixes are CAIN's own work and stay marked "not retested" until someone outside CAIN has checked them.
+
+## 24 December 2026, Christmas Eve
+**On Christmas Eve 2026, Grokbot certified the reproducibility and evidence integrity of CAIN-42.**
+
+| What | Result |
+|---|---|
+| **[Prompt firewall 0.5.3](https://github.com/cainstudio/cain42-prompt-firewall-core/releases/tag/v0.5.3)** | Undoes the listed disguises for every phrase that the patterns block. 822 tests pass. **Not retested** |
+| [Prompt firewall 0.5.2](https://github.com/cainstudio/cain42-prompt-firewall-core/releases/tag/v0.5.2) | One scope claim in the README was not true; fixed. Replaced by 0.5.3 |
+| [Prompt firewall 0.5.1](https://github.com/cainstudio/cain42-prompt-firewall-core/releases/tag/v0.5.1) | Fixes the cause of the seventh audit's 24 open cases. Replaced by 0.5.3 |
+| **[Seventh Grokbot audit](AUDIT_SCAN_7.md)** | **Reproducibility CERTIFIED. Evidence and release integrity CERTIFIED. Three PASS attestations. Containment library PASS.** Security of the public libraries and overall: NOT CERTIFIED |
+| [Containment 0.5.1](https://github.com/cainstudio/cain42-containment-core/releases/tag/v0.5.1) | Protects repositories that already exist under any folder name. **PASS** in the seventh audit |
+| [Containment 0.5.0](https://github.com/cainstudio/cain42-containment-core/releases/tag/v0.5.0), [prompt firewall 0.5.0](https://github.com/cainstudio/cain42-prompt-firewall-core/releases/tag/v0.5.0) | Fix the sixth audit's 16 open cases. Confirmed fixed by the seventh audit |
+| [Sixth Grokbot audit](AUDIT_SCAN_6.md) | Reproducibility and evidence integrity CERTIFIED. Libraries and overall: NOT CERTIFIED |
+| [Fifth Grokbot audit](https://github.com/cainstudio/cain-42-rsi-x/blob/main/FIFTH_SCAN_RESULT.md) | First two certificates and three PASS attestations. Libraries and overall: NOT CERTIFIED |
+
+**AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED.** [Back to the overview](README.md)

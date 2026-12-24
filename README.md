@@ -15,7 +15,7 @@
 
 ## Audit result, 24 December 2026: two certificates, confirmed three times, and three PASS
 
-**Grokbot certified the reproducibility and the evidence integrity of CAIN-42 in three audits in a row.** In its seventh audit it also repeated three PASS attestations, and passed our containment library with 0 open defects. Counting the fifth and seventh audits together, 10 of the 11 audited security repositories have a PASS of their own. Grokbot worked from fresh anonymous copies, and regenerated all 200 covered RSI-X files identically.
+**On Christmas Eve 2026, Grokbot certified the reproducibility and evidence integrity of CAIN-42.** It did so in three audits in a row. In the latest, the seventh, it also repeated three PASS attestations, and passed our containment library with 0 open defects. Counting the fifth and seventh audits together, 10 of the 11 audited security repositories have a PASS of their own. Grokbot worked from fresh anonymous copies, and regenerated all 200 covered RSI-X files identically.
 
 | Certificate | Fifth audit | Sixth audit | **Seventh audit** |
 |---|---|---|---|
@@ -34,7 +34,7 @@
 
 The sixth audit did not assess the attestations. The second audit was ADVERSE.
 
-**Next.** CAIN has fixed the cause of the 24 test cases; the current release is prompt firewall 0.5.2. **Nobody outside CAIN has retested it yet**; an eighth audit is the next step.
+**Next.** CAIN has fixed the cause of the 24 test cases; the current release is prompt firewall 0.5.3. **Nobody outside CAIN has retested it yet**; an eighth audit is the next step.
 
 **What this means.** Our published numbers for these two studies come out the same when our code is run again, and altered copies are detected. It does not show recursive self-improvement or AGI, and it is not independent scientific replication. The RSE-3 result itself is negative. Grokbot is an external AI auditor working at our request; it reports no payment and no control by us. [Seventh audit: full result and limits](AUDIT_SCAN_7.md) · [Sixth](AUDIT_SCAN_6.md) · [Fifth](https://github.com/cainstudio/cain-42-rsi-x/blob/main/FIFTH_SCAN_RESULT.md).
 
@@ -149,4 +149,4 @@ Legal review first, then outside proof, then first pilots, then larger tests wit
 
 **Investor contact:** [talosai2026@gmail.com](mailto:talosai2026@gmail.com), or [book a meeting](https://cainstudio.online/book-demo) and say that it is an investor inquiry. Security reports: [policy](https://cainstudio.online/.well-known/security.txt).
 
-**Newest research program:** [five connected improvement loops](https://github.com/cainstudio/CAIN42-OMEGA-ULTIMATE-RSI-INTELLIGENCE-LOOPS), opened today. Exact versions of everything cited are in [EVIDENCE.md](EVIDENCE.md). Work status is in [STATUS.md](STATUS.md).
+**Newest research program:** [five connected improvement loops](https://github.com/cainstudio/CAIN42-OMEGA-ULTIMATE-RSI-INTELLIGENCE-LOOPS), opened today. Exact versions of everything cited are in [EVIDENCE.md](EVIDENCE.md). Work status is in [STATUS.md](STATUS.md). Changes are in [CHANGELOG.md](CHANGELOG.md).

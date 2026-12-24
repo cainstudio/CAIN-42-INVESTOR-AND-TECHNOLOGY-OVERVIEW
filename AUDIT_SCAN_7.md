@@ -20,7 +20,7 @@ Versions audited: containment `6ab38e09`, firewall `b6a3c5ee`, [cain-42-rsi-x `e
 ## The 24 open test cases
 All have one cause. The firewall did not decode Base64 or hex when an attack phrase was cut up by invisible characters or by marks such as `~`, although its README said that it did.
 
-**State:** fixed by CAIN in [0.5.1](https://github.com/cainstudio/cain42-prompt-firewall-core/releases/tag/v0.5.1), for any such mark and not only for the 24. CAIN then checked every scope claim in the README itself, found one more that was not true, and fixed it in [0.5.2](https://github.com/cainstudio/cain42-prompt-firewall-core/releases/tag/v0.5.2). **Not retested by anyone outside CAIN.**
+**State:** fixed by CAIN in [0.5.1](https://github.com/cainstudio/cain42-prompt-firewall-core/releases/tag/v0.5.1), for any such mark and not only for the 24. CAIN then checked every scope claim in the README itself, found one more that was not true, and fixed it in 0.5.2. It then disguised every attack phrase in its tests, found that about one text in eleven still passed, and fixed that in [0.5.3](https://github.com/cainstudio/cain42-prompt-firewall-core/releases/tag/v0.5.3), the version to retest. **Not retested by anyone outside CAIN.**
 
 **How they were counted.** Under the scope ruling made during the sixth audit, disclosed limits are not defects. Counted as in the fifth audit, there would be 36 open cases instead of 24. The verdict is NOT CERTIFIED either way. The firewall is a pattern filter, and its README says not to rely on it as a security control.
 
