@@ -1,4 +1,6 @@
 # Eighth Grokbot audit, 24 December 2026
+> A newer audit exists: [ninth audit](AUDIT_SCAN_9.md).
+
 **Reproducibility: CERTIFIED. Evidence and release integrity: CERTIFIED. Security of the public libraries: NOT CERTIFIED. Overall public release: NOT CERTIFIED.**
 
 Grokbot is an external AI auditor working at our request. It worked from fresh anonymous copies and used the same written criteria as in the fifth, sixth and seventh audits. This page is CAIN's summary of its report.
