@@ -36,7 +36,7 @@ The sixth audit did not assess the attestations. The second audit was ADVERSE.
 
 **Firewall progress.** All 125 firewall cases from the ninth audit are confirmed fixed, and none of 10,576 earlier test cases failed again. New probes found 125 different cases.
 
-**Next.** CAIN is working on the 125 new cases, which are open in the current prompt firewall release, 0.5.5.
+**Final audit.** The tenth audit concludes this series, and no further one is planned. Its 125 new cases remain open in prompt firewall 0.5.5, which should not be relied on as a security control.
 
 **What this means.** Our published numbers for these two studies come out the same when our code is run again, and altered copies are detected. It does not show recursive self-improvement or AGI, and it is not independent scientific replication. The RSE-3 result itself is negative. Grokbot is an external AI auditor working at our request; it reports no payment and no control by us. [Tenth audit: full result and limits](AUDIT_SCAN_10.md) · [Ninth](AUDIT_SCAN_9.md) · [Eighth](AUDIT_SCAN_8.md) · [Seventh](AUDIT_SCAN_7.md) · [Sixth](AUDIT_SCAN_6.md) · [Fifth](https://github.com/cainstudio/cain-42-rsi-x/blob/main/FIFTH_SCAN_RESULT.md).
 
