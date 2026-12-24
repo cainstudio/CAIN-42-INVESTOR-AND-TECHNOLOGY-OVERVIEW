@@ -16,12 +16,14 @@ Exact versions: [cain-42-rsi-x at `e49e58d`](https://github.com/cainstudio/cain-
 ## The 16 open test cases
 | Library audited | Open | What got through | State |
 |---|---|---|---|
-| [cain42-containment-core](https://github.com/cainstudio/cain42-containment-core) 0.4.0 | 1 | A planted Git repository could run a command when `git status` was used | Fixed by CAIN in [0.5.0](https://github.com/cainstudio/cain42-containment-core/releases/tag/v0.5.0). **Not retested** |
+| [cain42-containment-core](https://github.com/cainstudio/cain42-containment-core) 0.4.0 | 1 | A planted Git repository could run a command when `git status` was used | Fixed by CAIN in 0.5.0, with a related gap closed in [0.5.1](https://github.com/cainstudio/cain42-containment-core/releases/tag/v0.5.1). **Not retested** |
 | [cain42-prompt-firewall-core](https://github.com/cainstudio/cain42-prompt-firewall-core) 0.4.0 | 15 | Known attack phrases in disguise: look-alike letters, escape codes, split encodings, simple ciphers, a quoted-phrase exemption | All 15 blocked in [0.5.0](https://github.com/cainstudio/cain42-prompt-firewall-core/releases/tag/v0.5.0). **Not retested** |
 
 Each case is now a regression test in its library.
 
 **How the firewall was counted.** While the audit was running, our side asked for a ruling, recorded at 08:26 PST: an attack in completely new wording is a disclosed limit, not a defect. Counted as in the fifth audit, the firewall would have 27 open cases instead of 15. The verdict is NOT CERTIFIED either way. The firewall is a pattern filter, and its README says not to rely on it as a security control.
+
+**Help from the auditor.** After this audit, Grokbot also sent CAIN suggested patches for both libraries. CAIN had already released its own fixes and did not use the patch code, but its cases revealed the related gap closed in 0.5.1.
 
 ## What this does not cover
 - **Science.** Rerunning our code is not independent replication, of which there are 0. The audit supports no claim of AGI or recursive self-improvement.
