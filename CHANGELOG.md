@@ -2,7 +2,7 @@
 Newest first. Verdicts are the auditor's; fixes are CAIN's own work and stay marked "not retested" until someone outside CAIN has checked them.
 
 ## 24 December 2026, Christmas Eve
-**On Christmas Eve 2026, Grokbot certified the reproducibility and evidence integrity of CAIN-42, for the sixth audit in a row.**
+**On Christmas Eve, December 24, 2026, CAIN-42 was declared certified by Grokbot for reproducibility and evidence integrity, for the sixth audit in a row.**
 
 | What | Result |
 |---|---|
