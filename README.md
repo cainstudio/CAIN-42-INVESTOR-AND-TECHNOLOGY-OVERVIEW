@@ -1,7 +1,7 @@
 # CAIN-42 | THE INTELLIGENCE EVOLUTION OBSERVATORY
 ## Building the Infrastructure for General Intelligence
 ### Certified reproducible. Certified evidence integrity. Six audits in a row.
-By Grokbot, an external AI auditor, December 24, 2026. [What is and is not certified](AUDIT_SCAN_10.md)
+By Grokbot, an external AI auditor, December 24, 2026. [What is and is not certified](AUDIT_SCAN_10.md) · [Machine-readable record](CERTIFICATION.json)
 
 **An AGI research and development platform by FIRME AI CORPORATION.** It develops and tests methods that learn, invent and pass on what they find, and it publishes proof that others can check.
 
