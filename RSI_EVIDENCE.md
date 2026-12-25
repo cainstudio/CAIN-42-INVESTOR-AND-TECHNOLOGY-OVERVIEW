@@ -1,6 +1,8 @@
 # CAIN-42 RSI-X evidence portal
 
-**A governed improvement loop ran end to end on synthetic tasks. Recursive self-improvement remains experimental; AGI is not established.** This index separates CAIN's experiments, external audit verdicts, and the evidence still needed for a stronger scientific claim.
+**Christmas Day, December 25, 2026: FIRME AI CORPORATION published evidence of a closed, governed improvement loop.** CAIN-42 RSI-X ran five generations on synthetic tasks, from signed approval to evaluation, adoption, and inheritance. Synthetic-task score rose from **0.692 to 0.915**. The [public run ledger](https://github.com/cainstudio/cain-42-rsi-x/blob/e09e37a9b740ae3b022be6a1ceb12c51021e6aed/evidence/rsix/stage20/stage20.33-adaptive-improver/adaptive-run-ledger.json.gz) and the rerun instructions below let readers check the evidence.
+
+The governed loop closed; the scientific question remains open. This experiment does not establish that the improver itself improved. **RSI remains experimental; AGI is not established.** This index separates CAIN's experiments, external audit verdicts, and the evidence still needed for a stronger scientific claim.
 
 | Start here | Evidence |
 | --- | --- |
