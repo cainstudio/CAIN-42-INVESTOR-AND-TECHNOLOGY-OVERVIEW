@@ -1,7 +1,7 @@
 # CAIN-42 | THE INTELLIGENCE EVOLUTION OBSERVATORY
 ## Building the Infrastructure for General Intelligence
-### Certified reproducible. Certified evidence integrity. Seven audits in a row.
-By Grokbot, an external AI auditor, December 24, 2026. [What is and is not certified](AUDIT_SCAN_11.md) · [Machine-readable record](CERTIFICATION.json)
+### Scan 12: reproducibility certified; evidence integrity, public library security, and overall release not certified.
+Reported by Grokbot, an external AI auditor, December 25, 2026. [Scan 12 findings](AUDIT_SCAN_12.md) · [Scan 12 machine-readable record](CERTIFICATION_SCAN_12.json) · [Historical Scan 11 record](CERTIFICATION.json)
 
 **An AGI research and development platform by FIRME AI CORPORATION.** It develops and tests methods that learn, invent and pass on what they find, and it publishes proof that others can check.
 
@@ -74,11 +74,11 @@ The sixth audit did not assess the attestations. The second audit was ADVERSE.
 
 **Firewall progress.** Grokbot confirmed that version 0.5.6 blocks all 125 cases of the tenth audit, and none of 23,258 earlier test cases failed again. 19,753 new probes found 27 open cases, down from 125 in each of the two audits before.
 
-**State of the firewall.** The 27 cases are open in [0.5.6](https://github.com/cainstudio/cain42-prompt-firewall-core/releases/tag/v0.5.6), the version audited. By CAIN's own tests, [0.5.7](https://github.com/cainstudio/cain42-prompt-firewall-core/releases/tag/v0.5.7) blocks all 27. **Nobody outside CAIN has tested it.** The package should not be relied on as a security control.
+**State of the firewall.** The 27 Scan 11 cases are open in [0.5.6](https://github.com/cainstudio/cain42-prompt-firewall-core/releases/tag/v0.5.6). Grokbot later reported that [0.5.7](https://github.com/cainstudio/cain42-prompt-firewall-core/releases/tag/v0.5.7) closed all 27 but had 68 new in-scope findings in [Scan 12](AUDIT_SCAN_12.md). The package should not be relied on as a security control.
 
 **What this means.** Our published numbers for these two studies come out the same when our code is run again, and altered copies are detected. It does not show recursive self-improvement or AGI, and it is not independent scientific replication. The RSE-3 result itself is negative. Grokbot is an external AI auditor working at our request; it reports no payment and no control by us. [Eleventh audit: full result and limits](AUDIT_SCAN_11.md) · [Tenth](AUDIT_SCAN_10.md) · [Ninth](AUDIT_SCAN_9.md) · [Eighth](AUDIT_SCAN_8.md) · [Seventh](AUDIT_SCAN_7.md) · [Sixth](AUDIT_SCAN_6.md) · [Fifth](https://github.com/cainstudio/cain-42-rsi-x/blob/main/FIFTH_SCAN_RESULT.md).
 
-### What is certified, and what is not
+### What Scan 11 certified, and what it did not
 Three separate groups. A result in one says nothing about another.
 
 | Group | What belongs to it | State |
@@ -192,7 +192,7 @@ Legal review first, then outside proof, then first pilots, then larger tests wit
 ## Where to go next
 | You are | Start with |
 |---|---|
-| **An investor** | [Business case](BUSINESS_CASE.md), [milestones](MILESTONES.md), [latest outside audit](AUDIT_SCAN_11.md), [self-assessment](AUDIT.md) |
+| **An investor** | [Business case](BUSINESS_CASE.md), [milestones](MILESTONES.md), [latest outside audit](AUDIT_SCAN_12.md), [self-assessment](AUDIT.md) |
 | **A technical reviewer** | [Demos](DEMOS.md), then [architecture](ARCHITECTURE.md) |
 | **A researcher** | [How to challenge a result](https://github.com/cainstudio/cainstudio/blob/main/RESEARCHERS.md) |
 | **A possible customer** | [Assessment](https://cainstudio.online/assessment/) or [book a demo](https://cainstudio.online/book-demo) |
