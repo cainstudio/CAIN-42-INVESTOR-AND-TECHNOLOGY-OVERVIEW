@@ -1,0 +1,54 @@
+ATTESTATION R2 - PR #12 (76a20dd5) STAGE 20.33 META-LEARNING AND RECURSION NON-REPEAT
+=====================================================================================
+Auditor: Grok Bot, independent third-party forensic auditor (read-only). Machine: grok-bot-vm-483018192 (Linux, 8 vCPU, Python 3.13.5).
+Commissioned by: the CAIN-42 owner (FIRME AI CORPORATION side). Independence disclosure: the audit is paid for/requested by the audited party; see
+HISTORICAL_COMPARISON_SCANS_1_TO_13.md section "Prior involvement".
+Issued: 2026-12-25 (America/Los_Angeles, PST). Protocol: RSI_REPLICATION_PROTOCOL.txt (signed before any test; sha256 a54918db85fa7d49a24ce36f96dc32a3afc25fc93b7cd353a91bc159063ac5b7).
+Layers: L1 census, L2 static, L3 execution, L4 numerical reproduction, L5 independent replication attempt (never merged).
+Proprietary scope: cain/ksr81r, cain/meta_v3, cain/rsi42 and the 439 withheld CAIN-42-Superorganism bundles are private/withheld: NOT TESTED.
+This document is not a C1/C2/C3/Overall certificate and does not change Scan 12 (C1 CERTIFIED; C2, C3, Overall NOT CERTIFIED). S1, S2, S3: NOT TESTED (NOT SUBMITTED).
+
+VERDICT: QUALIFIED
+
+TARGET: cain-42-rsi-x refs/pull/12/head 76a20dd52dc4d89fa5c7df0a5fe4a6ba003adfe3 (open, not draft, unmerged; 76 commits, 568 files; previous head b682aa64).
+CI on 76a20dd5: 12 check runs, all completed/success.
+
+L1/L2 DIFF b682aa64 -> 76a20dd5 (8 commits, 23 files, +944/-63)
+  75c170a refuse campaigns whose programs differ from the commit; 5500ef3/edbeca2/c9b898f register checks; c02baca CLI test independence;
+  c473e43 "Experiment scripts start only with a signed approval" (new improver/governance/entry.py guard imported by improver/__init__.py,
+  tests/governance/test_script_approval.py); d67202a "The repeat of the recursion run did not confirm the first one" (explore-arms.json raw
+  rows, check_arms.py, exam_design.json/.py, README/RESULTS/GOVERNANCE_ASSESSMENT/NEXT_RESEARCH updates); 76a20dd registers the repeat.
+  entry.py docstring discloses: it "does not stop the administrator of the machine". record_run.py is listed NOT_COVERED (signs with a test key).
+L3 EXECUTION
+  - SHA256SUMS.txt 52/52 OK; EVIDENCE_MANIFEST.json 51/51 files match; results.py output == RESULTS.txt (identical).
+  - check_arms.py reproduces the repeat; ledger_verifier ok=True (production, 46 events, 4 receipts, independent_approval=False); replay_meta ok=True
+    (720 exam searches repeated). pytest tests/governance tests/native: 429 passed, 8 skipped; pytest tests/: 608 passed, 8 skipped.
+  - The new script gate works as described in practice: the auditor's fresh runs were refused until a request was signed
+    (script_refused:approval_needed), then ran once with a recorded start and completion receipt (auditor throwaway approver key in /tmp).
+L4 NUMERICAL REPRODUCTION (auditor's own statistics, scripts/independent_stats.py, shares no code with CAIN)
+  Published campaign A (scoutA, 5 lineages):            seen +0.0186 [+0.0139,+0.0233]; held-out +0.0146 [+0.0104,+0.0187]; harder +0.0290 [+0.0226,+0.0354]
+  Learned minus original x2 compute:                    seen -0.0084; held-out -0.0051 [-0.0092,-0.0009]; harder -0.0007 [-0.0070,+0.0057]
+  Published recursion repeat (16 lineages, gen 6):      recursive-fixed +0.0018 [-0.0008,+0.0044]; -random +0.0056 [+0.0025,+0.0087];
+                                                        -x2 compute -0.0029 [-0.0047,-0.0011]; -x4 -0.0151; B recursive-blind +0.0012 [-0.0019,+0.0042]
+  All match CAIN to 4 decimals: VERIFIED. Note: with 5 lineages the exact sign-flip test cannot go below p=0.0625 (all 5 positive);
+  the t-intervals exclude 0 but n=5 is small.
+L5 INDEPENDENT FRESH-SEED REPLICATION ATTEMPT (CAIN's unmodified campaign.py / recursion_arms.py, names from /dev/urandom)
+  Campaign A, AUDIT-f826d6540e0ea74c, 10 lineages x 8 generations, 25 variants per world cell (CAIN: 5 lineages):
+    learned - original:  seen +0.0129 [+0.0098,+0.0159]; held-out +0.0108 [+0.0088,+0.0127]; harder +0.0165 [+0.0134,+0.0197]; 10/10 lineages positive in every group
+    learned - x2 compute: seen -0.0047; held-out -0.0048 [-0.0067,-0.0028]; harder -0.0025 [-0.0056,+0.0007]
+    scrambled - original: seen -0.0083; held-out -0.0052; harder -0.0059  (learned - scrambled +0.0160 to +0.0224, all intervals > 0)
+  Pilot AUDIT-4eb1c14582e14bd2, 8 lineages x 4 generations, 10 variants: held-out +0.0056 [+0.0029,+0.0084]; seen +0.0177; harder +0.0260.
+  => The small equal-compute first-order effect REPLICATES in sign and significance with fresh seeds, smaller than published
+     (held-out +0.0108 vs +0.0146); "doubling compute does better" REPLICATES.
+  Recursion repeat, audit-arms-740348ba3323, 16 lineages x 6 generations, all 6 arms (same design as CAIN's explore-arms):
+    recursive - fixed  -0.0023 [-0.0057,+0.0012] (CAIN show(): -0.0023 [-0.0070,+0.0025])  -> recursion NULL REPLICATES
+    recursive - random +0.0025 [-0.0014,+0.0065]  -> CAIN's "rule met" vs random does NOT replicate
+    recursive - x2 compute -0.0068 [-0.0099,-0.0037]; - x4 -0.0182  -> worse than more compute (replicates)
+    B: recursive last gen - blind proposals -0.0014 [-0.0037,+0.0009]  -> second-order "better at improving" NOT shown (replicates the null)
+  Wall time: campaign A 140 s; recursion repeat 1,846 s on a loaded machine. PROTOCOL DEVIATION: the pre-registered ~8 minute cap per
+  replication was exceeded for the recursion repeat; the run was completed rather than truncated and is reported in full.
+  Limits: CAIN's own code, CAIN-designed synthetic task families and exam, one machine. Independent re-run on CAIN's benchmark, not
+  independent scientific replication with independently built tasks (which CAIN's own replication guide also requires).
+REASON FOR QUALIFIED: every published number reproduces exactly; the first-order equal-compute effect replicates (smaller); the recursion and
+second-order nulls replicate; the one positive control result (recursive beats random proposals) did not replicate. Evidence is exploratory,
+synthetic and single-author; no RSI conclusion follows.

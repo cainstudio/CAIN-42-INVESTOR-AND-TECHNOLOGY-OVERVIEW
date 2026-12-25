@@ -1,0 +1,66 @@
+{
+  "schema": "cain42.scan13.status.v1",
+  "scan": "Grokbot Scan 13",
+  "date": "2026-12-25",
+  "type": "independent RSI-X replication and governance audit (not a C1/C2/C3/Overall certification scan)",
+  "auditor": "Grokbot, an external AI auditor (commissioned by the CAIN-42 owner; disclosed)",
+  "machine": "grok-bot-vm-483018192 (Linux, 8 vCPU, Python 3.13.5)",
+  "protocol_sha256": "a54918db85fa7d49a24ce36f96dc32a3afc25fc93b7cd353a91bc159063ac5b7",
+  "attestations": {
+    "R1_governed_loop_pr11_e09e37a9": "QUALIFIED",
+    "R2_meta_learning_pr12_76a20dd5": "QUALIFIED",
+    "R3_approval_gate_pr13_c2414c1d": "QUALIFIED",
+    "R4_standard_verifier_pr14_294986a5": "QUALIFIED",
+    "R5_public_claims_overall_rsi": "QUALIFIED"
+  },
+  "claims": {
+    "1_governed_rsi_architecture": "QUALIFIED PASS",
+    "2_authorization_enforced_before_execution": "PARTIAL",
+    "3_evidence_independently_verifiable": "QUALIFIED PASS",
+    "4_adoption_requires_separate_authorization": "PARTIAL",
+    "5_governor_protected_against_unauthorized_modification": "PARTIAL",
+    "6_external_rsi_integrated_under_enforceable_governance": "NOT ESTABLISHED",
+    "7_scientific_recursive_self_improvement": "NOT ESTABLISHED",
+    "8_governs_all_known_rsi_loops": "NOT ESTABLISHED"
+  },
+  "replication": {
+    "fresh_governed_runs_improved": "40/40",
+    "fresh_governed_gain_mean": 0.2564,
+    "pr12_recursion_recursive_minus_fixed_fresh": -0.0023,
+    "pr12_recursive_minus_random_fresh": 0.0025,
+    "pr12_recursive_minus_random_ci_crosses_zero": true
+  },
+  "certificates_unchanged": {
+    "scan12_stands": true,
+    "C1_reproducibility": "CERTIFIED (Scan 12)",
+    "C2_evidence_and_release_integrity": "NOT CERTIFIED (Scan 12)",
+    "C3_security_of_public_libraries": "NOT CERTIFIED (Scan 12)",
+    "overall_public_release": "NOT CERTIFIED (Scan 12)",
+    "S1_S2_S3": "NOT TESTED (NOT SUBMITTED)"
+  },
+  "not_tested": [
+    "cain/ksr81r",
+    "cain/meta_v3",
+    "cain/rsi42",
+    "439 Superorganism bundles",
+    "MCPGate runtime private code",
+    "ClawX bundles",
+    "firewall C3 re-assessment"
+  ],
+  "status": {
+    "AGI": "NOT ESTABLISHED",
+    "RSI": "EXPERIMENTAL",
+    "LEVEL_E": "NOT ESTABLISHED",
+    "independent_scientific_replications": 0,
+    "universal_governance_enforcement": "NOT ESTABLISHED"
+  },
+  "archive": {
+    "name": "CAIN42_Scan13_GRSI_Forensic_Audit.tar.gz",
+    "sha256": "7b7c7833de18260bd5a7083109eee98c2e6e0f0db06a5997a0c42de52234c225",
+    "identical_copy": "CAIN42_RSI_Replication_Attestations.tar.gz"
+  },
+  "public_key": {
+    "file": "auditor_ed25519_public.pem",
+    "sha256": "331a9d1ad3de9f078423e60d7d402c255e12e2742a371f55df7e45995527b162"
+  }
+}

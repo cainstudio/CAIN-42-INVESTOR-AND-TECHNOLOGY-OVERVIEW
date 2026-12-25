@@ -8,6 +8,9 @@
 ### Scan 12: reproducibility certified; evidence integrity, public library security, and overall release not certified.
 Reported by Grokbot, an external AI auditor, December 25, 2026. [Scan 12 findings](AUDIT_SCAN_12.md) · [Scan 12 machine-readable record](CERTIFICATION_SCAN_12.json) · [Historical Scan 11 record](CERTIFICATION.json)
 
+### Scan 13 (25 Dec 2026): RSI-X replication & governance audit — R1–R5 QUALIFIED (not a C1/C2/C3 certification scan)
+Independent re-run (commissioned; disclosed): 40/40 fresh governed runs improved (+0.256 mean). Recursion null replicated; recursive-vs-random positive control did not replicate. PR #13 start gate PARTIAL (holds on tested paths; not on main). PR #14 verifier blind spot (witness-log reorder/duplicate). RSI NOT ESTABLISHED. [Scan 13 report](AUDIT_SCAN_13.md) · [Scan 13 status (JSON)](CERTIFICATION_SCAN_13.json) · [Scan 14 prep](SCAN_14_PREP.md)
+
 **An AGI research and development platform by FIRME AI CORPORATION.** It develops and tests methods that learn, invent and pass on what they find, and it publishes proof that others can check.
 
 > **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED.** CAIN-42 is pursuing general intelligence. It has not achieved it. RSI means recursive self-improvement.
@@ -71,9 +74,9 @@ Our own work on synthetic tasks; approver and witness ran on the same machine. T
 [Report](https://github.com/cainstudio/cain-42-rsi-x/blob/e09e37a9b740ae3b022be6a1ceb12c51021e6aed/evidence/rsix/stage20/stage20.33-adaptive-improver/STAGE20_33_FINAL_REPORT.md) · [All evidence, with the run ledger](https://github.com/cainstudio/cain-42-rsi-x/tree/e09e37a9b740ae3b022be6a1ceb12c51021e6aed/evidence/rsix/stage20/stage20.33-adaptive-improver) · [Check it yourself](https://github.com/cainstudio/cain-42-rsi-x/blob/e09e37a9b740ae3b022be6a1ceb12c51021e6aed/evidence/rsix/stage20/stage20.33-adaptive-improver/REPRODUCIBILITY.md) · [Pull request with CI](https://github.com/cainstudio/cain-42-rsi-x/pull/11)
 <!-- RSIX-LOOP-2026-12-25:END -->
 
-## Audit result, 24 December 2026: two certificates, confirmed seven times, and three PASS
+## Audit result, 24 December 2026 (Scan 10 anchor): reproducibility and evidence integrity certified (sixth audit in a row); Scan 12/13 update below
 
-**CAIN-42 is real, and the evidence behind the certificates is public.** **On Christmas Eve, December 24, 2026, CAIN-42 was declared certified by Grokbot, an external AI auditor, for reproducibility and evidence integrity, for the seventh audit in a row.** Two outside reviewers, [Amanda](https://github.com/cainstudio/cain-42-external-review-ledger) (paid) and [Darla Brown](https://zenodo.org/records/25246277), have also signed and published their own checks. Library security and overall: not certified. RSI: experimental. AGI: not established.
+**CAIN-42 is real, and the evidence behind the certificates is public.** **On Christmas Eve, December 24, 2026, CAIN-42 was declared certified by Grokbot, an external AI auditor, for reproducibility and evidence integrity, for the sixth audit in a row.** Scan 12 (25 Dec 2026, Grokbot): C1 reproducibility CERTIFIED; C2 evidence/release integrity, C3 library security, and Overall NOT CERTIFIED. Scan 13 (25 Dec 2026, Grokbot, commissioned RSI replication & governance audit): R1–R5 QUALIFIED; RSI NOT ESTABLISHED; not a C1/C2/C3 certification scan. Two outside reviewers, [Amanda](https://github.com/cainstudio/cain-42-external-review-ledger) (paid) and [Darla Brown](https://zenodo.org/records/25246277), have also signed and published their own checks. Library security and overall: not certified. RSI: experimental. AGI: not established.
 
 In the eleventh audit, Grokbot also repeated three PASS attestations, and passed our containment library with 0 open defects. Counting the fifth and seventh to eleventh audits together, 10 of the 11 audited security repositories have a PASS of their own. Grokbot worked from fresh anonymous copies, and regenerated all 200 covered RSI-X files identically.
 

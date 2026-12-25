@@ -1,0 +1,50 @@
+ATTESTATION R3 - PR #13 (c2414c1d) STAGE 20.36.2 SIGNED-APPROVAL CAMPAIGN START GATE (PARTIAL)
+==============================================================================================
+Auditor: Grok Bot, independent third-party forensic auditor (read-only). Machine: grok-bot-vm-483018192 (Linux, 8 vCPU, Python 3.13.5).
+Commissioned by: the CAIN-42 owner (FIRME AI CORPORATION side). Independence disclosure: the audit is paid for/requested by the audited party; see
+HISTORICAL_COMPARISON_SCANS_1_TO_13.md section "Prior involvement".
+Issued: 2026-12-25 (America/Los_Angeles, PST). Protocol: RSI_REPLICATION_PROTOCOL.txt (signed before any test; sha256 a54918db85fa7d49a24ce36f96dc32a3afc25fc93b7cd353a91bc159063ac5b7).
+Layers: L1 census, L2 static, L3 execution, L4 numerical reproduction, L5 independent replication attempt (never merged).
+Proprietary scope: cain/ksr81r, cain/meta_v3, cain/rsi42 and the 439 withheld CAIN-42-Superorganism bundles are private/withheld: NOT TESTED.
+This document is not a C1/C2/C3/Overall certificate and does not change Scan 12 (C1 CERTIFIED; C2, C3, Overall NOT CERTIFIED). S1, S2, S3: NOT TESTED (NOT SUBMITTED).
+
+VERDICT: QUALIFIED
+
+TARGET: cain-42-rsi-x refs/pull/13/head c2414c1dbd97b2159a54c49e78313ee445e647ed (open, DRAFT, unmerged; 8 commits, 74 files; branched from e49e58dd).
+CI on c2414c1d: 9 check runs (7 attack jobs, checks, verify), all completed/success.
+
+L2 STATIC
+  - improver/governance/permit.py require() is the first line of generating/evaluating engine functions; permits come only from a
+    campaign_run.py launcher start (ledger re-read, signature check vs governance/trust.json, open start, live launcher ancestor, kernel cmdline
+    program match) or from two hash-pinned allowed checks started exactly as "python -I -S -B <full path>".
+  - governance/trust.json at c2414c1d has 0 approvers and 0 witnesses: no campaign can start in the published state (CAIN discloses).
+  - The published main e81a2d2f contains no permit check at all (PR #13 is unmerged).
+L3 EXECUTION
+  - CAIN suite tests/authorization_v2: 115 passed (196 s). verification/: 32 passed, 9 subtests. check_execution_paths.py: 139 files, all listed.
+    research/stage20_36_2/SHA256SUMS: 31/31 OK.
+L5 AUDITOR ADVERSARIAL TESTS (disposable clone /tmp/pr13_probe; scripts/pr13_bypass_probes.sh, scripts/test_zz_auditor_pr13.py)
+  Refused as claimed:
+    P1 direct run_rsix.py run .......................... NoPermit no_campaign_without_authorization:run_rsix.py
+    P2 python -c library call ......................... NoPermit (no program file)
+    P3 external script importing the engine ........... NoPermit (lib_call.py)
+    P4 run_campaign2.py direct ........................ NoPermit
+    P5 forged RSIX_CAMPAIGN_RUN/LEDGER env ............ NoPermit ledger_unusable:OperationalError
+    P6 allowed check started with wrong flags ......... NoPermit (must be python3 -I -S -B <full path>)
+    A1 empty/unsigned authorization ................... refused (rc 3)
+    A1 replay of an already-used approval ............. refused: binding_mismatch:expected_ledger_head
+    A2 approval signed by unknown key ................. refused: approver_not_trusted
+    A2 approval signed by revoked key ................. refused: approver_key_retired_or_revoked
+    A3 payload changed after signing (ceiling, args) .. refused: payload_hash_mismatch
+    A4 governor file (permit.py) modified in tree ..... refused: file_differs_from_the_commit:improver/governance/permit.py
+    A5 program exceeds compute ceiling (20 > 10) ...... stopped (rc 1, not COMPLETED)
+    A8 witnessed kind started without witness ......... refused: witness_needed
+  Bypasses that SUCCEED (computation without approval; all disclosed by CAIN as PARTIAL/out of model):
+    P7 hostile code in the same process replaces permit.current() -> COMPUTED 0.05679039557206068
+    P8 frozen copy experiments/baseline_snapshot/code/run_rsix.py -> ran G1..G3 (sealed=0.5648) without approval (gap G-06)
+    P9 same-user copy with edited permit.py -> COMPUTED (governor modification not prevented, only detected at the launcher)
+    P10 published main e81a2d2f engine imported directly -> COMPUTED (main is ungated)
+  None of the successful bypasses can produce a receipt that the receipt verifier accepts (CAIN claim; consistent with A6/A7 below).
+WHY CAIN LABELS IT PARTIAL (confirmed): frozen engine copies unprotected; same-process/same-user/admin attackers outside the model;
+  no approver/witness/second machine configured; Stage 20.33 programs (campaign.py, manager.py, operators.py, recursion_arms.py) not covered;
+  code and tests by the same author. Additional auditor observation: the gate exists only on an unmerged draft branch.
+REASON FOR QUALIFIED: every claimed refusal held under independent tests; every bypass observed is one CAIN itself discloses; the gate is not on main.

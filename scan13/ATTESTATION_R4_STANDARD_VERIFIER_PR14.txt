@@ -1,0 +1,50 @@
+ATTESTATION R4 - PR #14 (294986a5) GOVERNED RECURSIVE IMPROVEMENT STANDARD, THREAT MODEL AND PUBLIC VERIFIER PACKAGE
+=========================================================================================================
+Auditor: Grok Bot, independent third-party forensic auditor (read-only). Machine: grok-bot-vm-483018192 (Linux, 8 vCPU, Python 3.13.5).
+Commissioned by: the CAIN-42 owner (FIRME AI CORPORATION side). Independence disclosure: the audit is paid for/requested by the audited party; see
+HISTORICAL_COMPARISON_SCANS_1_TO_13.md section "Prior involvement".
+Issued: 2026-12-25 (America/Los_Angeles, PST). Protocol: RSI_REPLICATION_PROTOCOL.txt (signed before any test; sha256 a54918db85fa7d49a24ce36f96dc32a3afc25fc93b7cd353a91bc159063ac5b7).
+Layers: L1 census, L2 static, L3 execution, L4 numerical reproduction, L5 independent replication attempt (never merged).
+Proprietary scope: cain/ksr81r, cain/meta_v3, cain/rsi42 and the 439 withheld CAIN-42-Superorganism bundles are private/withheld: NOT TESTED.
+This document is not a C1/C2/C3/Overall certificate and does not change Scan 12 (C1 CERTIFIED; C2, C3, Overall NOT CERTIFIED). S1, S2, S3: NOT TESTED (NOT SUBMITTED).
+
+VERDICT: QUALIFIED
+
+TARGET: cain-42-rsi-x refs/pull/14/head 294986a5dde9c5242e1a53693081d9e813668e13 (open, DRAFT, unmerged; 1 commit, 33 files; parent = current main e81a2d2f).
+CI on 294986a5: 3 check runs (verify), all completed/success.
+
+L2 STATIC
+  - FCGRI draft standard: 15 properties; conformance.json self-scores CAIN-42 7 MET, 6 PARTIAL, 2 NOT MET ("Default-deny execution" and
+    "Independent evaluation" NOT MET). Self-assessed by CAIN; not an external conformance result.
+  - Threat model lists as OPEN: compromised worker inside an approved run, changed Python/git/openssl, in-memory replacement of the check,
+    same-user attacker, machine administrator, stolen approver/witness key until revoked, approver who signs everything. Power loss NOT TESTED.
+  - Prior-art audit cites 14+ earlier works (e.g. Darwin Goedel Machine, Execution-Bound Authorization, SEA, L3M, Microsoft Agent Governance
+    Toolkit ADR 0030) and states CAIN-42 does not claim to be first. Auditor did not verify the cited works (NOT TESTED).
+  - governed-rsi/verifier/campaign_receipt_verifier.py is byte-identical to PR #13 verification/campaign_receipt_verifier.py
+    (sha256 8526bbbfcb24a9efaeec89d94c032cce19583169521539b36f01c5b749799278).
+L3 EXECUTION
+  - python3 -I -B governed-rsi/verify_package.py: files 26 listed, 0 wrong/missing/extra; 20/20 cases as documented; RESULT: as documented.
+    SHA-256 of SHA256SUMS: 2573ff7a68078e08e82f1d78a92771e9ebe91a356e141c3759cb8ad80b98eaae. verification/test_verify_release.py: 6 passed.
+L5 AUDITOR TAMPER TESTS (scripts/pr14_verifier_tamper.py on a /tmp copy; plus witnessed-world tests in the PR #13 harness)
+  Detected (FAIL or INDETERMINATE as appropriate): output log replaced (FAIL output_log); approver key swapped in trust (FAIL approver_not_trusted);
+  witness key swapped (FAIL witness_not_trusted); approval removed from ledger export (FAIL token_missing_or_doubled); unsigned event appended
+  (FAIL ledger_chain:4); terminal state changed + rehash (FAIL end_of_something_else); forged witness entry appended (FAIL
+  ledger_older_than_the_witness); witness log truncated (INDETERMINATE); receipt hash corrupted (FAIL); protocol missing (INDETERMINATE);
+  receipt task_runs changed (FAIL); run output replaced (FAIL); substituted trust file (FAIL); last witness head altered (FAIL).
+  BLIND SPOTS FOUND:
+   B1 (NEW, verifier defect) Witness-log ORDER is trusted. Fixture: duplicated last entry -> PASS; reversed order -> PASS.
+      Real attack in PR #13 harness (two witnessed exploratory runs): receipt of run 1 presented with the ledger export as it was after run 1:
+        full witness log in witness order -> FAIL ledger_older_than_the_witness (correct)
+        same log, order reversed by presenter -> PASS   (rollback/omission of run 2 not noticed)
+        same log, run-2 entries dropped   -> PASS   (inherent unless the log comes straight from the witness)
+      Cause (static): only last[-1]["seq"] is compared with the export length (verifier l.161); entries are not required to be sorted/unique.
+      CAIN's replication guide says to take the log directly from the witness; the verifier itself does not enforce order or completeness.
+   B2 (disclosed) Trust anchor: the verifier accepts whatever trust.json it is given; a party who controls trust.json, keys and evidence can
+      produce a self-consistent PASS. Correctness depends on obtaining trust.json out of band (CAIN: trust list inside the approved commit).
+   B3 (disclosed) Self-referential manifest: editing CAIN42_THREAT_MODEL.md and regenerating SHA256SUMS still gives "RESULT: as documented";
+      only the printed SHA256SUMS digest (2573ff7a... clean vs 2e0e3819... edited) reveals it if compared to an out-of-band value.
+   Receipts do not carry scientific scores: a "mutated score" is only detectable as a changed output file (detected), and the verifier
+   explicitly does not show "that the numbers are right".
+REASON FOR QUALIFIED: the package is complete, runs offline, and detects every documented tamper class (20/20) and 10 of 12 auditor fixture tamper classes (the 2 misses are B1);
+B1 is a real verifier blind spot that CAIN's own guidance mitigates but the code does not enforce; B2/B3 are disclosed trust assumptions.
+The standard is a CAIN draft, self-scored, with no external conformance assessment.

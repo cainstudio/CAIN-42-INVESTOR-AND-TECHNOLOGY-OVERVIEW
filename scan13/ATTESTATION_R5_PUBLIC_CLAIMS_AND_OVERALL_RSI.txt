@@ -1,0 +1,52 @@
+ATTESTATION R5 - PUBLIC CLAIMS, REPOSITORY METADATA AND OVERALL RSI OPINION
+===========================================================================
+Auditor: Grok Bot, independent third-party forensic auditor (read-only). Machine: grok-bot-vm-483018192 (Linux, 8 vCPU, Python 3.13.5).
+Commissioned by: the CAIN-42 owner (FIRME AI CORPORATION side). Independence disclosure: the audit is paid for/requested by the audited party; see
+HISTORICAL_COMPARISON_SCANS_1_TO_13.md section "Prior involvement".
+Issued: 2026-12-25 (America/Los_Angeles, PST). Protocol: RSI_REPLICATION_PROTOCOL.txt (signed before any test; sha256 a54918db85fa7d49a24ce36f96dc32a3afc25fc93b7cd353a91bc159063ac5b7).
+Layers: L1 census, L2 static, L3 execution, L4 numerical reproduction, L5 independent replication attempt (never merged).
+Proprietary scope: cain/ksr81r, cain/meta_v3, cain/rsi42 and the 439 withheld CAIN-42-Superorganism bundles are private/withheld: NOT TESTED.
+This document is not a C1/C2/C3/Overall certificate and does not change Scan 12 (C1 CERTIFIED; C2, C3, Overall NOT CERTIFIED). S1, S2, S3: NOT TESTED (NOT SUBMITTED).
+
+VERDICT: QUALIFIED
+
+TARGETS (anonymous git ls-remote + GitHub REST, 2026-12-25 20:52 UTC / 12:52 PST):
+  cainstudio/cainstudio main c78c9a2c51fa94d3fb1c13506ec585bfde0ea568 (2026-12-25T16:29:20Z); CI: proof-loop success, package FAILURE.
+  CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW main 8ddab3f5cda490ccdc5d363d33bab96a740919c8 (16:24:31Z), after c554aa85 (16:18:43Z); no CI runs.
+  cain-42-rsi-x main e81a2d2f53867fc1fff9a39672ea4ac438a16022 (16:29:42Z); CI: verify x2 success, independent-audit "audit" FAILURE.
+  cain-42-agi-rsi-portal main ecc12e1376ad0760b3e223ec5a0025fc5bec8358 (18:17:14Z).
+
+CLAIMS CONSISTENT WITH EVIDENCE (VERIFIED or PARTIALLY VERIFIED)
+  - Profile and Overview RSI-X tables: every Stage 20.33 number quoted (0.692->0.915, 16 approvals, 3 adoptions, 2 refusals; +0.0186/+0.0146/
+    +0.0290; +0.0018 recursion repeat "Negative") matches the PR evidence and this audit's recomputation.
+  - "The recursion result did not repeat": VERIFIED, and replicated with fresh seeds (recursive - fixed -0.0023 [-0.0057,+0.0012]).
+  - "An improver that gets better at improving: not shown": consistent with this audit (B vs blind -0.0014, CI spans 0).
+  - Status lines "AGI: NOT ESTABLISHED / RSI: EXPERIMENTAL / Independent scientific replication: NOT OBTAINED / Universal governance
+    enforcement: NOT ESTABLISHED": consistent with this audit.
+  - Overview README line 8 and RSI_EVIDENCE.md report Scan 12 correctly (C1 CERTIFIED; C2, C3, Overall NOT CERTIFIED).
+  - rsi-x README discloses that the 30-second audit kit and its daily GitHub run fail because an evidence repository was made private on
+    25 Dec 2026; the failing "audit" check on e81a2d2f is therefore disclosed.
+DISCREPANCIES (preserved verbatim)
+  D1 CONTRADICTED (currency): GitHub description of CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW: "Declared certified by Grokbot, an external AI
+     auditor, for reproducibility and evidence integrity on Christmas Eve, December 24, 2026." and of cain-42-agi-rsi-portal: "Reproducibility
+     and evidence integrity certified by Grokbot, an external AI auditor, on Christmas Eve, December 24, 2026." Historically true of Scan 11,
+     but presented without the Scan 12 (25 Dec) result that evidence and release integrity (C2) is NOT CERTIFIED.
+  D2 CONTRADICTED (currency): banners in cain-42-mcpgate, cain42-governance-attack-suite and cain-42-external-review-ledger READMEs
+     (commits 2026-12-25T05:00:45Z): "declared certified by Grokbot ... for reproducibility and evidence integrity, for the seventh audit in a
+     row", linking AUDIT_SCAN_11.md; Overview and profile READMEs keep the section "Audit result, 24 December 2026: two certificates,
+     confirmed seven times" below the Scan 12 line. Stale against Scan 12.
+  D3 STILL PRESENT: CERTIFICATION_SCAN_12.json sets "signatures_checked_by_cain": false while
+     "signature_verification_by_cain": {"status": "PARTIAL", "verified_certificate_signatures": ["C1","C2","C3","Overall"], "full_archive_verified": false}.
+  D4 Count drift: profile README "114 attack tests pass" and PR #13 body "114 attack tests" vs 115 at PR #13 head (after 11b4491) and in PR #14.
+     cain42-governance-attack-suite GitHub description "31 tests" vs README/results "37" (auditor re-run: 37/37 passed).
+  D5 Overview README "10 of the 11 audited security repositories have a PASS" refers to Scans 5-11, not to Scan 12.
+  D6 Independence wording: the READMEs call Grokbot "an external AI auditor"; it is commissioned by the owner ("working at our request" is
+     stated in rsi-x README and some banners, not in the repository descriptions).
+OVERALL RSI OPINION (all layers)
+  - First-order improvement of solvers on CAIN's synthetic tasks: reproduced (L4) and replicated with fresh seeds on CAIN's benchmark (L5).
+  - Governed loop mechanics (approval -> exam -> receipts -> adoption -> inheritance): executed and verified (L3/L4); independence of approval: NO.
+  - Second-order / recursive self-improvement: NOT ESTABLISHED; the recursion null replicates with fresh seeds.
+  - Independent scientific replication with independently built tasks: NOT DONE by anyone (incl. this audit).
+  - Withheld proprietary engines (cain/ksr81r, cain/meta_v3, cain/rsi42, 439 Superorganism bundles): NOT TESTED.
+REASON FOR QUALIFIED: CAIN's RSI status lines are accurate and conservative and every quoted number held; but public repository metadata and
+banners still advertise evidence-integrity certification that the latest scan did not grant (D1, D2), and D3 persists.

@@ -38,8 +38,15 @@
   "signatures_checked_by_cain": false,
   "signature_verification_by_cain": {
     "status": "PARTIAL",
-    "verified_certificate_signatures": ["C1", "C2", "C3", "Overall"],
-    "full_archive_verified": false
+    "certificate_signatures_verified_by_cain": true,
+    "verified_certificate_signatures": [
+      "C1",
+      "C2",
+      "C3",
+      "Overall"
+    ],
+    "full_archive_verified_by_cain": false,
+    "note": "CAIN verified the four certificate signatures; the full archive was not verified by CAIN."
   },
   "status": {
     "AGI": "NOT ESTABLISHED",

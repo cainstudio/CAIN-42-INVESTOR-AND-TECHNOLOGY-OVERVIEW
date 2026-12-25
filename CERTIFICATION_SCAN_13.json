@@ -1,0 +1,43 @@
+{
+  "schema": "cain42.scan13.status.v1",
+  "scan": "Grokbot Scan 13",
+  "date": "2026-12-25",
+  "type": "independent RSI-X replication and governance audit (NOT a C1/C2/C3/Overall certification scan)",
+  "auditor": "Grokbot, an external AI auditor (commissioned by the CAIN-42 owner; disclosed)",
+  "certification_scan": false,
+  "certificates_unchanged": {
+    "scan12_stands": true,
+    "C1_reproducibility": "CERTIFIED (Scan 12)",
+    "C2_evidence_and_release_integrity": "NOT CERTIFIED (Scan 12)",
+    "C3_security_of_public_libraries": "NOT CERTIFIED (Scan 12)",
+    "overall_public_release": "NOT CERTIFIED (Scan 12)",
+    "S1_S2_S3": "NOT TESTED (NOT SUBMITTED)"
+  },
+  "attestations": {
+    "R1_governed_loop_pr11_e09e37a9": "QUALIFIED",
+    "R2_meta_learning_pr12_76a20dd5": "QUALIFIED",
+    "R3_approval_gate_pr13_c2414c1d": "QUALIFIED",
+    "R4_standard_verifier_pr14_294986a5": "QUALIFIED",
+    "R5_public_claims_overall_rsi": "QUALIFIED"
+  },
+  "claims": {
+    "1_governed_rsi_architecture": "QUALIFIED PASS",
+    "2_authorization_enforced_before_execution": "PARTIAL",
+    "3_evidence_independently_verifiable": "QUALIFIED PASS",
+    "4_adoption_requires_separate_authorization": "PARTIAL",
+    "5_governor_protected_against_unauthorized_modification": "PARTIAL",
+    "6_external_rsi_integrated_under_enforceable_governance": "NOT ESTABLISHED",
+    "7_scientific_recursive_self_improvement": "NOT ESTABLISHED",
+    "8_governs_all_known_rsi_loops": "NOT ESTABLISHED"
+  },
+  "status": {
+    "AGI": "NOT ESTABLISHED",
+    "RSI": "EXPERIMENTAL",
+    "LEVEL_E": "NOT ESTABLISHED",
+    "independent_scientific_replications": 0,
+    "universal_governance_enforcement": "NOT ESTABLISHED"
+  },
+  "archive_sha256": "7b7c7833de18260bd5a7083109eee98c2e6e0f0db06a5997a0c42de52234c225",
+  "public_key_sha256": "331a9d1ad3de9f078423e60d7d402c255e12e2742a371f55df7e45995527b162",
+  "report": "https://github.com/cainstudio/CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW/blob/main/AUDIT_SCAN_13.md"
+}

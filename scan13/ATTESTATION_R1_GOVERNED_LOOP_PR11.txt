@@ -1,0 +1,57 @@
+ATTESTATION R1 - PR #11 (e09e37a9) STAGE 20.33 ADAPTIVE IMPROVER AND GOVERNED LOOP
+==================================================================================
+Auditor: Grok Bot, independent third-party forensic auditor (read-only). Machine: grok-bot-vm-483018192 (Linux, 8 vCPU, Python 3.13.5).
+Commissioned by: the CAIN-42 owner (FIRME AI CORPORATION side). Independence disclosure: the audit is paid for/requested by the audited party; see
+HISTORICAL_COMPARISON_SCANS_1_TO_13.md section "Prior involvement".
+Issued: 2026-12-25 (America/Los_Angeles, PST). Protocol: RSI_REPLICATION_PROTOCOL.txt (signed before any test; sha256 a54918db85fa7d49a24ce36f96dc32a3afc25fc93b7cd353a91bc159063ac5b7).
+Layers: L1 census, L2 static, L3 execution, L4 numerical reproduction, L5 independent replication attempt (never merged).
+Proprietary scope: cain/ksr81r, cain/meta_v3, cain/rsi42 and the 439 withheld CAIN-42-Superorganism bundles are private/withheld: NOT TESTED.
+This document is not a C1/C2/C3/Overall certificate and does not change Scan 12 (C1 CERTIFIED; C2, C3, Overall NOT CERTIFIED). S1, S2, S3: NOT TESTED (NOT SUBMITTED).
+
+VERDICT: QUALIFIED
+
+TARGET: cainstudio/cain-42-rsi-x refs/pull/11/head e09e37a9b740ae3b022be6a1ceb12c51021e6aed (open, not merged, not draft; base main; merge-base e49e58dd).
+CI on e09e37a9 (GitHub API, 2026-12-25 20:52 UTC): 12 check runs, all completed/success.
+
+L1 CENSUS
+  - PR #11 open/unmerged; 53 commits, 490 changed files. Head commit 2026-12-25T12:29:57Z (04:29 PST).
+L2 STATIC
+  - Identical sealed scores are explained by fixed inputs, not by chance: run_rsix.py --salt defaults to "RSIX-2026-12-18"; seeds=[11,22,33,44,55],
+    discovery_seeds=[7,8] are hardcoded (run_rsix.py l.462-463). Dev, hold and sealed suites and the search RNG derive from the salt
+    (random.Random(sha256("gen{g}|{salt}"))). Only the exam seed is drawn freshly (secrets.token_hex in local-dev; from the approver's signature
+    in production), so a new run changes exam draws but, when gate decisions do not flip, reproduces the sealed scores exactly.
+  - REPRODUCIBILITY.md states "A new run draws new exams, so its numbers differ." For the default salt this is CONTRADICTED at the level of the
+    published sealed scores (0.6919 > 0.8710 > 0.8896 > 0.9149 > 0.9149 > 0.9149 reproduced identically in 2/2 local-dev re-runs in this audit and in 1 production-approver record_run.py run on this machine earlier on 2026-12-25).
+  - Governance: record_run.py creates the approver key in a temp dir on the same machine and signs every request automatically ("yes");
+    the witness is a separate process with its own key on the same machine; IMPROVEMENT_LINEAGE.json says independent_approval=false.
+    --approver local-dev auto-issues every authorization (issued_by "local-dev-auto"), including adoption. Key separation is by process only.
+L3 EXECUTION (unmodified checkout)
+  - SHA256SUMS.txt 31/31 OK. ledger_verifier.py: ok=True, mode=production, 53 events, 6 receipts, independent_approval=False.
+  - replay_adaptive.py: ok=True. explore.py analyze fresh-1.json == fresh-1.txt (identical).
+  - adversarial_results.py (RSIX_REQUIRE_SANDBOX=1): 47/47 tests, 32/32 required cases, 0 failed/skipped.
+  - pytest tests/: 265 passed, 8 skipped.
+L4 NUMERICAL REPRODUCTION
+  - Default salt re-run (local-dev approver): 0.692 -> 0.871 -> 0.890 -> 0.915 -> 0.915 -> 0.915, adoption pattern AAARR: VERIFIED.
+L5 INDEPENDENT REPLICATION ATTEMPT (auditor script scripts/pr11_fresh_seed.py; 40 salts from os.urandom, never used by CAIN)
+  - 40/40 runs completed. Sealed G0 mean 0.6762 (sd 0.0109); final mean 0.9326 (sd 0.0192, min 0.8626, max 0.9620).
+  - Total gain G0->G5: mean +0.2564 (sd 0.0224, min +0.1815, max +0.3045); 40/40 positive; 38/40 >= +0.223 (CAIN's gain); 35/40 final >= 0.915.
+  - Most of the gain is generation 1: G0->G1 mean +0.2103; G1->G5 mean +0.0461.
+  - Adoption/refusal: 121 adoptions, 79 refusals over 200 generation decisions; 37/40 runs refused at least once (refusal behaviour replicates).
+  - NEW FINDING: 3 of 121 adoptions lowered the sealed score (AUDIT-3e25df709d9058f7 G5 -0.0006; AUDIT-a7d52787855699d3 G3 -0.0010;
+    AUDIT-1d93597ddf8a333e G3 -0.0002) although the exam lower bound was positive. Small, but "adopted" != "better on the sealed set".
+  - Learned-vs-shuffled knowledge (explore.py, fresh names AUDIT-a0dfd9bc66e8af37, 20 pairs per family; CAIN used 60):
+      PACK+JOBS: learned - shuffled +0.0152 [+0.0015, +0.0289] (CAIN fresh-1: -0.0002 [-0.0082, +0.0078])
+      LINK (unseen): learned - shuffled -0.0117 [-0.0279, +0.0046]; learned - empty +0.0049 [-0.0088, +0.0185]
+    The published null on donor families did NOT replicate in sign/coverage (one fresh run, smaller n, no multiplicity correction);
+    the unseen-family null did. Net: "learned search knowledge makes the improver better" remains NOT ESTABLISHED, and the published
+    null is NOT robust across seeds.
+  - Limits: same code, CAIN's own synthetic task families, one machine. This is an independent re-run on CAIN's benchmark, not an
+    independent scientific replication with independently built tasks.
+GOVERNANCE (RSI governance-loops review)
+  - Authorization binding and ledger/witness tamper resistance: verified at L3 (47/47) and by ledger_verifier/replay.
+  - Same-machine approver and witness; approver signs everything; local-dev auto-approval exists: approval is NOT independent (CAIN discloses).
+  - No off-host witness, no human approver, no key ceremony. Administrator/same-user attacker is out of the threat model.
+
+REASON FOR QUALIFIED (not PASS): headline numbers verified and the first-order gain replicates across fresh seeds, but (a) the identical
+reproduction is due to a hardcoded salt and REPRODUCIBILITY.md's statement is contradicted for the default salt, (b) the learned-vs-shuffled null
+is not seed-robust, (c) 3 adoptions lowered sealed scores, (d) approval/witness are not independent.
