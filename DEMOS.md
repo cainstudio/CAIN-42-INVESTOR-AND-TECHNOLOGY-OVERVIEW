@@ -15,7 +15,7 @@ Expected last line: `ALL PASS`. What we got is in [demos/OUTPUT.txt](demos/OUTPU
 | A complete self-improvement experiment | [3. IMPROVER-1](#3-follow-a-complete-self-improvement-experiment) | Read, or hours to rerun |
 | Inheritance across generations, full study | [4. CIE-1](#4-recheck-the-inheritance-study) | Minutes or more |
 | A result you can recompute | [5. MERT-3](#5-recompute-a-published-result) | Seconds |
-| Something outsiders have rerun | [6. KSR-81R](#6-rerun-what-an-outsider-reran) | 6 to 30 minutes |
+| Something outsiders have rerun | [6. KSR-81R](#6-what-an-outsider-reran) | 6 to 30 minutes |
 | Checking signed evidence | [7. MCPGate records](#7-check-signed-evidence) | Seconds |
 | Your own fair experiment | [8. CAIN Studio Lab](#8-run-your-own-fair-experiment) | Minutes |
 
