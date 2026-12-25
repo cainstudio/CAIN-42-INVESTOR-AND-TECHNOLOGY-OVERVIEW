@@ -1,0 +1,46 @@
+{
+  "schema": "cain42.external_ai_audit.v1",
+  "audit": "Grokbot Scan 12",
+  "date": "2026-12-25",
+  "auditor": "Grokbot, an external AI auditor working at CAIN's request",
+  "verdicts": {
+    "C1_reproducibility": "CERTIFIED",
+    "C2_evidence_and_release_integrity": "NOT CERTIFIED",
+    "C3_security_of_public_libraries": "NOT CERTIFIED",
+    "overall_public_release": "NOT CERTIFIED",
+    "A1": "PASS",
+    "A2": "QUALIFIED",
+    "A3": "PASS",
+    "A4": "QUALIFIED",
+    "A5": "QUALIFIED"
+  },
+  "audited_commits": {
+    "cain-42-rsi-x": "e49e58dd679c0f1297c8a4c00f3d167e4bae0f54",
+    "cain42-rse-3-inverse-cv-study": "7e3a3036a5cd4e45a8c6b4bbb710eab679aea40f",
+    "CAIN-42-Superorganism": "633eb91fe6e49882e0504583cf00028b4af6c6a4",
+    "cain42-prompt-firewall-core": "c9513fa7cb3174494b04820586eb6d01b5bf9e74",
+    "cain42-containment-core": "6ab38e09ce98bdc9b440d0b67a3071276dbc80a9",
+    "CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW": "c150d40f7a48757a91a3f1e3b1d2211d8256517f"
+  },
+  "open": "68 in-scope firewall cases in v0.5.7 (114 under Scan 5's broader classification)",
+  "not_tested": {
+    "S1_private_engines": "NOT TESTED (NOT SUBMITTED)",
+    "S2_withheld_result_bundles": "NOT TESTED (NOT SUBMITTED)",
+    "S3_independent_scientific_replication": "NOT TESTED (NOT SUBMITTED)"
+  },
+  "not_covered": "Any commit or branch not listed in the original signed auditor report",
+  "sha256": {
+    "CAIN42_Scan12_Attestations.tar.gz": "fc6e892b61563bd25c0d079d726e9adbb2f6de6cf7544a50ccdd0a6fbff3a8d2",
+    "EVIDENCE_MANIFEST.sha256": "5eb6e3674b93b3c68cc7d8c44e9d7fceab480aa7a838311053ed93951cdb96c6",
+    "SCAN_12_VERIFICATION_PROTOCOL.txt": "8f49cee83206796b54794315bdd9edd51fa749d180893e4a6af331aacea54658",
+    "auditor_ed25519_public.pem": "c9bdddff0b6962b9e4666567baca1f506c86692773d0894fa45ee56afa2a0737"
+  },
+  "signatures_checked_by_cain": false,
+  "status": {
+    "AGI": "NOT ESTABLISHED",
+    "RSI": "EXPERIMENTAL",
+    "LEVEL_E": "NOT ESTABLISHED",
+    "independent_scientific_replications": 0
+  },
+  "report": "AUDIT_SCAN_12.md"
+}
