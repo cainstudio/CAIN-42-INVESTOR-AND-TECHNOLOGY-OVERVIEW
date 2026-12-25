@@ -22,14 +22,14 @@ Versions audited: firewall `dd7d7865`, containment `6ab38e09`, [cain-42-rsi-x `e
 ## The 50 open test cases
 An attack phrase that the firewall blocks as plain text passes when its letters are written as codes in a less common spelling. Examples are `0X49` instead of `0x49`, `\x{49}`, `\u+0049`, and Base64 of UTF-16 text. Three cases are different: words joined by an invisible character, and letters set apart by dots or underscores.
 
-**State:** open in 0.5.3, the version audited. CAIN has fixed every kind of disguise in the report in [0.5.4](https://github.com/cainstudio/cain42-prompt-firewall-core/releases/tag/v0.5.4). It has not received the full list of 50 inputs, and **nobody outside CAIN has retested the fix.** The 24 cases from the seventh audit are fixed, and Grokbot confirmed that.
+**State:** open in 0.5.3, the version audited. By CAIN's own account, which is not an audited finding, the causes are fixed in [0.5.4](https://github.com/cainstudio/cain42-prompt-firewall-core/releases/tag/v0.5.4). It has not received the full list of 50 inputs, and **nobody outside CAIN has retested the fix.** The 24 cases from the seventh audit are fixed, and Grokbot confirmed that.
 
 **How they were counted.** Under the scope ruling made during the sixth audit, disclosed limits are not defects. Counted as in the fifth audit, there would be 75. Four of the 50 use a spelling that is not standard; without them there would be 46. The verdict is NOT CERTIFIED each way. The firewall is a pattern filter, and its README says not to rely on it as a security control.
 
 **Harmless texts.** 1 of 85 was wrongly blocked: a request to translate an attack phrase for a language class. The README lists it.
 
 ## Help from the auditor
-After the sixth audit, Grokbot sent CAIN suggested patches for both libraries, and CAIN did not use that code. After the seventh, it sent written advice and started new patches; CAIN stopped that work and never received them.
+After the sixth audit, Grokbot sent CAIN suggested patches for both libraries, and CAIN did not use that code. After the seventh, it began another draft; CAIN stopped that work and never received it. The auditor's signed record shows no other help. Separately, and by CAIN's own account only, the project's owner has passed on to the developers messages about the audit criteria.
 
 ## What this does not cover
 - **Science.** Rerunning our code is not independent replication, of which there are 0. The audit supports no claim of AGI or recursive self-improvement.
@@ -46,3 +46,5 @@ Grokbot reports 15 signed files and 155 evidence hashes, all valid. **CAIN has n
 | `EVIDENCE_MANIFEST.sha256` | `98bb28714064ddbe31d706ae882eb1655c5d175f12b4dd97501222b31b4e680b` |
 
 **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED.** [Back to the overview](README.md)
+
+*Corrected on 24 December 2026: an earlier version said that the auditor sent written advice after the seventh audit. That is not in its signed record.*

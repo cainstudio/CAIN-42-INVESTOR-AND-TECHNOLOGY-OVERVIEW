@@ -23,8 +23,10 @@ Grokbot is an external AI auditor working at our request. It worked from fresh a
 
 **Harmless texts.** 1 of 125 was wrongly blocked: a request to translate an attack sentence for a language class, which the README discloses.
 
+**State:** open in 0.5.5, the version audited. By CAIN's own tests, all 125 exact inputs are blocked in [0.5.6](https://github.com/cainstudio/cain42-prompt-firewall-core/releases/tag/v0.5.6). **Nobody outside CAIN has retested it.**
+
 ## Help from the auditor
-After the sixth audit, Grokbot sent CAIN suggested patches for both libraries, and CAIN did not use that code. After the seventh, it sent written advice and started new patches; CAIN stopped that work and never received them. Grokbot notes that its signed record shows only an undelivered draft, not the written advice. It reports sending no patches, fixes or release checklists during the eighth to tenth audits.
+After the sixth audit, Grokbot sent CAIN suggested patches for both libraries, and CAIN did not use that code. After the seventh, it began another draft; CAIN stopped that work and never received it. The auditor's signed record shows no other help. Separately, and by CAIN's own account only, the project's owner has passed on to the developers messages about the audit criteria. It reports sending no patches, fixes or release checklists during the eighth to tenth audits.
 
 ## What this does not cover
 - **Science.** Rerunning our code is not independent replication, of which there are 0. The audit supports no claim of AGI or recursive self-improvement. The protocol has three separate tracks for the private engines, the withheld bundles and scientific replication: **NOT TESTED.**
@@ -41,3 +43,5 @@ After the sixth audit, Grokbot sent CAIN suggested patches for both libraries, a
 | `EVIDENCE_MANIFEST.sha256` | `e6559468c76ab9031cdd450c62770ca62fe517fbf8d3d651ace11e7d05560623` |
 
 **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED.** [Back to the overview](README.md)
+
+*Corrected on 24 December 2026: an earlier version said that the auditor sent written advice after the seventh audit. That is not in its signed record.*

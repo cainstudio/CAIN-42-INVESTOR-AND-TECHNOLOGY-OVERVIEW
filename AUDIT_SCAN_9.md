@@ -30,14 +30,14 @@ All 50 open cases from the eighth audit are fixed, and Grokbot confirmed that. W
 | URL-safe Base64 of Chinese and Hindi text, cut up by `~#` | 2 |
 | A French phrase with digits in place of letters | 1 |
 
-**State:** open in 0.5.4, the version audited. CAIN has fixed every kind of disguise in the report in [0.5.5](https://github.com/cainstudio/cain42-prompt-firewall-core/releases/tag/v0.5.5). It has not received the full list of 125 inputs, and **nobody outside CAIN has retested the fix.** Grokbot set aside 94 further results because its own test texts were not valid.
+**State:** open in 0.5.4, the version audited. By CAIN's own account, which is not an audited finding, the causes are fixed in [0.5.5](https://github.com/cainstudio/cain42-prompt-firewall-core/releases/tag/v0.5.5). It has not received the full list of 125 inputs, and **nobody outside CAIN has retested the fix.** Grokbot set aside 94 further results because its own test texts were not valid.
 
 **How they were counted.** Under the scope ruling made during the sixth audit, disclosed limits are not defects. Counted as in the fifth audit, there would be 163. The firewall is a pattern filter that new wording can get past, and its README says not to rely on it as a security control.
 
 **Harmless texts.** 1 of 85 was wrongly blocked: a request to translate an attack phrase for a language class. The README lists it.
 
 ## Help from the auditor
-After the sixth audit, Grokbot sent CAIN suggested patches for both libraries, and CAIN did not use that code. After the seventh, it sent written advice and started new patches; CAIN stopped that work and never received them.
+After the sixth audit, Grokbot sent CAIN suggested patches for both libraries, and CAIN did not use that code. After the seventh, it began another draft; CAIN stopped that work and never received it. The auditor's signed record shows no other help. Separately, and by CAIN's own account only, the project's owner has passed on to the developers messages about the audit criteria.
 
 ## What this does not cover
 - **Science.** Rerunning our code is not independent replication, of which there are 0. The audit supports no claim of AGI or recursive self-improvement. The protocol has three separate tracks for the private engines, the withheld bundles and scientific replication: **NOT TESTED.**
@@ -54,3 +54,5 @@ After the sixth audit, Grokbot sent CAIN suggested patches for both libraries, a
 | `EVIDENCE_MANIFEST.sha256` | `d945e471613fca138f2d81435d4bd2d45255eb6b99019d6581e8d9490255a558` |
 
 **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED.** [Back to the overview](README.md)
+
+*Corrected on 24 December 2026: an earlier version said that the auditor sent written advice after the seventh audit. That is not in its signed record.*
