@@ -19,7 +19,7 @@ Scan 11's C1/C2 verdicts apply only to that audit's commits, not to v0.5.7 or la
 
 ## Evidence fingerprints
 
-These SHA-256 values are as reported by the auditor. CAIN's signature verification is not recorded as complete.
+These SHA-256 values are as reported by the auditor. CAIN verified the four detached Ed25519 certificate signatures (C1, C2, C3, and Overall) against the supplied auditor key. This does not verify the full archive, its manifest, the locked protocol, the report, or the other attestations.
 
 | Artifact | SHA-256 |
 | --- | --- |
