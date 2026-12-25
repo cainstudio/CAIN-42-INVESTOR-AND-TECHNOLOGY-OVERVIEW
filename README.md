@@ -1,6 +1,8 @@
 # CAIN-42 | THE INTELLIGENCE EVOLUTION OBSERVATORY
 ## RSI-X evidence portal for investors and researchers
 
+**Christmas Day, December 25, 2026: FIRME AI CORPORATION published evidence of a closed, governed improvement loop.** CAIN-42 RSI-X ran five generations on synthetic tasks, from signed approval to evaluation, adoption, and inheritance. Three improvements passed the exam and were adopted; two were refused. The approver and the witness ran on the same machine, so this was not an independent check. Recursive self-improvement remains experimental, with no outside replication yet.
+
 **Start with the [RSI-X evidence index](RSI_EVIDENCE.md):** pinned results, run artifacts, rerun instructions, and the controls that still need to be passed. CAIN's governed solver loop progressed from **0.692 to 0.915** on synthetic tasks across five generations. That demonstrates the loop, not confirmed recursive self-improvement.
 
 ### Scan 12: reproducibility certified; evidence integrity, public library security, and overall release not certified.
