@@ -3,7 +3,7 @@
 
 **Christmas Day, December 25, 2026: FIRME AI CORPORATION published evidence of a closed, governed improvement loop.** CAIN-42 RSI-X ran five generations on synthetic tasks, from signed approval to evaluation, adoption, and inheritance. Three improvements passed the exam and were adopted; two were refused. The approver and the witness ran on the same machine, so this was not an independent check. Recursive self-improvement remains experimental, with no outside replication yet.
 
-**Start with the [RSI-X evidence index](RSI_EVIDENCE.md):** pinned results, run artifacts, rerun instructions, and the controls that still need to be passed. CAIN's governed solver loop progressed from **0.692 to 0.915** on synthetic tasks across five generations. That demonstrates the loop, not confirmed recursive self-improvement.
+**Start with the [RSI-X evidence index](RSI_EVIDENCE.md)**, [all RSI-X evidence in one table](RSI_EVIDENCE.md#all-rsi-x-evidence-in-one-table): pinned results, run artifacts, rerun instructions, and the controls that still need to be passed. CAIN's governed solver loop progressed from **0.692 to 0.915** on synthetic tasks across five generations. That demonstrates the loop, not confirmed recursive self-improvement.
 
 ### Scan 12: reproducibility certified; evidence integrity, public library security, and overall release not certified.
 Reported by Grokbot, an external AI auditor, December 25, 2026. [Scan 12 findings](AUDIT_SCAN_12.md) · [Scan 12 machine-readable record](CERTIFICATION_SCAN_12.json) · [Historical Scan 11 record](CERTIFICATION.json)
@@ -21,6 +21,14 @@ Reported by Grokbot, an external AI auditor, December 25, 2026. [Scan 12 finding
 | **Where is it going?** | One system that beats its separate parts on unfamiliar problems, inside a platform that teams pay for |
 | **How does it make money?** | Studio subscriptions, MCPGate licences and assessments. [Business case](BUSINESS_CASE.md) |
 
+<!-- RSIX-AUTHORIZATION-2026-12-25:BEGIN -->
+## RSI-X: no approval, no campaign, 25 December 2026
+
+**The published RSI-X engine now refuses to calculate without a signed, single-use approval, on a branch that is not merged.** The check sits inside the calculation. CAIN's own 114 attack tests pass, here and in public CI.
+
+**Status: PARTIAL.** 24 files of two frozen copies of the first engine have no check, and code with the same rights on the same machine can get around it. Nobody outside CAIN has tested it. [Report](https://github.com/cainstudio/cain-42-rsi-x/blob/f5ddf51eb24c91a1a0ebb466030f5091d89c88df/research/stage20_36_2/RSIX_STAGE20_36_2_IMPLEMENTATION_REPORT.md) · [Every attack and its result](https://github.com/cainstudio/cain-42-rsi-x/blob/f5ddf51eb24c91a1a0ebb466030f5091d89c88df/research/stage20_36_2/RSIX_ADVERSARIAL_SECURITY_TEST_REPORT.md) · [Limits](https://github.com/cainstudio/cain-42-rsi-x/blob/f5ddf51eb24c91a1a0ebb466030f5091d89c88df/research/stage20_36_2/RSIX_THREAT_MODEL_AND_LIMITATIONS.md) · [Pull request with CI](https://github.com/cainstudio/cain-42-rsi-x/pull/13)
+<!-- RSIX-AUTHORIZATION-2026-12-25:END -->
+
 <!-- RSIX-IMPROVER-2026-12-25:BEGIN -->
 ## RSI-X: exploratory search-policy learning, 25 December 2026
 
@@ -30,11 +38,11 @@ Reported by Grokbot, an external AI auditor, December 25, 2026. [Scan 12 finding
 |---|---|
 | **Same compute, tasks seen in learning** | **+0.0186** [+0.0139, +0.0233], better in 5 of 5 separate lineages |
 | **Same compute, kinds of task never seen** | **+0.0146** [+0.0104, +0.0187], better in 5 of 5 |
-| Each improver finds the next one, 6 generations | +0.0040 [+0.0001, +0.0080] over a fixed improver that does all the searching. Only just above zero; a larger repetition is running |
+| Each improver finds the next one, 6 generations | First run, 10 lineages: +0.0040 [+0.0001, +0.0080] over a fixed improver. **Larger repetition, 16 lineages: +0.0018 [-0.0008, +0.0044]. Not confirmed** |
 
 **Limits.** These are first signs, not proof. The original improver with double the compute still scores higher, and learned improvers were not clearly better than blind search at finding new improvers. CAIN ran everything itself on one machine; approvals were not independent, and the Grokbot certificates do not cover this work. AGI: NOT ESTABLISHED. RSI: EXPERIMENTAL.
 
-[Results and limits](https://github.com/cainstudio/cain-42-rsi-x/blob/0450e0e38e69eb717ae088bddd4885449f93ca81/evidence/rsix/stage20/stage20.33-meta-learning/README.md) · [All evidence](https://github.com/cainstudio/cain-42-rsi-x/tree/0450e0e38e69eb717ae088bddd4885449f93ca81/evidence/rsix/stage20/stage20.33-meta-learning) · [Every number](https://github.com/cainstudio/cain-42-rsi-x/blob/0450e0e38e69eb717ae088bddd4885449f93ca81/evidence/rsix/stage20/stage20.33-meta-learning/RESULTS.txt) · [Pull request with CI](https://github.com/cainstudio/cain-42-rsi-x/pull/12)
+[Results and limits](https://github.com/cainstudio/cain-42-rsi-x/blob/76a20dd52dc4d89fa5c7df0a5fe4a6ba003adfe3/evidence/rsix/stage20/stage20.33-meta-learning/README.md) · [All evidence](https://github.com/cainstudio/cain-42-rsi-x/tree/76a20dd52dc4d89fa5c7df0a5fe4a6ba003adfe3/evidence/rsix/stage20/stage20.33-meta-learning) · [Every number](https://github.com/cainstudio/cain-42-rsi-x/blob/76a20dd52dc4d89fa5c7df0a5fe4a6ba003adfe3/evidence/rsix/stage20/stage20.33-meta-learning/RESULTS.txt) · [Pull request with CI](https://github.com/cainstudio/cain-42-rsi-x/pull/12)
 <!-- RSIX-IMPROVER-2026-12-25:END -->
 
 <!-- RSIX-LOOP-2026-12-25:BEGIN -->
@@ -100,7 +108,7 @@ Three separate groups. A result in one says nothing about another.
 | 2 | **The organism** | [Architecture](ARCHITECTURE.md) |
 | 3 | **Live research** | [What is running now](#live-research) |
 | 4 | **Evolution timeline** | [Every experiment in the register](https://github.com/cainstudio/CAIN42-GENERATIONAL-RSI/blob/main/experiments.json), failures included |
-| 5 | **RSI evidence** | [Dashboard: solving and improving, measured apart](https://cainstudio.github.io/CAIN42-GENERATIONAL-RSI/) |
+| 5 | **RSI evidence** | [All RSI-X evidence in one table](RSI_EVIDENCE.md#all-rsi-x-evidence-in-one-table), [dashboard: solving and improving, measured apart](https://cainstudio.github.io/CAIN42-GENERATIONAL-RSI/) |
 | 6 | **Model improvement** | [First test: not run yet](#live-research) |
 | 7 | **Generation ladder** | [G0 to G10, with what was shown](https://github.com/cainstudio/CAIN42-GENERATIONAL-RSI#the-ladder-g0-to-g10) |
 | 8 | **Capital allocation** | [What $25,000 to $1,000,000 would do](capital/SCENARIOS.md) |
