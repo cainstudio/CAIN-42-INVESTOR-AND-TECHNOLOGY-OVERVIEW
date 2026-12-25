@@ -53,9 +53,9 @@ sha256sum -c SHA256SUMS RAW.sha256 && python3 analyze.py raw.tsv | diff - RESULT
 ```
 **Expect** `same results`. **Limits:** this recomputes verdicts from our raw scores. The README there shows how to rerun the experiment itself.
 
-## 6. Rerun what an outsider reran
-The [KSR-81R kit](https://github.com/cainstudio/cain-43-independent-reproduction) is the engine that Darla Brown reran on their own device and [signed a report about](https://zenodo.org/records/25246277) (run output not public yet).
-**Limits:** that engine [shows no gain from recursion at equal compute](https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/blob/main/corrections-2026-12-15/README.md#3-ksr-81r). It is here because others can rerun it, not because it is our strongest finding.
+## 6. What an outsider reran
+The KSR-81R kit (not public since 25 December 2026, by the owner's decision) is the engine that Darla Brown reran on their own device and [signed a report about](https://zenodo.org/records/25246277) (run output not public yet).
+**Limits:** that engine shows no gain from recursion at equal compute. It is listed because an outsider has rerun it, not because it is our strongest finding.
 
 ## 7. Check signed evidence
 ```bash

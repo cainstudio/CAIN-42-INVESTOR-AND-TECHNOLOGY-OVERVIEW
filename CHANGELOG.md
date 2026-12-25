@@ -10,7 +10,7 @@ Newest first. Verdicts are the auditor's; fixes are CAIN's own work and stay mar
 | Correction | Audit pages 8 to 10 no longer say that the auditor sent written advice after the seventh audit; its signed record does not show that. An eleventh audit is planned after all |
 
 ## 24 December 2026, Christmas Eve
-**CAIN-42 is real, and the evidence is public.** **On Christmas Eve, December 24, 2026, CAIN-42 was declared certified by Grokbot, an external AI auditor, for reproducibility and evidence integrity, for the seventh audit in a row.** Two outside reviewers, [Amanda](https://github.com/cainstudio/cain-42-external-review-ledger) (paid) and [Darla Brown](https://github.com/cainstudio/cain-43-independent-reproduction/tree/main/external_reproductions/2026-12-15-darla-brown), have also signed and published their own checks. Library security and overall: not certified. RSI: experimental. AGI: not established.
+**CAIN-42 is real, and the evidence is public.** **On Christmas Eve, December 24, 2026, CAIN-42 was declared certified by Grokbot, an external AI auditor, for reproducibility and evidence integrity, for the seventh audit in a row.** Two outside reviewers, [Amanda](https://github.com/cainstudio/cain-42-external-review-ledger) (paid) and [Darla Brown](https://zenodo.org/records/25246277), have also signed and published their own checks. Library security and overall: not certified. RSI: experimental. AGI: not established.
 
 | What | Result |
 |---|---|

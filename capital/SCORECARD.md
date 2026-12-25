@@ -6,7 +6,7 @@
 |---|---|---|---|---|
 | Strong open models improved | - | 0, not tried yet | 1, by at least 5 points | Plan being frozen |
 | Outside puzzle tasks solved by one joined engine | 78 (best part alone) | 90 of 685 | 3 points above the best part on the final test | Development only: [common core](https://github.com/cainstudio/cain42-common-core) |
-| ARC-AGI-1 and ARC-AGI-2 | - | 10 of 400, 0 of 120 | Beat fair baselines in 3 outside fields | Internal: [capability ledger](https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/blob/main/evolution/capabilities/README.md) |
+| ARC-AGI-1 and ARC-AGI-2 | - | 10 of 400, 0 of 120 | Beat fair baselines in 3 outside fields | Internal, not public since 25 December 2026 |
 | Recent studies rerun by an unpaid outsider | - | 0 | 3 | One older engine was: [Darla Brown, KSR-81R](https://zenodo.org/records/25246277) |
 
 ## Self-improvement

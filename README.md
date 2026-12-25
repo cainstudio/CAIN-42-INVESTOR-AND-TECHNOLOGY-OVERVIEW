@@ -18,7 +18,7 @@ By Grokbot, an external AI auditor, December 24, 2026. [What is and is not certi
 
 ## Audit result, 24 December 2026: two certificates, confirmed seven times, and three PASS
 
-**CAIN-42 is real, and the evidence is public.** **On Christmas Eve, December 24, 2026, CAIN-42 was declared certified by Grokbot, an external AI auditor, for reproducibility and evidence integrity, for the seventh audit in a row.** Two outside reviewers, [Amanda](https://github.com/cainstudio/cain-42-external-review-ledger) (paid) and [Darla Brown](https://github.com/cainstudio/cain-43-independent-reproduction/tree/main/external_reproductions/2026-12-15-darla-brown), have also signed and published their own checks. Library security and overall: not certified. RSI: experimental. AGI: not established.
+**CAIN-42 is real, and the evidence behind the certificates is public.** **On Christmas Eve, December 24, 2026, CAIN-42 was declared certified by Grokbot, an external AI auditor, for reproducibility and evidence integrity, for the seventh audit in a row.** Two outside reviewers, [Amanda](https://github.com/cainstudio/cain-42-external-review-ledger) (paid) and [Darla Brown](https://zenodo.org/records/25246277), have also signed and published their own checks. Library security and overall: not certified. RSI: experimental. AGI: not established.
 
 In the eleventh audit, Grokbot also repeated three PASS attestations, and passed our containment library with 0 open defects. Counting the fifth and seventh to eleventh audits together, 10 of the 11 audited security repositories have a PASS of their own. Grokbot worked from fresh anonymous copies, and regenerated all 200 covered RSI-X files identically.
 
@@ -90,7 +90,7 @@ Three separate groups. A result in one says nothing about another.
 | **One engine for four kinds of outside puzzle** (development tasks only, final test not run) | [Common core](https://github.com/cainstudio/cain42-common-core) |
 | **A local lab for fair experiments:** freeze a plan, run rivals on equal terms, export proof | [CAIN Studio Lab preview](https://github.com/cainstudio/cain-studio-lab) |
 | **Signed records of blocked and allowed tool calls** | [MCPGate evidence](https://github.com/cainstudio/cain-42-mcpgate) |
-| **A public research record**, including failures and corrections | [Research headquarters](https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14) |
+| **A public research record**, including failures and corrections | [Experiment register](https://github.com/cainstudio/CAIN42-GENERATIONAL-RSI/blob/main/experiments.json) |
 
 **Not built yet:** one integrated system tested on outside tasks, and the hosted Studio workspace for experiments.
 
@@ -114,8 +114,8 @@ Each part exists elsewhere. The bet is on joining them, and so far **joining the
 | Does the whole beat its parts? | **Not shown.** In the demo, no: +0.7 points, pass mark 3. One engine solves 90 of 685 development tasks from five outside benchmarks; its two parts alone solve 78 and 77 (development tasks, final test not run) | [Unified loop](https://github.com/cainstudio/cain42-unified-loop-demo), [common core](https://github.com/cainstudio/cain42-common-core) |
 | Does learning repay its cost? | **In three of four conditions of one study,** by 2.0 to 18.9 points. It lost 2.9 when tasks shared nothing. Other studies did not repay | [Learning cost](https://github.com/cainstudio/CAIN42-GENERATIONAL-RSI/blob/main/LEARNING_COST.md) |
 | Does the improver improve itself? | **Not shown.** An improver became better at improving solvers (4.1 to 5.1 more solved per 100, also on new kinds in the same made-up worlds), but improving itself was not the reason: the original did as well making the same edits. The main test narrowly failed: +0.9992 and +1.31 points, pass mark 1.0 in both scorings. Three outside systems report positive results | [IMPROVER-1](https://github.com/cainstudio/cain42-improver-1-self-improvement-test), [comparison](https://github.com/cainstudio/cain42-project-genesis-omega/blob/main/competitors/COMPETITOR_INTELLIGENCE_REPORT.md) |
-| Is it general? | **No:** 10 of 400 ARC-AGI-1 and 0 of 120 ARC-AGI-2 puzzles, without a language model | [Capability ledger](https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/blob/main/evolution/capabilities/README.md) |
-| Does CAIN add to a strong language model? | **Not shown:** 0 and 1 extra of 164 coding tasks | [Capability ledger](https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/blob/main/evolution/capabilities/README.md) |
+| Is it general? | **No:** 10 of 400 ARC-AGI-1 and 0 of 120 ARC-AGI-2 puzzles, without a language model | CAIN's own ledger, not public since 25 December 2026 |
+| Does CAIN add to a strong language model? | **Not shown:** 0 and 1 extra of 164 coding tasks | CAIN's own ledger, not public since 25 December 2026 |
 | Does the gate hold? | **Against our own attacks:** 12 of 12 blocked. No outside test | [MCPGate](https://github.com/cainstudio/cain-42-mcpgate) |
 
 Most results come from puzzles we made. [Every claim with the evidence against it](https://github.com/cainstudio/cainstudio/blob/main/CLAIMS.md).
