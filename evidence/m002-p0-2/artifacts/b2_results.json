@@ -1,0 +1,170 @@
+[
+  {
+    "verifier": "baseline",
+    "attack": "B2-01_dup_identity_new_seq",
+    "result": "FAIL",
+    "why": "ledger_older_than_the_witness",
+    "missing": null,
+    "rc": 1
+  },
+  {
+    "verifier": "baseline",
+    "attack": "B2-02_renumber_after_drop",
+    "result": "FAIL",
+    "why": "witness_signature",
+    "missing": null,
+    "rc": 1
+  },
+  {
+    "verifier": "baseline",
+    "attack": "B2-03_substitute_head",
+    "result": "FAIL",
+    "why": "ledger_differs_from_what_the_witness_saw",
+    "missing": null,
+    "rc": 1
+  },
+  {
+    "verifier": "baseline",
+    "attack": "B2-04_modify_content_keep_sig",
+    "result": "PASS",
+    "why": null,
+    "missing": null,
+    "rc": 0
+  },
+  {
+    "verifier": "baseline",
+    "attack": "B2-05_checkpoint_substitution_export_head",
+    "result": "FAIL",
+    "why": "ledger_head_or_name",
+    "missing": null,
+    "rc": 1
+  },
+  {
+    "verifier": "baseline",
+    "attack": "B2-06_prefix_truncation",
+    "result": "PASS",
+    "why": null,
+    "missing": null,
+    "rc": 0
+  },
+  {
+    "verifier": "baseline",
+    "attack": "B2-07_suffix_truncation",
+    "result": "INDETERMINATE",
+    "why": null,
+    "missing": [
+      "witness-log: the witness has not seen the end"
+    ],
+    "rc": 2
+  },
+  {
+    "verifier": "baseline",
+    "attack": "B2-08_rollback_truncated_log",
+    "result": "INDETERMINATE",
+    "why": null,
+    "missing": [
+      "witness-log: the witness has not seen the end"
+    ],
+    "rc": 2
+  },
+  {
+    "verifier": "baseline",
+    "attack": "B2-09_full_rewrite_wrong_trust",
+    "result": "PASS",
+    "why": null,
+    "missing": null,
+    "rc": 0
+  },
+  {
+    "verifier": "baseline",
+    "attack": "B2-10_cross_context_ledger_mismatch",
+    "result": "FAIL",
+    "why": "ledger_head_or_name",
+    "missing": null,
+    "rc": 1
+  },
+  {
+    "verifier": "p01_patched",
+    "attack": "B2-01_dup_identity_new_seq",
+    "result": "FAIL",
+    "why": "ledger_older_than_the_witness",
+    "missing": null,
+    "rc": 1
+  },
+  {
+    "verifier": "p01_patched",
+    "attack": "B2-02_renumber_after_drop",
+    "result": "FAIL",
+    "why": "witness_signature",
+    "missing": null,
+    "rc": 1
+  },
+  {
+    "verifier": "p01_patched",
+    "attack": "B2-03_substitute_head",
+    "result": "FAIL",
+    "why": "ledger_differs_from_what_the_witness_saw",
+    "missing": null,
+    "rc": 1
+  },
+  {
+    "verifier": "p01_patched",
+    "attack": "B2-04_modify_content_keep_sig",
+    "result": "PASS",
+    "why": null,
+    "missing": null,
+    "rc": 0
+  },
+  {
+    "verifier": "p01_patched",
+    "attack": "B2-05_checkpoint_substitution_export_head",
+    "result": "FAIL",
+    "why": "ledger_head_or_name",
+    "missing": null,
+    "rc": 1
+  },
+  {
+    "verifier": "p01_patched",
+    "attack": "B2-06_prefix_truncation",
+    "result": "FAIL",
+    "why": "witness_log_not_contiguous",
+    "missing": null,
+    "rc": 1
+  },
+  {
+    "verifier": "p01_patched",
+    "attack": "B2-07_suffix_truncation",
+    "result": "INDETERMINATE",
+    "why": null,
+    "missing": [
+      "witness-log: the witness has not seen the end"
+    ],
+    "rc": 2
+  },
+  {
+    "verifier": "p01_patched",
+    "attack": "B2-08_rollback_truncated_log",
+    "result": "INDETERMINATE",
+    "why": null,
+    "missing": [
+      "witness-log: the witness has not seen the end"
+    ],
+    "rc": 2
+  },
+  {
+    "verifier": "p01_patched",
+    "attack": "B2-09_full_rewrite_wrong_trust",
+    "result": "PASS",
+    "why": null,
+    "missing": null,
+    "rc": 0
+  },
+  {
+    "verifier": "p01_patched",
+    "attack": "B2-10_cross_context_ledger_mismatch",
+    "result": "FAIL",
+    "why": "ledger_head_or_name",
+    "missing": null,
+    "rc": 1
+  }
+]
