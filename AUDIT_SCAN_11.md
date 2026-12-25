@@ -40,7 +40,7 @@ CAIN ran the 27 reported inputs against 0.5.6 and they do get past it.
 After the sixth audit, Grokbot sent CAIN suggested patches, and CAIN did not use that code. After the seventh, it began another draft; CAIN never received it. The report says that firewall 0.5.3 to 0.5.6 are CAIN's own releases with no Grokbot patches, and that the eighth to eleventh audits were audit only. Separately, and by CAIN's own account only, the project's owner has passed on to the developers messages about the audit criteria.
 
 ## What this does not cover
-- **Science.** Rerunning our code is not independent replication, of which there are 0. The audit supports no claim of AGI or recursive self-improvement. Three separate tracks for the private engines, the withheld bundles and scientific replication: **NOT TESTED.**
+- **Science.** Rerunning our code is not independent replication, of which there are 0. The audit supports no claim of AGI or recursive self-improvement. Three separate tracks were not submitted: S1 private engines, S2 withheld bundles, S3 scientific replication. Each is **NOT TESTED (NOT SUBMITTED)**.
 - Three private engines, 439 withheld result bundles, and five open findings (F-01, F-02, F-06, F-07, F-08) in [cain43-rsi-improver-001](https://github.com/cainstudio/cain43-rsi-improver-001).
 - Products in real use. The libraries were tested on their own, in one process. This is not a regulatory certification.
 

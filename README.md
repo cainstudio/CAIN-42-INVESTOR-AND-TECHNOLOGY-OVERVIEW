@@ -45,6 +45,16 @@ The sixth audit did not assess the attestations. The second audit was ADVERSE.
 
 **What this means.** Our published numbers for these two studies come out the same when our code is run again, and altered copies are detected. It does not show recursive self-improvement or AGI, and it is not independent scientific replication. The RSE-3 result itself is negative. Grokbot is an external AI auditor working at our request; it reports no payment and no control by us. [Eleventh audit: full result and limits](AUDIT_SCAN_11.md) · [Tenth](AUDIT_SCAN_10.md) · [Ninth](AUDIT_SCAN_9.md) · [Eighth](AUDIT_SCAN_8.md) · [Seventh](AUDIT_SCAN_7.md) · [Sixth](AUDIT_SCAN_6.md) · [Fifth](https://github.com/cainstudio/cain-42-rsi-x/blob/main/FIFTH_SCAN_RESULT.md).
 
+### What is certified, and what is not
+Three separate groups. A result in one says nothing about another.
+
+| Group | What belongs to it | State |
+|---|---|---|
+| **A. Public release, audited by Grokbot** | Reproducibility; evidence and release integrity | **CERTIFIED** |
+| | Security of the public libraries; overall public release | **NOT CERTIFIED** |
+| **B. Proprietary parts, only under controlled access** | S1: private engines. S2: 439 withheld result bundles | **NOT TESTED (NOT SUBMITTED)** |
+| **C. Not yet tested by anyone independent** | S3: independent scientific replication, of which there are 0 | **NOT TESTED (NOT SUBMITTED)** |
+
 ## Find your way
 | | | |
 |---|---|---|

@@ -23,11 +23,11 @@
     "cain42-containment-core": "6ab38e09ce98bdc9b440d0b67a3071276dbc80a9"
   },
   "open": "27 firewall test cases in cain42-prompt-firewall-core 0.5.6 (103 under the fifth audit's counting)",
-  "not_tested": [
-    "private engines",
-    "withheld result bundles",
-    "independent scientific replication"
-  ],
+  "not_tested": {
+    "S1_private_engines": "NOT TESTED (NOT SUBMITTED)",
+    "S2_withheld_result_bundles": "NOT TESTED (NOT SUBMITTED)",
+    "S3_independent_scientific_replication": "NOT TESTED (NOT SUBMITTED)"
+  },
   "not_covered": "Any commit or branch not listed in the report, including cain-42-rsi-x branch audit/stage20.14-local-hardening",
   "sha256": {
     "CAIN42_Scan11_Attestations.tar.gz": "b1b19e67078c542a9bd1dcf94e5dcf9a7d9fca516ea7f6056c48ba6c8f32c790",
