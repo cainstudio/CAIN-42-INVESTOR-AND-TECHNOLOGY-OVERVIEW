@@ -5,6 +5,8 @@ Newest first. Verdicts are the auditor's; fixes are CAIN's own work and stay mar
 
 | What | Result |
 |---|---|
+| **[Prompt firewall 0.5.7](https://github.com/cainstudio/cain42-prompt-firewall-core/releases/tag/v0.5.7)** | CAIN's own claim: blocks all 27 open cases of the eleventh audit and all 125 of the tenth, using the exact inputs, and more that CAIN found itself. 2,773 tests pass. Slower than 0.5.6, and some spellings still pass; its README lists both. Not tested by anyone outside CAIN |
+| Evidence no longer public | The owner made some repositories private to protect proprietary engines. [EVIDENCE.md](EVIDENCE.md) says which results can no longer be checked by the public |
 | **[Prompt firewall 0.5.6](https://github.com/cainstudio/cain42-prompt-firewall-core/releases/tag/v0.5.6)** | CAIN's own claim: blocks all 125 cases of the tenth audit, using the exact inputs, and more that CAIN found itself. 2,073 tests pass. Audited result, eleventh audit: all 125 are blocked, and 27 new ones are open |
 | **[CAIN-42 RSI-X documentation site](https://cainstudio.github.io/cain-42-rsi-x/)** | Architecture, evidence, results, known defects and limits in one place |
 | Correction | Audit pages 8 to 10 no longer say that the auditor sent written advice after the seventh audit; its signed record does not show that. An eleventh audit is planned after all |

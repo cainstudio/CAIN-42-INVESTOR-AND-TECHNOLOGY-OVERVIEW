@@ -30,7 +30,7 @@ The certificates cover the audited commits only: for RSI-X, `main` at `e49e58dd`
 | 3 | A Chinese phrase in Base64 inside a longer text. On its own it is blocked |
 | 1 | A Thai phrase as byte codes with backslashes between them |
 
-CAIN ran the 27 reported inputs against 0.5.6 and they do get past it.
+CAIN ran the 27 reported inputs against 0.5.6 and they do get past it. By CAIN's own tests, [0.5.7](https://github.com/cainstudio/cain42-prompt-firewall-core/releases/tag/v0.5.7) blocks all 27. **Nobody outside CAIN has tested it.**
 
 **How they were counted.** Under the scope ruling made during the sixth audit, disclosed limits are not defects. Counted as in the fifth audit, there would be 103. The verdict is NOT CERTIFIED each way. The firewall is a pattern filter that new wording can get past, and its README says not to rely on it as a security control.
 
