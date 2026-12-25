@@ -12,6 +12,8 @@ The governed loop closed; the scientific question remains open. This experiment 
 
 ## All RSI-X evidence in one table
 
+The newest work. For all 15 main results see the [RSI-X front page](https://github.com/cainstudio/cain-42-rsi-x#readme); for every branch and study, the [complete evidence catalogue](https://github.com/cainstudio/cain-42-rsi-x/blob/main/RSIX_COMPLETE_EVIDENCE.md).
+
 Newest first. Every link goes to a fixed commit. All of it is CAIN's own work; no outside replication yet.
 
 | Evidence | What it shows | What it does not show | Open it |

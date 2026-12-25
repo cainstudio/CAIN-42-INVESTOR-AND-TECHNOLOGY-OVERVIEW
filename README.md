@@ -21,29 +21,38 @@ Reported by Grokbot, an external AI auditor, December 25, 2026. [Scan 12 finding
 | **Where is it going?** | One system that beats its separate parts on unfamiliar problems, inside a platform that teams pay for |
 | **How does it make money?** | Studio subscriptions, MCPGate licences and assessments. [Business case](BUSINESS_CASE.md) |
 
-<!-- RSIX-AUTHORIZATION-2026-12-25:BEGIN -->
-## RSI-X: no approval, no campaign, 25 December 2026
+<!-- RSIX-RESULTS-2026-12-25:BEGIN -->
+## RSI-X: where the research stands, 25 December 2026
 
-**The published RSI-X engine now refuses to calculate without a signed, single-use approval, on a branch that is not merged.** The check sits inside the calculation. CAIN's own 114 attack tests pass, here and in public CI.
+- **Solvers get better,** also on new tasks. Learned improvers beat the original with equal compute in 5 of 5 lineages.
+- **The governed loop has run from end to end:** 5 generations, 16 signed approvals, 3 adoptions, 2 refusals.
+- **No approval, no campaign:** on its own branch, the engine refuses to calculate without a signed, single-use approval. 114 attack tests pass. PARTIAL: two frozen engine copies have no check.
+- **An improver that gets better at improving: not shown.** A larger repetition did not confirm the small gain of the first run, and doubling the compute still does better than learning.
 
-**Status: PARTIAL.** 24 files of two frozen copies of the first engine have no check, and code with the same rights on the same machine can get around it. Nobody outside CAIN has tested it. [Report](https://github.com/cainstudio/cain-42-rsi-x/blob/f5ddf51eb24c91a1a0ebb466030f5091d89c88df/research/stage20_36_2/RSIX_STAGE20_36_2_IMPLEMENTATION_REPORT.md) · [Every attack and its result](https://github.com/cainstudio/cain-42-rsi-x/blob/f5ddf51eb24c91a1a0ebb466030f5091d89c88df/research/stage20_36_2/RSIX_ADVERSARIAL_SECURITY_TEST_REPORT.md) · [Limits](https://github.com/cainstudio/cain-42-rsi-x/blob/f5ddf51eb24c91a1a0ebb466030f5091d89c88df/research/stage20_36_2/RSIX_THREAT_MODEL_AND_LIMITATIONS.md) · [Pull request with CI](https://github.com/cainstudio/cain-42-rsi-x/pull/13)
-<!-- RSIX-AUTHORIZATION-2026-12-25:END -->
+### All main results, newest first
 
-<!-- RSIX-IMPROVER-2026-12-25:BEGIN -->
-## RSI-X: exploratory search-policy learning, 25 December 2026
+| Date | Experiment | Result, 95% interval in brackets | Reading |
+|---|---|---|---|
+| 25 Dec | [Recursion repeated with 16 new lineages](https://github.com/cainstudio/cain-42-rsi-x/blob/76a20dd52dc4d89fa5c7df0a5fe4a6ba003adfe3/evidence/rsix/stage20/stage20.33-meta-learning/README.md#the-repeat-of-the-recursion-run-not-confirmed) | Each improver finds the next one, against a fixed improver: **+0.0018** [-0.0008, +0.0044] | **Negative.** An earlier small gain was not confirmed |
+| 25 Dec | [Authorization check inside the engine, Stage 20.36.2](https://github.com/cainstudio/cain-42-rsi-x/blob/f5ddf51eb24c91a1a0ebb466030f5091d89c88df/research/stage20_36_2/RSIX_STAGE20_36_2_IMPLEMENTATION_REPORT.md) | 114 attack tests pass, here and in public CI; 221 attack results published | **PARTIAL.** Two frozen engine copies have no check |
+| 25 Dec | [Learned improvers against the original, equal compute, 5 lineages](https://github.com/cainstudio/cain-42-rsi-x/blob/76a20dd52dc4d89fa5c7df0a5fe4a6ba003adfe3/evidence/rsix/stage20/stage20.33-meta-learning/README.md) | Known kinds of task **+0.0186** [+0.0139, +0.0233], unseen kinds **+0.0146** [+0.0104, +0.0187] | **Positive, exploratory.** Doubling the compute still does better |
+| 25 Dec | [Are learned improvers better at finding improvers?](https://github.com/cainstudio/cain-42-rsi-x/blob/76a20dd52dc4d89fa5c7df0a5fe4a6ba003adfe3/evidence/rsix/stage20/stage20.33-meta-learning/RESULTS.txt) | Against the original +0.0077 [+0.0036, +0.0118]; against blind search +0.0027 [-0.0025, +0.0078] | **Not shown** against blind search |
+| 25 Dec | [Closed governed loop, 5 generations, Stage 20.33](https://github.com/cainstudio/cain-42-rsi-x/blob/e09e37a9b740ae3b022be6a1ceb12c51021e6aed/evidence/rsix/stage20/stage20.33-adaptive-improver/STAGE20_33_FINAL_REPORT.md) | 16 signed approvals, 3 solvers adopted, 2 candidates refused, score 0.692 to 0.915 | **Loop shown.** A better improver was not |
+| 25 Dec | [Loop against a frozen improver, Stage 20.32](https://github.com/cainstudio/cain-42-rsi-x/blob/4d946848b0da71e9af4cc51260171397b06ca1cc/evidence/rsix/stage20/stage20.32-measurable-improvement/RESULT.txt) | +0.0134 [-0.0007, +0.0274] after 6 generations | **Not shown** |
+| 23 Dec | [Where three second-order results came from](https://github.com/cainstudio/cain-42-rsi-x/blob/e49e58dd679c0f1297c8a4c00f3d167e4bae0f54/experiments/second_order_correction_2026-12-23/README.md) | They came from different code and baselines. Renaming a policy alone changes its score | **Correction** of our own results |
+| 21 Dec | [Why recursion collapses, Stage 14](https://github.com/cainstudio/cain-42-rsi-x/blob/171aca5dc2006e7901f456578753026236a63076/experiments/stage_14/STAGE_14_DIAGNOSTIC_REPORT.md) | Chance of a genuine kept improvement: 0.47 before the first kept one, below 0.01 after it | **Diagnosis** |
+| 21 Dec | [Preregistered test of second-order improvement, Stage 13](https://github.com/cainstudio/cain-42-rsi-x/blob/3f626d52df8ff55cc6447eaf8cef4287922f60a2/experiments/stage_13/evidence/main_1fe732d/REPORT.md) | Full inheritance against none: 0.000 more successful cycles per lineage, p = 0.54. New domains against the best fixed baseline: +0.040 | **Negative** on second order, positive on first order |
+| 21 Dec | [Preregistered test, 144 lineages, Stage 12](https://github.com/cainstudio/cain-42-rsi-x/blob/9efed0e8d12cb24c92a90a7b8de5823f2b3c34a2/experiments/stage_12/evidence/main_0a04043/REPORT.md) | Against the best fixed baseline +0.046; repeated gains in 3 of 12 lineages, needed 6 | **Mixed** |
+| 21 Dec | [First preregistered experiment, Stage 11](https://github.com/cainstudio/cain-42-rsi-x/blob/fb75a2dceeca7d2641a1d1a221c7ada7f42b4c5a/experiments/stage_11/evidence/main_8638daf/REPORT.md) | Against the best fixed baseline +0.037, against random search +0.022; library learning not shown to help | **Mixed** |
+| 20 Dec | [Fresh sealed tasks, G10 against G0](https://github.com/cainstudio/cain-42-rsi-x/blob/166d0bbfdfbfb9353550d76c49640e945f66f398/experiments/pilot_sealed_holdout_2026_12_20/REPORT.md) | +0.1661 [+0.1137, +0.2203]; G10 against G5 +0.0200 [-0.0185, +0.0585] | **Positive** on first order, plateau after G5 |
+| 20 Dec | [Campaigns 4B and 4C, choosing what to keep](https://github.com/cainstudio/cain-42-rsi-x/blob/60183b106ceb410a2bd7491a87d3efc09a7abcfb/experiments/campaign4c/CAMPAIGN4C_REPORT.md) | A cautious selection rule beat random by +0.036 [+0.014, +0.062] in 4B; the design in 4C did not beat random, -0.018 [-0.031, +0.002] | **Development only**, redesigned |
+| 19 Dec | [Second-order tests C4 and SO2](https://github.com/cainstudio/cain-42-rsi-x/blob/c430266acc117c82b399e3de457535a258ce2726/experiments/so2_validated_confirmatory/REPORT.md) | +0.0014 [-0.050, +0.053] and +0.0140 [-0.018, +0.045] over the frozen improver | **Not supported** |
+| 18 Dec | [Campaigns 1 and 2, G0 to G10](https://github.com/cainstudio/cain-42-rsi-x/blob/e49e58dd679c0f1297c8a4c00f3d167e4bae0f54/reports/CAMPAIGN2_REPORT.md) | Score 0.4584 to 0.5723, plateau after G5. Second order +0.0052 [-0.0206, +0.0309] | **First-order gain**; second order inconclusive |
 
-**CAIN extended the governed loop to search-policy candidates.** Candidates were proposed, approved, and examined on 180 new tasks. In one exploratory run, 2 candidates passed the adoption gate and 3 were refused.
+**[RSI-X front page](https://github.com/cainstudio/cain-42-rsi-x#readme)** · **[complete evidence catalogue: all 112 branches and the related studies](https://github.com/cainstudio/cain-42-rsi-x/blob/main/RSIX_COMPLETE_EVIDENCE.md)** · [PR 13, authorization](https://github.com/cainstudio/cain-42-rsi-x/pull/13) · [PR 12, learned improvers](https://github.com/cainstudio/cain-42-rsi-x/pull/12) · [PR 11, closed loop](https://github.com/cainstudio/cain-42-rsi-x/pull/11)
 
-| Exploratory result, synthetic tasks | Gain in solver quality, 95% interval |
-|---|---|
-| **Same compute, tasks seen in learning** | **+0.0186** [+0.0139, +0.0233], better in 5 of 5 separate lineages |
-| **Same compute, kinds of task never seen** | **+0.0146** [+0.0104, +0.0187], better in 5 of 5 |
-| Each improver finds the next one, 6 generations | First run, 10 lineages: +0.0040 [+0.0001, +0.0080] over a fixed improver. **Larger repetition, 16 lineages: +0.0018 [-0.0008, +0.0044]. Not confirmed** |
-
-**Limits.** These are first signs, not proof. The original improver with double the compute still scores higher, and learned improvers were not clearly better than blind search at finding new improvers. CAIN ran everything itself on one machine; approvals were not independent, and the Grokbot certificates do not cover this work. AGI: NOT ESTABLISHED. RSI: EXPERIMENTAL.
-
-[Results and limits](https://github.com/cainstudio/cain-42-rsi-x/blob/76a20dd52dc4d89fa5c7df0a5fe4a6ba003adfe3/evidence/rsix/stage20/stage20.33-meta-learning/README.md) · [All evidence](https://github.com/cainstudio/cain-42-rsi-x/tree/76a20dd52dc4d89fa5c7df0a5fe4a6ba003adfe3/evidence/rsix/stage20/stage20.33-meta-learning) · [Every number](https://github.com/cainstudio/cain-42-rsi-x/blob/76a20dd52dc4d89fa5c7df0a5fe4a6ba003adfe3/evidence/rsix/stage20/stage20.33-meta-learning/RESULTS.txt) · [Pull request with CI](https://github.com/cainstudio/cain-42-rsi-x/pull/12)
-<!-- RSIX-IMPROVER-2026-12-25:END -->
+Our own work on synthetic tasks; approver and witness ran on the same machine. The Grokbot certificates do not cover Stage 20.33 and later. AGI: NOT ESTABLISHED. RSI: EXPERIMENTAL. Outside replications: 0.
+<!-- RSIX-RESULTS-2026-12-25:END -->
 
 <!-- RSIX-LOOP-2026-12-25:BEGIN -->
 ## The RSI-X loop is closed, 25 December 2026
