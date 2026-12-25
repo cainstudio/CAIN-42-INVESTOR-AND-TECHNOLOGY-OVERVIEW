@@ -1,0 +1,35 @@
+{
+  "pilot": "S13-F02-independent-witness",
+  "precondition": "HA-01..HA-15 approved; synthetic evidence only",
+  "tests": [
+    "initial_registration",
+    "valid_succession",
+    "missing_checkpoint",
+    "duplicate_checkpoint",
+    "stale_checkpoint",
+    "conflicting_checkpoint",
+    "cross_campaign_replay",
+    "cross_repo_replay",
+    "producer_restart",
+    "witness_restart",
+    "interrupted_transmission",
+    "interrupted_persistence",
+    "network_outage",
+    "witness_outage",
+    "producer_compromise_sim",
+    "local_checkpoint_replacement",
+    "historical_rollback",
+    "witness_storage_rollback",
+    "witness_key_revocation",
+    "witness_key_rotation",
+    "recovery_from_unavailable_witness"
+  ],
+  "classifications": [
+    "SIMULATED",
+    "LOCALLY_REPRODUCED",
+    "SEPARATE_HOST_REPRODUCED",
+    "INDEPENDENTLY_ADMINISTERED",
+    "INDEPENDENTLY_WITNESSED",
+    "EXTERNALLY_REPLICATED"
+  ]
+}

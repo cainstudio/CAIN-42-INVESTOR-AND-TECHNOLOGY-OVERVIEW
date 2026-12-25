@@ -1,0 +1,49 @@
+{
+  "schema": "cain42.checkpoint_protocol.v0.experimental",
+  "status": "DRAFT_NOT_DEPLOYED",
+  "messages": [
+    "CheckpointSubmission",
+    "WitnessAcknowledgment"
+  ],
+  "required_submission_fields": [
+    "schema",
+    "protocol_version",
+    "producer_id",
+    "witness_id",
+    "repository",
+    "commit_identity",
+    "campaign_id",
+    "execution_id",
+    "checkpoint_id",
+    "terminal_seq",
+    "terminal_digest",
+    "prev_checkpoint_digest",
+    "issued_at_utc",
+    "producer_signature"
+  ],
+  "required_ack_fields": [
+    "schema",
+    "protocol_version",
+    "witness_id",
+    "checkpoint_id",
+    "checkpoint_digest",
+    "terminal_seq",
+    "status",
+    "reason",
+    "witness_time_utc",
+    "prev_ack_digest",
+    "ack_signature"
+  ],
+  "ack_status": [
+    "ACCEPTED",
+    "REJECTED"
+  ],
+  "fail_closed": [
+    "missing_witness_ack",
+    "stale_checkpoint",
+    "conflicting_checkpoint",
+    "bad_prev_checkpoint_digest",
+    "bad_signature",
+    "missing_anchor"
+  ]
+}
