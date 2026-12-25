@@ -1,0 +1,156 @@
+[
+  {
+    "id": "T-01",
+    "case": "Valid checkpoint",
+    "expected_result": "ACCEPTED",
+    "observable_evidence": "ack record + digest match",
+    "independent_verification_method": "external auditor replays signed ack/log/manifest against protocol; no producer trust",
+    "pass_criterion": "ack signed, seq incremented",
+    "fail_criterion": "ack missing or reject",
+    "executed": false,
+    "execution_status": "NOT_EXECUTED"
+  },
+  {
+    "id": "T-02",
+    "case": "Missing witness acknowledgment",
+    "expected_result": "INDETERMINATE/NOT WITNESSED",
+    "observable_evidence": "producer log shows no ack; no freshness claim",
+    "independent_verification_method": "external auditor replays signed ack/log/manifest against protocol; no producer trust",
+    "pass_criterion": "no ACCEPTED ack exists",
+    "fail_criterion": "freshness claimed",
+    "executed": false,
+    "execution_status": "NOT_EXECUTED"
+  },
+  {
+    "id": "T-03",
+    "case": "Duplicate checkpoint",
+    "expected_result": "REJECTED or IDEMPOTENT per policy",
+    "observable_evidence": "duplicate response/log",
+    "independent_verification_method": "external auditor replays signed ack/log/manifest against protocol; no producer trust",
+    "pass_criterion": "policy-consistent",
+    "fail_criterion": "silent double-accept",
+    "executed": false,
+    "execution_status": "NOT_EXECUTED"
+  },
+  {
+    "id": "T-04",
+    "case": "Conflicting checkpoint same seq",
+    "expected_result": "REJECTED conflicting_checkpoint",
+    "observable_evidence": "rejection log",
+    "independent_verification_method": "external auditor replays signed ack/log/manifest against protocol; no producer trust",
+    "pass_criterion": "conflict recorded",
+    "fail_criterion": "accepted",
+    "executed": false,
+    "execution_status": "NOT_EXECUTED"
+  },
+  {
+    "id": "T-05",
+    "case": "Stale checkpoint",
+    "expected_result": "REJECTED stale_checkpoint",
+    "observable_evidence": "rejection log",
+    "independent_verification_method": "external auditor replays signed ack/log/manifest against protocol; no producer trust",
+    "pass_criterion": "stale rejected",
+    "fail_criterion": "accepted",
+    "executed": false,
+    "execution_status": "NOT_EXECUTED"
+  },
+  {
+    "id": "T-06",
+    "case": "Prefix truncation",
+    "expected_result": "REJECTED/INDETERMINATE per anchor",
+    "observable_evidence": "verifier output",
+    "independent_verification_method": "external auditor replays signed ack/log/manifest against protocol; no producer trust",
+    "pass_criterion": "no PASS freshness",
+    "fail_criterion": "PASS",
+    "executed": false,
+    "execution_status": "NOT_EXECUTED"
+  },
+  {
+    "id": "T-07",
+    "case": "Suffix truncation",
+    "expected_result": "INDETERMINATE without anchor; FAIL/DETECTED with anchor",
+    "observable_evidence": "verifier+anchor compare",
+    "independent_verification_method": "external auditor replays signed ack/log/manifest against protocol; no producer trust",
+    "pass_criterion": "no false PASS",
+    "fail_criterion": "PASS",
+    "executed": false,
+    "execution_status": "NOT_EXECUTED"
+  },
+  {
+    "id": "T-08",
+    "case": "Historical rollback",
+    "expected_result": "FAIL/REJECTED with anchor",
+    "observable_evidence": "anchor latest vs presented",
+    "independent_verification_method": "external auditor replays signed ack/log/manifest against protocol; no producer trust",
+    "pass_criterion": "rollback detected",
+    "fail_criterion": "accepted",
+    "executed": false,
+    "execution_status": "NOT_EXECUTED"
+  },
+  {
+    "id": "T-09",
+    "case": "Cross-campaign replay",
+    "expected_result": "REJECTED context mismatch",
+    "observable_evidence": "rejection log",
+    "independent_verification_method": "external auditor replays signed ack/log/manifest against protocol; no producer trust",
+    "pass_criterion": "context bound",
+    "fail_criterion": "accepted",
+    "executed": false,
+    "execution_status": "NOT_EXECUTED"
+  },
+  {
+    "id": "T-10",
+    "case": "Cross-repository replay",
+    "expected_result": "REJECTED context mismatch",
+    "observable_evidence": "rejection log",
+    "independent_verification_method": "external auditor replays signed ack/log/manifest against protocol; no producer trust",
+    "pass_criterion": "context bound",
+    "fail_criterion": "accepted",
+    "executed": false,
+    "execution_status": "NOT_EXECUTED"
+  },
+  {
+    "id": "T-11",
+    "case": "Witness key substitution",
+    "expected_result": "REJECTED signature/trust",
+    "observable_evidence": "verification failure",
+    "independent_verification_method": "external auditor replays signed ack/log/manifest against protocol; no producer trust",
+    "pass_criterion": "sig fails",
+    "fail_criterion": "accepted",
+    "executed": false,
+    "execution_status": "NOT_EXECUTED"
+  },
+  {
+    "id": "T-12",
+    "case": "Witness service outage",
+    "expected_result": "UNWITNESSED",
+    "observable_evidence": "producer records outage; no freshness claim",
+    "independent_verification_method": "external auditor replays signed ack/log/manifest against protocol; no producer trust",
+    "pass_criterion": "explicit un-witnessed",
+    "fail_criterion": "freshness claimed",
+    "executed": false,
+    "execution_status": "NOT_EXECUTED"
+  },
+  {
+    "id": "T-13",
+    "case": "Witness administrator compromise",
+    "expected_result": "DETECTED/CONTESTED (residual risk)",
+    "observable_evidence": "independent monitor/audit",
+    "independent_verification_method": "external auditor replays signed ack/log/manifest against protocol; no producer trust",
+    "pass_criterion": "compromise evidenced",
+    "fail_criterion": "undetected assumed safe",
+    "executed": false,
+    "execution_status": "NOT_EXECUTED"
+  },
+  {
+    "id": "T-14",
+    "case": "Recovery after interrupted operation",
+    "expected_result": "state consistent or explicit recovery",
+    "observable_evidence": "before/after logs/manifests",
+    "independent_verification_method": "external auditor replays signed ack/log/manifest against protocol; no producer trust",
+    "pass_criterion": "no silent loss/dup",
+    "fail_criterion": "silent divergence",
+    "executed": false,
+    "execution_status": "NOT_EXECUTED"
+  }
+]
