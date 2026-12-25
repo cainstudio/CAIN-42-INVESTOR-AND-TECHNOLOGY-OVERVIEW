@@ -1,0 +1,18 @@
+--- baseline.py	2026-12-25 22:28:23.635537396 +0000
++++ p03.py	2026-12-25 22:28:36.910880595 +0000
+@@ -158,7 +158,14 @@
+             last = [e for e in witness_log if e.get("ledger_id") == b["ledger_id"]]; at = [e for e in last if e.get("head") == eh or (e.get("seq", 0) > f["seq"] and any(h == e["head"] for h, _, _ in events))]
+             if at: check_entry(at[0], t, trust, at[0]["head"])
+             else: missing.append("witness-log: the witness has not seen the end")
+-            need(all(any(h == e["head"] and y["seq"] == e["seq"] for h, _, y in events) for e in last if e["seq"] <= len(events)), "ledger_differs_from_what_the_witness_saw"); need(not last or last[-1]["seq"] <= len(events), "ledger_older_than_the_witness")
++            seqs = [e.get("seq") for e in last]
++            need(all(type(sq) is int and sq >= 1 for sq in seqs), "witness_log_bad_seq")
++            need(seqs == list(range(1, len(seqs) + 1)), "witness_log_not_contiguous")
++            need(len(seqs) == len(set(seqs)), "witness_log_duplicate_seq")
++            for e in last:
++                check_entry(e, t, trust, e["head"])
++            need(all(any(h == e["head"] and y["seq"] == e["seq"] for h, _, y in events) for e in last if e["seq"] <= len(events)), "ledger_differs_from_what_the_witness_saw")
++            need(not last or last[-1]["seq"] <= len(events), "ledger_older_than_the_witness")
+     want = r["outputs"]["files"]
+     if want is None: missing.append("files: this receipt lists none (unknown end)")
+     elif files is None: missing.append("files: not checked")

@@ -1,0 +1,65 @@
+[
+  {
+    "attack": "VALID_BASELINE",
+    "baseline": "PASS",
+    "p01": "PASS",
+    "p03": "PASS",
+    "second_verifier": "PASS"
+  },
+  {
+    "attack": "B1_REVERSED",
+    "baseline": "PASS",
+    "p01": "FAIL not_contiguous",
+    "p03": "FAIL not_contiguous",
+    "second_verifier": "(not run, contiguity covered)"
+  },
+  {
+    "attack": "B1_GAP",
+    "baseline": "PASS",
+    "p01": "FAIL not_contiguous",
+    "p03": "FAIL not_contiguous",
+    "second_verifier": "FAIL not_contiguous"
+  },
+  {
+    "attack": "B2-03_SUBSTITUTE_HEAD",
+    "baseline": "FAIL",
+    "p01": "FAIL",
+    "p03": "FAIL witness_signature",
+    "second_verifier": "FAIL witness_signature"
+  },
+  {
+    "attack": "B2-04_NONTERMINAL_TIME_MUTATION_KEEP_SIG",
+    "baseline": "PASS (NOT DETECTED)",
+    "p01": "PASS (NOT DETECTED)",
+    "p03": "FAIL witness_signature",
+    "second_verifier": "FAIL witness_signature"
+  },
+  {
+    "attack": "B2-04b_TERMINAL_TIME_MUTATION_KEEP_SIG",
+    "baseline": "FAIL witness_signature",
+    "p01": "FAIL witness_signature",
+    "p03": "FAIL witness_signature",
+    "second_verifier": "(expected FAIL)"
+  },
+  {
+    "attack": "B2-06_PREFIX_TRUNCATION",
+    "baseline": "PASS (NOT DETECTED)",
+    "p01": "FAIL not_contiguous",
+    "p03": "FAIL not_contiguous",
+    "second_verifier": "FAIL not_contiguous"
+  },
+  {
+    "attack": "B2-07_SUFFIX_TRUNCATION",
+    "baseline": "INDETERMINATE",
+    "p01": "INDETERMINATE",
+    "p03": "INDETERMINATE",
+    "second_verifier": "(not run)"
+  },
+  {
+    "attack": "B2-09_CORRECTED_BAD_WITNESS_PEM",
+    "baseline": "FAIL witness_not_trusted",
+    "p01": "FAIL witness_not_trusted",
+    "p03": "FAIL witness_not_trusted",
+    "second_verifier": "(not run)"
+  }
+]

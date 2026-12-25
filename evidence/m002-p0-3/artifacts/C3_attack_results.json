@@ -1,0 +1,317 @@
+[
+  {
+    "verifier": "baseline",
+    "attack": "VALID_BASELINE",
+    "result": "PASS",
+    "why": null,
+    "rc": 0
+  },
+  {
+    "verifier": "baseline",
+    "attack": "B1_REVERSED",
+    "result": "PASS",
+    "why": null,
+    "rc": 0
+  },
+  {
+    "verifier": "baseline",
+    "attack": "B1_DUP_LAST",
+    "result": "PASS",
+    "why": null,
+    "rc": 0
+  },
+  {
+    "verifier": "baseline",
+    "attack": "B1_GAP",
+    "result": "PASS",
+    "why": null,
+    "rc": 0
+  },
+  {
+    "verifier": "baseline",
+    "attack": "B2-01_DUP_ID_NEW_SEQ",
+    "result": "FAIL",
+    "why": "ledger_older_than_the_witness",
+    "rc": 1
+  },
+  {
+    "verifier": "baseline",
+    "attack": "B2-02_RENUMBER_AFTER_DROP",
+    "result": "FAIL",
+    "why": "witness_signature",
+    "rc": 1
+  },
+  {
+    "verifier": "baseline",
+    "attack": "B2-03_SUBSTITUTE_HEAD",
+    "result": "FAIL",
+    "why": "ledger_differs_from_what_the_witness_saw",
+    "rc": 1
+  },
+  {
+    "verifier": "baseline",
+    "attack": "B2-04_NONTERMINAL_TIME_MUTATION_KEEP_SIG",
+    "result": "PASS",
+    "why": null,
+    "rc": 0
+  },
+  {
+    "verifier": "baseline",
+    "attack": "B2-04b_TERMINAL_TIME_MUTATION_KEEP_SIG",
+    "result": "FAIL",
+    "why": "witness_signature",
+    "rc": 1
+  },
+  {
+    "verifier": "baseline",
+    "attack": "B2-05_CHECKPOINT_HEAD_SUBSTITUTION",
+    "result": "FAIL",
+    "why": "ledger_head_or_name",
+    "rc": 1
+  },
+  {
+    "verifier": "baseline",
+    "attack": "B2-06_PREFIX_TRUNCATION",
+    "result": "PASS",
+    "why": null,
+    "rc": 0
+  },
+  {
+    "verifier": "baseline",
+    "attack": "B2-07_SUFFIX_TRUNCATION",
+    "result": "INDETERMINATE",
+    "why": null,
+    "rc": 2
+  },
+  {
+    "verifier": "baseline",
+    "attack": "B2-08_ROLLBACK_TRUNCATED",
+    "result": "INDETERMINATE",
+    "why": null,
+    "rc": 2
+  },
+  {
+    "verifier": "baseline",
+    "attack": "B2-09_CORRECTED_BAD_WITNESS_PEM",
+    "result": "FAIL",
+    "why": "witness_not_trusted",
+    "rc": 1
+  },
+  {
+    "verifier": "baseline",
+    "attack": "B2-10_CROSS_CONTEXT_LEDGER",
+    "result": "FAIL",
+    "why": "ledger_head_or_name",
+    "rc": 1
+  },
+  {
+    "verifier": "p01",
+    "attack": "VALID_BASELINE",
+    "result": "PASS",
+    "why": null,
+    "rc": 0
+  },
+  {
+    "verifier": "p01",
+    "attack": "B1_REVERSED",
+    "result": "FAIL",
+    "why": "witness_log_not_contiguous",
+    "rc": 1
+  },
+  {
+    "verifier": "p01",
+    "attack": "B1_DUP_LAST",
+    "result": "FAIL",
+    "why": "witness_log_not_contiguous",
+    "rc": 1
+  },
+  {
+    "verifier": "p01",
+    "attack": "B1_GAP",
+    "result": "FAIL",
+    "why": "witness_log_not_contiguous",
+    "rc": 1
+  },
+  {
+    "verifier": "p01",
+    "attack": "B2-01_DUP_ID_NEW_SEQ",
+    "result": "FAIL",
+    "why": "ledger_older_than_the_witness",
+    "rc": 1
+  },
+  {
+    "verifier": "p01",
+    "attack": "B2-02_RENUMBER_AFTER_DROP",
+    "result": "FAIL",
+    "why": "witness_signature",
+    "rc": 1
+  },
+  {
+    "verifier": "p01",
+    "attack": "B2-03_SUBSTITUTE_HEAD",
+    "result": "FAIL",
+    "why": "ledger_differs_from_what_the_witness_saw",
+    "rc": 1
+  },
+  {
+    "verifier": "p01",
+    "attack": "B2-04_NONTERMINAL_TIME_MUTATION_KEEP_SIG",
+    "result": "PASS",
+    "why": null,
+    "rc": 0
+  },
+  {
+    "verifier": "p01",
+    "attack": "B2-04b_TERMINAL_TIME_MUTATION_KEEP_SIG",
+    "result": "FAIL",
+    "why": "witness_signature",
+    "rc": 1
+  },
+  {
+    "verifier": "p01",
+    "attack": "B2-05_CHECKPOINT_HEAD_SUBSTITUTION",
+    "result": "FAIL",
+    "why": "ledger_head_or_name",
+    "rc": 1
+  },
+  {
+    "verifier": "p01",
+    "attack": "B2-06_PREFIX_TRUNCATION",
+    "result": "FAIL",
+    "why": "witness_log_not_contiguous",
+    "rc": 1
+  },
+  {
+    "verifier": "p01",
+    "attack": "B2-07_SUFFIX_TRUNCATION",
+    "result": "INDETERMINATE",
+    "why": null,
+    "rc": 2
+  },
+  {
+    "verifier": "p01",
+    "attack": "B2-08_ROLLBACK_TRUNCATED",
+    "result": "INDETERMINATE",
+    "why": null,
+    "rc": 2
+  },
+  {
+    "verifier": "p01",
+    "attack": "B2-09_CORRECTED_BAD_WITNESS_PEM",
+    "result": "FAIL",
+    "why": "witness_not_trusted",
+    "rc": 1
+  },
+  {
+    "verifier": "p01",
+    "attack": "B2-10_CROSS_CONTEXT_LEDGER",
+    "result": "FAIL",
+    "why": "ledger_head_or_name",
+    "rc": 1
+  },
+  {
+    "verifier": "p03",
+    "attack": "VALID_BASELINE",
+    "result": "PASS",
+    "why": null,
+    "rc": 0
+  },
+  {
+    "verifier": "p03",
+    "attack": "B1_REVERSED",
+    "result": "FAIL",
+    "why": "witness_log_not_contiguous",
+    "rc": 1
+  },
+  {
+    "verifier": "p03",
+    "attack": "B1_DUP_LAST",
+    "result": "FAIL",
+    "why": "witness_log_not_contiguous",
+    "rc": 1
+  },
+  {
+    "verifier": "p03",
+    "attack": "B1_GAP",
+    "result": "FAIL",
+    "why": "witness_log_not_contiguous",
+    "rc": 1
+  },
+  {
+    "verifier": "p03",
+    "attack": "B2-01_DUP_ID_NEW_SEQ",
+    "result": "FAIL",
+    "why": "witness_signature",
+    "rc": 1
+  },
+  {
+    "verifier": "p03",
+    "attack": "B2-02_RENUMBER_AFTER_DROP",
+    "result": "FAIL",
+    "why": "witness_signature",
+    "rc": 1
+  },
+  {
+    "verifier": "p03",
+    "attack": "B2-03_SUBSTITUTE_HEAD",
+    "result": "FAIL",
+    "why": "witness_signature",
+    "rc": 1
+  },
+  {
+    "verifier": "p03",
+    "attack": "B2-04_NONTERMINAL_TIME_MUTATION_KEEP_SIG",
+    "result": "FAIL",
+    "why": "witness_signature",
+    "rc": 1
+  },
+  {
+    "verifier": "p03",
+    "attack": "B2-04b_TERMINAL_TIME_MUTATION_KEEP_SIG",
+    "result": "FAIL",
+    "why": "witness_signature",
+    "rc": 1
+  },
+  {
+    "verifier": "p03",
+    "attack": "B2-05_CHECKPOINT_HEAD_SUBSTITUTION",
+    "result": "FAIL",
+    "why": "ledger_head_or_name",
+    "rc": 1
+  },
+  {
+    "verifier": "p03",
+    "attack": "B2-06_PREFIX_TRUNCATION",
+    "result": "FAIL",
+    "why": "witness_log_not_contiguous",
+    "rc": 1
+  },
+  {
+    "verifier": "p03",
+    "attack": "B2-07_SUFFIX_TRUNCATION",
+    "result": "INDETERMINATE",
+    "why": null,
+    "rc": 2
+  },
+  {
+    "verifier": "p03",
+    "attack": "B2-08_ROLLBACK_TRUNCATED",
+    "result": "INDETERMINATE",
+    "why": null,
+    "rc": 2
+  },
+  {
+    "verifier": "p03",
+    "attack": "B2-09_CORRECTED_BAD_WITNESS_PEM",
+    "result": "FAIL",
+    "why": "witness_not_trusted",
+    "rc": 1
+  },
+  {
+    "verifier": "p03",
+    "attack": "B2-10_CROSS_CONTEXT_LEDGER",
+    "result": "FAIL",
+    "why": "ledger_head_or_name",
+    "rc": 1
+  }
+]
