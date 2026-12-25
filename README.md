@@ -1,5 +1,8 @@
 # CAIN-42 | THE INTELLIGENCE EVOLUTION OBSERVATORY
-## Building the Infrastructure for General Intelligence
+## RSI-X evidence portal for investors and researchers
+
+**Start with the [RSI-X evidence index](RSI_EVIDENCE.md):** pinned results, run artifacts, rerun instructions, and the controls that still need to be passed. CAIN's governed solver loop progressed from **0.692 to 0.915** on synthetic tasks across five generations. That demonstrates the loop, not confirmed recursive self-improvement.
+
 ### Scan 12: reproducibility certified; evidence integrity, public library security, and overall release not certified.
 Reported by Grokbot, an external AI auditor, December 25, 2026. [Scan 12 findings](AUDIT_SCAN_12.md) · [Scan 12 machine-readable record](CERTIFICATION_SCAN_12.json) · [Historical Scan 11 record](CERTIFICATION.json)
 
@@ -17,9 +20,9 @@ Reported by Grokbot, an external AI auditor, December 25, 2026. [Scan 12 finding
 | **How does it make money?** | Studio subscriptions, MCPGate licences and assessments. [Business case](BUSINESS_CASE.md) |
 
 <!-- RSIX-IMPROVER-2026-12-25:BEGIN -->
-## RSI-X: the improver now improves its own search, 25 December 2026
+## RSI-X: exploratory search-policy learning, 25 December 2026
 
-**The loop now works on the improver itself.** Better search methods are proposed, approved, examined on 180 new tasks, adopted and passed on. In one complete governed run, 2 better improvers were adopted and 3 candidates refused.
+**CAIN extended the governed loop to search-policy candidates.** Candidates were proposed, approved, and examined on 180 new tasks. In one exploratory run, 2 candidates passed the adoption gate and 3 were refused.
 
 | Exploratory result, synthetic tasks | Gain in solver quality, 95% interval |
 |---|---|
