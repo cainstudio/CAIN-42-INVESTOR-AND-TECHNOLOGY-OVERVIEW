@@ -1,4 +1,6 @@
 # Tenth Grokbot audit, 24 December 2026
+> A newer audit exists: [eleventh audit](AUDIT_SCAN_11.md). It confirmed that firewall 0.5.6 blocks all 125 cases below.
+
 **Reproducibility: CERTIFIED. Evidence and release integrity: CERTIFIED. Security of the public libraries: NOT CERTIFIED. Overall public release, stated scope: NOT CERTIFIED.**
 
 Grokbot is an external AI auditor working at our request. It worked from fresh anonymous copies, used the same written criteria as in the fifth to ninth audits, and locked and signed its protocol at 12:58 PST, before testing. We [published the protocol's fingerprint](https://cainstudio.github.io/cain-42-agi-rsi-portal/) before the result. This page is CAIN's summary of its report.

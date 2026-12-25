@@ -5,15 +5,16 @@ Newest first. Verdicts are the auditor's; fixes are CAIN's own work and stay mar
 
 | What | Result |
 |---|---|
-| **[Prompt firewall 0.5.6](https://github.com/cainstudio/cain42-prompt-firewall-core/releases/tag/v0.5.6)** | CAIN's own claim: blocks all 125 cases of the tenth audit, using the exact inputs, and more that CAIN found itself. 2,073 tests pass. Not retested by anyone outside CAIN |
+| **[Prompt firewall 0.5.6](https://github.com/cainstudio/cain42-prompt-firewall-core/releases/tag/v0.5.6)** | CAIN's own claim: blocks all 125 cases of the tenth audit, using the exact inputs, and more that CAIN found itself. 2,073 tests pass. Audited result, eleventh audit: all 125 are blocked, and 27 new ones are open |
 | **[CAIN-42 RSI-X documentation site](https://cainstudio.github.io/cain-42-rsi-x/)** | Architecture, evidence, results, known defects and limits in one place |
 | Correction | Audit pages 8 to 10 no longer say that the auditor sent written advice after the seventh audit; its signed record does not show that. An eleventh audit is planned after all |
 
 ## 24 December 2026, Christmas Eve
-**CAIN-42 is real, and the evidence is public.** **On Christmas Eve, December 24, 2026, CAIN-42 was declared certified by Grokbot, an external AI auditor, for reproducibility and evidence integrity, for the sixth audit in a row.** Two outside reviewers, [Amanda](https://github.com/cainstudio/cain-42-external-review-ledger) (paid) and [Darla Brown](https://github.com/cainstudio/cain-43-independent-reproduction/tree/main/external_reproductions/2026-12-15-darla-brown), have also signed and published their own checks. Library security and overall: not certified. RSI: experimental. AGI: not established.
+**CAIN-42 is real, and the evidence is public.** **On Christmas Eve, December 24, 2026, CAIN-42 was declared certified by Grokbot, an external AI auditor, for reproducibility and evidence integrity, for the seventh audit in a row.** Two outside reviewers, [Amanda](https://github.com/cainstudio/cain-42-external-review-ledger) (paid) and [Darla Brown](https://github.com/cainstudio/cain-43-independent-reproduction/tree/main/external_reproductions/2026-12-15-darla-brown), have also signed and published their own checks. Library security and overall: not certified. RSI: experimental. AGI: not established.
 
 | What | Result |
 |---|---|
+| **[Eleventh Grokbot audit](AUDIT_SCAN_11.md)** | **Reproducibility and evidence integrity CERTIFIED, seventh audit in a row.** All 125 firewall cases of the tenth audit confirmed blocked. Security of the public libraries and overall: NOT CERTIFIED, 27 open cases in the prompt firewall |
 | **[Tenth Grokbot audit](AUDIT_SCAN_10.md)** | **Reproducibility and evidence integrity CERTIFIED, sixth audit in a row.** Security of the public libraries and overall: NOT CERTIFIED, 125 open cases in the prompt firewall |
 | **[Prompt firewall 0.5.5](https://github.com/cainstudio/cain42-prompt-firewall-core/releases/tag/v0.5.5)** | CAIN's own claim: fixes the causes behind the ninth audit's cases, and more that CAIN found itself. 1,298 tests pass. Audited result: all 125 reported cases are fixed, and 125 new ones are open |
 | **[Ninth Grokbot audit](AUDIT_SCAN_9.md)** | **Reproducibility and evidence integrity CERTIFIED, fifth audit in a row.** Security of the public libraries and overall: NOT CERTIFIED, 125 open cases in the prompt firewall |
