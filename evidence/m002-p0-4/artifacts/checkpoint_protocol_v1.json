@@ -1,0 +1,34 @@
+{
+  "schema": "cain42.checkpoint_protocol.v0.experimental",
+  "status": "DRAFT_PROPOSAL_NOT_DEPLOYED",
+  "required_fields": [
+    "schema",
+    "protocol_version",
+    "repository",
+    "commit_identity",
+    "campaign_id",
+    "execution_id",
+    "terminal_seq",
+    "terminal_digest",
+    "prev_checkpoint_digest",
+    "checkpoint_id",
+    "witness_identity",
+    "issued_at_utc",
+    "signature"
+  ],
+  "properties": {
+    "context_bound": true,
+    "succession_linked": true,
+    "signed": true,
+    "append_only_witness": true
+  },
+  "fail_closed": [
+    "missing_witness_ack",
+    "stale_checkpoint",
+    "conflicting_checkpoint",
+    "bad_prev_digest",
+    "bad_signature",
+    "missing_anchor"
+  ],
+  "notes": "Experimental; requires separate trust authority, key custody, and ops approval. Not used by historical evidence."
+}

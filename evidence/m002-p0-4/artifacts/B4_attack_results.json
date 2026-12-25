@@ -1,0 +1,284 @@
+[
+  {
+    "verifier": "baseline",
+    "attack": "B4-01_remove_final_witness_entry",
+    "result": "INDETERMINATE",
+    "why": null,
+    "missing": [
+      "witness-log: the witness has not seen the end"
+    ],
+    "rc": 2
+  },
+  {
+    "verifier": "baseline",
+    "attack": "B4-02_remove_final_two_entries",
+    "result": "INDETERMINATE",
+    "why": null,
+    "missing": [
+      "witness-log: the witness has not seen the end"
+    ],
+    "rc": 2
+  },
+  {
+    "verifier": "baseline",
+    "attack": "B4-03_remove_terminal_checkpoint_empty_log",
+    "result": "INDETERMINATE",
+    "why": null,
+    "missing": [
+      "witness-log: the witness has not seen the end"
+    ],
+    "rc": 2
+  },
+  {
+    "verifier": "baseline",
+    "attack": "B4-04_earlier_checkpoint_as_terminal",
+    "result": "INDETERMINATE",
+    "why": null,
+    "missing": [
+      "witness-log: the witness has not seen the end"
+    ],
+    "rc": 2
+  },
+  {
+    "verifier": "baseline",
+    "attack": "B4-05_stale_older_history_truncated",
+    "result": "INDETERMINATE",
+    "why": null,
+    "missing": [
+      "witness-log: the witness has not seen the end"
+    ],
+    "rc": 2
+  },
+  {
+    "verifier": "baseline",
+    "attack": "B4-06_fabricated_local_checkpoint_no_sig",
+    "result": "FAIL",
+    "why": "ledger_differs_from_what_the_witness_saw",
+    "missing": null,
+    "rc": 1
+  },
+  {
+    "verifier": "baseline",
+    "attack": "B4-07_truncated_then_missing_end",
+    "result": "INDETERMINATE",
+    "why": null,
+    "missing": [
+      "witness-log: the witness has not seen the end"
+    ],
+    "rc": 2
+  },
+  {
+    "verifier": "baseline",
+    "attack": "B4-08_cross_campaign_receipt",
+    "result": "FAIL",
+    "why": "receipt_hash",
+    "missing": null,
+    "rc": 1
+  },
+  {
+    "verifier": "baseline",
+    "attack": "B4-09_cross_repo_trust",
+    "result": "FAIL",
+    "why": "another_repository",
+    "missing": null,
+    "rc": 1
+  },
+  {
+    "verifier": "baseline",
+    "attack": "B4-10_stale_but_internally_valid_prefix",
+    "result": "INDETERMINATE",
+    "why": null,
+    "missing": [
+      "witness-log: the witness has not seen the end"
+    ],
+    "rc": 2
+  },
+  {
+    "verifier": "p01",
+    "attack": "B4-01_remove_final_witness_entry",
+    "result": "INDETERMINATE",
+    "why": null,
+    "missing": [
+      "witness-log: the witness has not seen the end"
+    ],
+    "rc": 2
+  },
+  {
+    "verifier": "p01",
+    "attack": "B4-02_remove_final_two_entries",
+    "result": "INDETERMINATE",
+    "why": null,
+    "missing": [
+      "witness-log: the witness has not seen the end"
+    ],
+    "rc": 2
+  },
+  {
+    "verifier": "p01",
+    "attack": "B4-03_remove_terminal_checkpoint_empty_log",
+    "result": "INDETERMINATE",
+    "why": null,
+    "missing": [
+      "witness-log: the witness has not seen the end"
+    ],
+    "rc": 2
+  },
+  {
+    "verifier": "p01",
+    "attack": "B4-04_earlier_checkpoint_as_terminal",
+    "result": "INDETERMINATE",
+    "why": null,
+    "missing": [
+      "witness-log: the witness has not seen the end"
+    ],
+    "rc": 2
+  },
+  {
+    "verifier": "p01",
+    "attack": "B4-05_stale_older_history_truncated",
+    "result": "INDETERMINATE",
+    "why": null,
+    "missing": [
+      "witness-log: the witness has not seen the end"
+    ],
+    "rc": 2
+  },
+  {
+    "verifier": "p01",
+    "attack": "B4-06_fabricated_local_checkpoint_no_sig",
+    "result": "FAIL",
+    "why": "ledger_differs_from_what_the_witness_saw",
+    "missing": null,
+    "rc": 1
+  },
+  {
+    "verifier": "p01",
+    "attack": "B4-07_truncated_then_missing_end",
+    "result": "INDETERMINATE",
+    "why": null,
+    "missing": [
+      "witness-log: the witness has not seen the end"
+    ],
+    "rc": 2
+  },
+  {
+    "verifier": "p01",
+    "attack": "B4-08_cross_campaign_receipt",
+    "result": "FAIL",
+    "why": "receipt_hash",
+    "missing": null,
+    "rc": 1
+  },
+  {
+    "verifier": "p01",
+    "attack": "B4-09_cross_repo_trust",
+    "result": "FAIL",
+    "why": "another_repository",
+    "missing": null,
+    "rc": 1
+  },
+  {
+    "verifier": "p01",
+    "attack": "B4-10_stale_but_internally_valid_prefix",
+    "result": "INDETERMINATE",
+    "why": null,
+    "missing": [
+      "witness-log: the witness has not seen the end"
+    ],
+    "rc": 2
+  },
+  {
+    "verifier": "p03",
+    "attack": "B4-01_remove_final_witness_entry",
+    "result": "INDETERMINATE",
+    "why": null,
+    "missing": [
+      "witness-log: the witness has not seen the end"
+    ],
+    "rc": 2
+  },
+  {
+    "verifier": "p03",
+    "attack": "B4-02_remove_final_two_entries",
+    "result": "INDETERMINATE",
+    "why": null,
+    "missing": [
+      "witness-log: the witness has not seen the end"
+    ],
+    "rc": 2
+  },
+  {
+    "verifier": "p03",
+    "attack": "B4-03_remove_terminal_checkpoint_empty_log",
+    "result": "INDETERMINATE",
+    "why": null,
+    "missing": [
+      "witness-log: the witness has not seen the end"
+    ],
+    "rc": 2
+  },
+  {
+    "verifier": "p03",
+    "attack": "B4-04_earlier_checkpoint_as_terminal",
+    "result": "INDETERMINATE",
+    "why": null,
+    "missing": [
+      "witness-log: the witness has not seen the end"
+    ],
+    "rc": 2
+  },
+  {
+    "verifier": "p03",
+    "attack": "B4-05_stale_older_history_truncated",
+    "result": "INDETERMINATE",
+    "why": null,
+    "missing": [
+      "witness-log: the witness has not seen the end"
+    ],
+    "rc": 2
+  },
+  {
+    "verifier": "p03",
+    "attack": "B4-06_fabricated_local_checkpoint_no_sig",
+    "result": "FAIL",
+    "why": "witness_signature",
+    "missing": null,
+    "rc": 1
+  },
+  {
+    "verifier": "p03",
+    "attack": "B4-07_truncated_then_missing_end",
+    "result": "INDETERMINATE",
+    "why": null,
+    "missing": [
+      "witness-log: the witness has not seen the end"
+    ],
+    "rc": 2
+  },
+  {
+    "verifier": "p03",
+    "attack": "B4-08_cross_campaign_receipt",
+    "result": "FAIL",
+    "why": "receipt_hash",
+    "missing": null,
+    "rc": 1
+  },
+  {
+    "verifier": "p03",
+    "attack": "B4-09_cross_repo_trust",
+    "result": "FAIL",
+    "why": "another_repository",
+    "missing": null,
+    "rc": 1
+  },
+  {
+    "verifier": "p03",
+    "attack": "B4-10_stale_but_internally_valid_prefix",
+    "result": "INDETERMINATE",
+    "why": null,
+    "missing": [
+      "witness-log: the witness has not seen the end"
+    ],
+    "rc": 2
+  }
+]

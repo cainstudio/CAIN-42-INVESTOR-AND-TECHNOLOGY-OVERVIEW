@@ -1,0 +1,85 @@
+[
+  [
+    "ack_ck1",
+    {
+      "ack": true,
+      "checkpoint_digest": "f874e079651ce61222c9db765a6c4209846e3446cc801d46a4ba079995731cdb",
+      "terminal_seq": 1,
+      "witness_time": 1798238132
+    }
+  ],
+  [
+    "verify_ck1",
+    {
+      "result": "PASS",
+      "reason": null
+    }
+  ],
+  [
+    "ack_ck2",
+    {
+      "ack": true,
+      "checkpoint_digest": "48110f9616bdee11431f4f0b182c48c0b7d53db7db08649ba51228484ce1920d",
+      "terminal_seq": 2,
+      "witness_time": 1798238132
+    }
+  ],
+  [
+    "ack_ck3",
+    {
+      "ack": true,
+      "checkpoint_digest": "b8a1c9eda0ba2e2502b0785f0ff47253db71e32a7ba6fa05cf5bd21e6ec5558e",
+      "terminal_seq": 3,
+      "witness_time": 1798238132
+    }
+  ],
+  [
+    "verify_ck3",
+    {
+      "result": "PASS",
+      "reason": null
+    }
+  ],
+  [
+    "ack_stale_ck2",
+    {
+      "ack": false,
+      "reason": "stale_checkpoint"
+    }
+  ],
+  [
+    "verify_stale_ck2",
+    {
+      "result": "FAIL",
+      "reason": "stale_checkpoint"
+    }
+  ],
+  [
+    "ack_conflicting_ck3b",
+    {
+      "ack": false,
+      "reason": "conflicting_checkpoint"
+    }
+  ],
+  [
+    "verify_missing_anchor",
+    {
+      "result": "INDETERMINATE",
+      "reason": "missing_witness_acknowledgment"
+    }
+  ],
+  [
+    "rollback_present_ck2_against_ck3_anchor",
+    {
+      "result": "FAIL",
+      "reason": "stale_checkpoint"
+    }
+  ],
+  [
+    "verify_other_campaign_missing_anchor",
+    {
+      "result": "INDETERMINATE",
+      "reason": "missing_witness_acknowledgment"
+    }
+  ]
+]
