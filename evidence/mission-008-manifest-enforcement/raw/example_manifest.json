@@ -1,0 +1,85 @@
+{
+ "campaign_id": "probe-1",
+ "configuration": {
+  "arguments": [
+   "run",
+   "2",
+   "{\"verdict\": \"ok\", \"experiment\": {\"generation_id\": \"G6\", \"parent_generation\": \"G5\", \"candidate_id\": \"c1\", \"dataset_id\": \"probe\", \"dataset_sha256\": \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\", \"train_evaluation_separation\": \"by name\", \"random_seed\": 7, \"hyperparameters\": {\"width\": 0.1}, \"search_configuration\": {\"arms\": 2}, \"candidate_count\": 2, \"retry_count\": 0, \"failure_count\": 0, \"result\": 0.5, \"confidence_interval\": [0.4, 0.6], \"statistical_analysis\": \"t interval\"}}"
+  ],
+  "program": "experiments/probe/probe.py"
+ },
+ "experiment_id": "probe-1",
+ "kind": "exploratory",
+ "limits": {
+  "max_task_runs": 10,
+  "max_wall_seconds": 60
+ },
+ "measured": {
+  "cpu_count": 6,
+  "cpu_model": "Intel Xeon Processor (Skylake, IBRS)",
+  "cpu_seconds": 0.367,
+  "gpu_seconds": {
+   "unavailable": "not measured"
+  },
+  "largest_process_bytes": 29364224
+ },
+ "outcome": {
+  "evaluation_count": 2,
+  "exit_code": 0,
+  "state": "COMPLETED",
+  "stopped": null,
+  "wall_seconds": 1,
+  "within_limits": true
+ },
+ "protocol": {
+  "preregistration_sha256": {
+   "unavailable": "not a confirmatory run"
+  },
+  "sha256": "66678db62ad9630777ac31c2b248a3ff664025207ede92299e90e51df325dfb5",
+  "version": "rsix.campaign_protocol.v2"
+ },
+ "question": "Does the gate hold?",
+ "references": {
+  "authorization_id": "auth-0f0e918ddabf429b9876bcc354915c77",
+  "authorization_sha256": "73c97a84ea40e9586b9551c35fded91e89a6fbd9623cd64e53c5851bd869e617",
+  "receipt_sha256": "982bac701c21c1ccd67de25cb597028a5d45c2a58e3e5b1772f1f8cad770aa04",
+  "written_files_sha256": "e8a0e84550512e5768ededf4d0844eb86a032405a4766755e14d966734f9595a"
+ },
+ "reported": {
+  "candidate_count": 2,
+  "candidate_id": "c1",
+  "confidence_interval": [
+   0.4,
+   0.6
+  ],
+  "dataset_id": "probe",
+  "dataset_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "failure_count": 0,
+  "generation_id": "G6",
+  "hyperparameters": {
+   "width": 0.1
+  },
+  "parent_generation": "G5",
+  "random_seed": 7,
+  "result": 0.5,
+  "retry_count": 0,
+  "search_configuration": {
+   "arms": 2
+  },
+  "statistical_analysis": "t interval",
+  "train_evaluation_separation": "by name"
+ },
+ "run_id": "exec-probe-1-d2a8c9f06d825436",
+ "schema": "rsix.experiment_manifest.v1",
+ "source": {
+  "commit": "4f493a9392f65593730ce04a208f52030b7b922a",
+  "evaluator": {
+   "git_blob": "def29e7c7b59c69ec75ac71103b215631e5ef60b",
+   "path": "improver/evaluation_engine/evaluator.py"
+  },
+  "repository": "cainstudio/cain-42-rsi-x",
+  "source_files_sha256": "5ea8fe58717523f928ef4553b31c1b6832ca2fdd6d4cb8c4ec56d98ef9221033",
+  "tree": "70dc79e3ea2847f2a51422573b99a02a1acd8515",
+  "worktree_clean": true
+ }
+}

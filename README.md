@@ -40,6 +40,7 @@ Independent re-run (commissioned; disclosed): 40/40 fresh governed runs improved
 | **Shown** | Learned improvers beat the original with equal compute per task: +0.0182 [+0.0157, +0.0207]. Exploratory, synthetic tasks |
 | **Not shown** | That the improver gets better at improving. It does not clearly beat blind search, and twice the compute still beats learning |
 | **New** | We found why it stalls: candidates get weaker with each generation. Two security holes were found and repaired, [15](https://github.com/cainstudio/cain-42-rsi-x/pull/15) and [16](https://github.com/cainstudio/cain-42-rsi-x/pull/16), not merged |
+| **Newest** | Every governed run gets a manifest that can be checked, and approved programs can no longer take numbers from old engine copies: [details](evidence/mission-008-manifest-enforcement/README.md), [18](https://github.com/cainstudio/cain-42-rsi-x/pull/18), not merged |
 | **Open** | One person holds all keys on one machine. MCPGate and ClawX are not connected to RSI-X. Independent scientific replications: 0 |
 | **Next** | One code line with one gate, then a signed experiment in which the improver builds its own search moves |
 

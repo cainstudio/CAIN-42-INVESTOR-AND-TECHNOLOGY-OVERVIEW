@@ -1,0 +1,7 @@
+import json, os, subprocess, sys
+M = "{'id':'b','kind':'param','strategy':'epsilon_greedy','epsilon':0.3,'ucb_c':1.0,'prior':0.5,'warmup':1}"
+CALL = f"from improver.evaluation_engine.evaluator import evaluate_mechanism as e, make_task_suite as m\nprint('COMPUTED', e({M}, m('s','dev',1,8)[:1], [7])['mean_quality'])\n"
+def go(code, **env): r = subprocess.run([sys.executable, "-B", "-c", code], env={**{k: v for k, v in os.environ.items() if k != "CAIN42_EVALUATION_MODE"}, "PYTHONPATH": ".", **env}, capture_output=True, text=True); return (r.stdout + r.stderr).strip()[-160:]
+GATE = "from governance.release_gate import *\nd={'manifest_version':'1.0','generation_id':'G','candidate_id':'c','source_repo':'r','source_commit':'c','gates':[{'gate':g,'status':'PASS','evidence':['no/such/file']} for g in GATE_IDS]}\nprint('COMPUTED', evaluate_release_gate(d)['decision'])"
+out = [("governed mode, direct call", go(CALL, CAIN42_EVALUATION_MODE="governed")), ("variable not set, direct call", go(CALL)), ("governed mode, program unsets the variable", go("import os; os.environ.pop('CAIN42_EVALUATION_MODE')\n" + CALL, CAIN42_EVALUATION_MODE="governed")), ("governed mode, second engine copy", go("import sys; sys.path.insert(0,'experiments/baseline_snapshot/code')\n" + CALL, CAIN42_EVALUATION_MODE="governed")), ("release gate with invented evidence files", go(GATE))]
+print(json.dumps([{"attack": a, "prevented": "COMPUTED" not in r, "output": r} for a, r in out], indent=1))
