@@ -1,0 +1,13 @@
+{"authentic": true, "commit": "96e356f2de092576c16a1344beddf93ea5c5853a", "source": "given by the reviewer", "tree": "8eb8bbc00344a43ae52b57e68240c28ee0beb773"}
+CAIN-42 RSI-X QUICK VERIFY
+repo=WORK/wp01
+commit=96e356f2de092576c16a1344beddf93ea5c5853a
+python=Python 3.14.4
+logs=WORK/tmp/cain-quick-verify.vGBAR7Pa
+elapsed_ms=49958
+PASS  pinned_release (148ms)
+PASS  offline_verifier (23106ms)
+PASS  tamper_test (26176ms)
+PASS  independent_recompute_protocol (495ms)
+summary: PASS=4 FAIL=0 NOT_RUN=0
+VERDICT=PASS (specific checks only; NOT scientific validation; NOT external replication)

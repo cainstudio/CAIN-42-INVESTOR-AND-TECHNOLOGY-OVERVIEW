@@ -1,0 +1,22 @@
+pr12_test_adoption_integrity exit 0
+pr12_test_entry_points exit 0
+pr12_test_lineages exit 0
+pr12_test_adaptive_engine exit 0
+pr12_test_campaigns exit 0
+pr12_test_operator_language exit 0
+pr12_test_paired_evaluation exit 0
+pr12_test_recursion_audit exit 0
+pr12_test_meta_engine exit 0
+pr12_test_exam exit 0
+pr12_test_reproducible_search exit 0
+pr12_test_script_approval exit 0
+pr12_test_player exit 0
+pr12_test_stage33_adversarial exit 0
+pr12_test_real_loop exit 0
+comp_cain42-falsework exit 0
+comp_cain42-governed-memory exit 0
+comp_cain42-proofloop exit 0
+comp_aether-33-core exit 0
+comp_cain42-governance-attack-suite exit 0
+comp_cain42-mcpgate-core exit 1
+done

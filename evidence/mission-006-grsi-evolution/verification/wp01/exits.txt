@@ -1,0 +1,11 @@
+test_bypass exit 0
+test_ledger exit 0
+test_paths exit 0
+test_evidence exit 0
+test_format exit 0
+test_witness_log exit 0
+test_crash exit 0
+test_tokens exit 0
+test_rename exit 0
+quick_verify exit 0
+done

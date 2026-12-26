@@ -1,0 +1,2 @@
+{"authentic": false, "commit": "e81a2d2f53867fc1fff9a39672ea4ac438a16022", "source": "live refs/heads/main on GitHub", "reason": "HEAD is faca0ecb8b923e81ffd780adb6e5ed2d804f4688, a different version"}
+VERDICT=FAIL (these are not the published files; no other check was run)

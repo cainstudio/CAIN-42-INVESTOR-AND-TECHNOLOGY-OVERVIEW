@@ -27,6 +27,25 @@ Independent re-run (commissioned; disclosed): 40/40 fresh governed runs improved
 | **Where is it going?** | One system that beats its separate parts on unfamiliar problems, inside a platform that teams pay for |
 | **How does it make money?** | Studio subscriptions, MCPGate licences and assessments. [Business case](BUSINESS_CASE.md) |
 
+<!-- GRSI-2026-12-26:BEGIN -->
+## GRSI: governed recursive self-improvement, 26 December 2026
+
+**GRSI means that a system improves itself in repeated rounds, and no round counts without permission, a fair test and a record.** RSI-X is CAIN-42's research system for it.
+
+**How RSI-X works:** propose a change → get a signed approval → test it on new tasks → adopt or refuse → pass on what was adopted → repeat.
+
+| | |
+|---|---|
+| **Built** | The whole loop, a start gate that refuses to compute without approval, an adoption ledger, an offline verifier. All on open branches, not on `main` |
+| **Shown** | Learned improvers beat the original with equal compute per task: +0.0182 [+0.0157, +0.0207]. Exploratory, synthetic tasks |
+| **Not shown** | That the improver gets better at improving. It does not clearly beat blind search, and twice the compute still beats learning |
+| **New** | We found why it stalls: candidates get weaker with each generation. Two security holes were found and repaired, [15](https://github.com/cainstudio/cain-42-rsi-x/pull/15) and [16](https://github.com/cainstudio/cain-42-rsi-x/pull/16), not merged |
+| **Open** | One person holds all keys on one machine. MCPGate and ClawX are not connected to RSI-X. Independent scientific replications: 0 |
+| **Next** | One code line with one gate, then a signed experiment in which the improver builds its own search moves |
+
+**[Evidence, with commands to check it](evidence/mission-006-grsi-evolution/README.md)** · [architecture as it really is](evidence/mission-006-grsi-evolution/architecture/ACTUAL_GRSI_ARCHITECTURE.md) · [negative results](evidence/mission-006-grsi-evolution/limitations/NEGATIVE_RESULTS_AND_FAILURES.md) · [42 stages](evidence/mission-006-grsi-evolution/manifests/CAIN42_42_STAGE_GRSI_ROADMAP.md) · [claims and limits](evidence/mission-006-grsi-evolution/manifests/PUBLIC_CLAIM_REGISTRY.md)
+<!-- GRSI-2026-12-26:END -->
+
 <!-- RSIX-RESULTS-2026-12-25:BEGIN -->
 ## RSI-X: where the research stands, 25 December 2026
 
@@ -192,7 +211,7 @@ Most results come from puzzles we made. [Every claim with the evidence against i
 | 2. Unfamiliar tasks | 10 of 400, 0 of 120 | Beats fair baselines in 3 outside fields, and adds 5 points to a strong model |
 | 3. A better improver, made by itself | Not shown: first study failed its main test | Passes in two different studies |
 | 4. Outside reruns | One, of an older engine | Three, of recent studies, with public output |
-| 5. Outside security test | AI audit of 11 public repositories: [10 PASS, 1 QUALIFIED](#audit-result-24-december-2026-two-certificates-confirmed-seven-times-and-three-pass). None by people, none of the product | One, with findings fixed |
+| 5. Outside security test | AI audit of 11 public repositories: [10 PASS, 1 QUALIFIED](AUDIT_SCAN_11.md). None by people, none of the product | One, with findings fixed |
 | 6. Studio research workspace | Local preview | 8 of 10 outside users finish a comparison alone |
 | 7. Paying pilots | None shown yet | 3, with 1 renewed |
 

@@ -1,0 +1,10 @@
+tests/test_crypton_benchmark_v2.py 6 passed in 0.38s
+tests/test_crypton_smoke.py 7 passed in 0.05s
+tests/test_crypton_v3_prereg.py 2 passed in 0.03s
+tests/test_evolution_viii.py 7 passed in 0.24s
+tests/test_heartforge.py 9 passed in 5.24s
+tests/test_promotion_engine.py 8 passed in 0.05s
+tests/test_smoke.py 4 passed in 6.72s
+tests/test_success_metrics.py 5 passed in 0.04s
+tests/test_tamper_raw_records.py 5 passed in 0.47s
+tests/test_verify_benchmark_v2.py 1 passed in 0.03s

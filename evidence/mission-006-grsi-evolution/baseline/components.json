@@ -1,0 +1,243 @@
+[
+ {
+  "repo": "cain-42-rsi-x",
+  "default_branch": "main",
+  "commit": "e81a2d2f53867fc1fff9a39672ea4ac438a16022",
+  "tree": "f3d4293fc3d1441703f9e018068d3899842500de",
+  "parents": [
+   "42d1ff366fad60e3d525fd0714f4ffb48d299c0e"
+  ],
+  "date": "2026-12-25T16:29:42Z",
+  "files": 602
+ },
+ {
+  "repo": "cain43-rsi-improver-001",
+  "default_branch": "main",
+  "commit": "7be4c382d9413a986e98c0864e69eef47ccbc281",
+  "tree": "994fa67229e3046f95b613a3fac775a45d6a321b",
+  "parents": [
+   "48511cba7732f59a5e055f1c904e5d6d2b8cf0b5"
+  ],
+  "date": "2026-12-24T15:06:31Z",
+  "files": 109
+ },
+ {
+  "repo": "cain42-improver-1-self-improvement-test",
+  "default_branch": "main",
+  "commit": "1b116415fc9f811423e3cbd4e07c654c90ba94ee",
+  "tree": "dc0c971b122f0428f5017fa702d5703957e5f0cb",
+  "parents": [
+   "e3a298f2c0ca1c85c83fdb3740bd4047d5261433"
+  ],
+  "date": "2026-12-23T04:05:22Z",
+  "files": 135
+ },
+ {
+  "repo": "cain-42-heartforge",
+  "default_branch": "main",
+  "commit": "38efb11803a91fd4fbc9af3cd1bf185075910bcf",
+  "tree": "fa5279df4538de2b28598bb2a37b9d30c7ebe2fc",
+  "parents": [
+   "9bc105b6dc71814fa7f4895d76fdaf66eccd672a"
+  ],
+  "date": "2026-12-24T12:25:38Z",
+  "files": 348
+ },
+ {
+  "repo": "cain42-lsd-large-scale-discovery",
+  "default_branch": "main",
+  "commit": "3d2929cc9fdb466721cc7d576a5d0bb2ae873885",
+  "tree": "c0da3e8cd0d8be15741e761617489d582fb9c2c0",
+  "parents": [
+   "00fc9e2aa14ec41332d91c2e5fda8f19fa71ec43"
+  ],
+  "date": "2026-12-18T17:21:51Z",
+  "files": 46
+ },
+ {
+  "repo": "cain42-mcpgate-core",
+  "default_branch": "main",
+  "commit": "df108a0501554aef86984d86805d994a5b309204",
+  "tree": "0e04b22e3afbbd20df47a3896cc7817c61d56bfa",
+  "parents": [
+   "04c4ab7d962e128f3c4ad9a1408a1672ad275f52"
+  ],
+  "date": "2026-12-24T15:04:09Z",
+  "files": 114
+ },
+ {
+  "repo": "cain-42-mcpgate",
+  "default_branch": "main",
+  "commit": "67cc0c2fdddda3ab9f4c845a8c3870b5f9e12134",
+  "tree": "10523c3aa8aff77a66ec74e0a7fc41cb408be441",
+  "parents": [
+   "6b8de27d30b0e71e7590061737e6261a504629ec"
+  ],
+  "date": "2026-12-25T05:00:45Z",
+  "files": 206
+ },
+ {
+  "repo": "cain42-prompt-firewall-core",
+  "default_branch": "main",
+  "commit": "5ffd4e5498c773842574bbc2f9817b0c531cf792",
+  "tree": "d6f0abaac162115a043590de3a573ada1f972935",
+  "parents": [
+   "c9513fa7cb3174494b04820586eb6d01b5bf9e74"
+  ],
+  "date": "2026-12-25T14:20:24Z",
+  "files": 27
+ },
+ {
+  "repo": "cain42-proofloop",
+  "default_branch": "main",
+  "commit": "14796fffd0db056628c7ff27a52faa5da9ef96f8",
+  "tree": "cd5d0757ee448ead5e84e0641b5b5e8b71457b4f",
+  "parents": [
+   "7ec006780cf04bebda633671b42617c1ef3ab9e0"
+  ],
+  "date": "2026-12-19T20:27:34Z",
+  "files": 17
+ },
+ {
+  "repo": "cain42-falsework",
+  "default_branch": "main",
+  "commit": "b0283e0cbb5bf5583e6cef2cf8f4b5c7a324d278",
+  "tree": "bea8d6a2c9317e981839a8f92b2f99a4c2aecbd0",
+  "parents": [],
+  "date": "2026-12-19T08:08:21Z",
+  "files": 16
+ },
+ {
+  "repo": "cain-42-falsework",
+  "default_branch": "main",
+  "commit": "0f073a4d44a1ee94217ad90bdec29c447d2bda86",
+  "tree": "d801f0c25b482b3d0a1bc365a498f6c2374bd790",
+  "parents": [
+   "d201dfcadf1fd762bae96a3456fa15b31bd7ff73"
+  ],
+  "date": "2026-12-19T20:15:50Z",
+  "files": 132
+ },
+ {
+  "repo": "aether-33-core",
+  "default_branch": "main",
+  "commit": "763093edcc309accb2e2b79ecfad8645088fa334",
+  "tree": "7b2b54ebe31eeaf535daebd0fc16535964b06961",
+  "parents": [
+   "cf3c72c5e753f68ad6ba102ab07612cd17580a7e"
+  ],
+  "date": "2026-12-24T12:27:32Z",
+  "files": 44
+ },
+ {
+  "repo": "cain42-governance-attack-suite",
+  "default_branch": "main",
+  "commit": "8a51ce4bd216a6f26cb3c3c367c94c0974a0cc2f",
+  "tree": "2eb4ae64c808bb3b5a96206d400d1ed8ed8d0941",
+  "parents": [
+   "2c205dbfae304812480e64bbec633bc1c31b1f54"
+  ],
+  "date": "2026-12-25T05:00:45Z",
+  "files": 7
+ },
+ {
+  "repo": "cain42-governed-memory",
+  "default_branch": "main",
+  "commit": "09cbc8e1cab774acb33c8fc45cddab5586cc1321",
+  "tree": "4a9bb4febcc95c3babea0445d3570010e3798f96",
+  "parents": [
+   "cfd86ca7c493d35e55496d2095ff3f86c79cefa4"
+  ],
+  "date": "2026-12-19T12:04:13Z",
+  "files": 19
+ },
+ {
+  "repo": "CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW",
+  "default_branch": "main",
+  "commit": "e369bc0ad82a66a191c5fe5b056cc876d62259f4",
+  "tree": "2d8dfcc67cdf091852e6edae4c1bc8d5eda701c2",
+  "parents": [
+   "af61f84ba4e6ffb50b3a8d37c5ed1efd8343b714"
+  ],
+  "date": "2026-12-26T00:31:33Z",
+  "files": 188
+ },
+ {
+  "repo": "cainstudio",
+  "default_branch": "main",
+  "commit": "ea27d82fc29f497680fc9eadde0bad2341e2a7ba",
+  "tree": "f457abe132ada82ab883158f2d2cca354a75e524",
+  "parents": [
+   "0d7c3c90c27ec6d78170bd96620839b9ecf1cc49"
+  ],
+  "date": "2026-12-26T00:31:33Z",
+  "files": 88
+ },
+ {
+  "repo": "cain-42-external-review-ledger",
+  "default_branch": "main",
+  "commit": "fa20259e83ad9305d0dd283e7563e89c2e83ce23",
+  "tree": "5ee4b3f9b4fd1045e9ef286144d228c7f7685fcd",
+  "parents": [
+   "f1a672454c6a246b1ec96c6e4709edaf5085fd68"
+  ],
+  "date": "2026-12-25T05:00:45Z",
+  "files": 19
+ },
+ {
+  "repo": "cain-42-agi-rsi-portal",
+  "default_branch": "main",
+  "commit": "2fa141ec9b3e0bcf57fd47fe9ba893634e4f773c",
+  "tree": "6f97547c8bb7d5730512461b7d37f83c8c2ed0b1",
+  "parents": [
+   "49e4e90a2bd83af00c9bfd44bdf97a02affc7f9b"
+  ],
+  "date": "2026-12-26T00:31:33Z",
+  "files": 13
+ },
+ {
+  "repo": "cain42-rsi-evidence-atlas",
+  "default_branch": "main",
+  "commit": "49e8af28991c9b008252410cbde0a61838bb447c",
+  "tree": "cfc7e452c79ec12d77e8d7700e0c87140b6446e1",
+  "parents": [
+   "0adbd444c53822d17daeeef8a6b9e1b0a9150da0",
+   "7ffa19e2b87b34f9f14e64cc789e715d5f0603ea"
+  ],
+  "date": "2026-12-18T22:19:57Z",
+  "files": 523
+ },
+ {
+  "repo": "CAIN42-GENERATIONAL-RSI",
+  "default_branch": "main",
+  "commit": "7af08339534b8241092ea52da4f8ff35728747f2",
+  "tree": "f00976e7a85a4a24cce5c66dee3a5bc0f1866b3b",
+  "parents": [
+   "ad96a399ed3bef3968d8589287fbaccd5e992452"
+  ],
+  "date": "2026-12-17T11:24:01Z",
+  "files": 28
+ },
+ {
+  "repo": "cain42-recursive-self-improvement-proof",
+  "default_branch": "main",
+  "commit": "be04d3da33148d613466ed8825c6089bc2c17b10",
+  "tree": "623e161622154f2a9a77ec094dd1d15c6f981e1f",
+  "parents": [
+   "73aeb8872a3563a007fc824930a984d07f952e7e"
+  ],
+  "date": "2026-12-17T17:31:47Z",
+  "files": 9
+ },
+ {
+  "repo": "cain42-superorganism-v7-recursive-evolution",
+  "default_branch": "main",
+  "commit": "6f2e28a8327c290d9e484298ffbec9878677578d",
+  "tree": "2c772f3c74f31790cb591714e6ff55369d8be70b",
+  "parents": [
+   "acbbd57117fb3a0120f0927e8134657a6be7627a"
+  ],
+  "date": "2026-12-24T22:34:03Z",
+  "files": 75
+ }
+]

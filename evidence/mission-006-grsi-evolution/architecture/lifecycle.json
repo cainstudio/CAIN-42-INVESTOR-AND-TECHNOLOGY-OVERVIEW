@@ -1,0 +1,222 @@
+[
+ {
+  "stage": "1 Discovery and diagnosis",
+  "code": "PR 12: improver/improvement_engine/meta.py `diagnosis`, meta_improver/learn.py `generation`",
+  "input_and_output": "stored gate result and search knowledge in; text facts and counters out",
+  "state_change": "none",
+  "on_failure": "missing facts are reported as unknown",
+  "authorization": "none; reads only",
+  "tests": "test_meta_engine",
+  "known_limit": "It explains single generations. No program looks at the whole history and chooses what to work on; people do that",
+  "status": "PARTIAL"
+ },
+ {
+  "stage": "2 Hypothesis",
+  "code": "none",
+  "input_and_output": "-",
+  "state_change": "-",
+  "on_failure": "-",
+  "authorization": "-",
+  "tests": "none",
+  "known_limit": "Hypotheses are written by people and AI assistants in plans, not by RSI-X",
+  "status": "NOT IMPLEMENTED"
+ },
+ {
+  "stage": "3 Candidate generation",
+  "code": "PR 12: meta_improver/learn.py `child`, search.py `_propose`; first engine: candidate_generation/generator.py, invention_engine/invent.py",
+  "input_and_output": "policy of 18 settings and knowledge in; changed policy out",
+  "state_change": "none",
+  "on_failure": "5,000 tries without a new child raise an error",
+  "authorization": "PR 13 line: `require()` in each function of the first engine. PR 12 line: none",
+  "tests": "test_meta_engine, test_reproducible_search",
+  "known_limit": "All candidates are points in a space that people designed",
+  "status": "WORKS"
+ },
+ {
+  "stage": "4 New kinds of search moves",
+  "code": "PR 12: improver/operator_language",
+  "input_and_output": "nine numbers per move in; a search move out",
+  "state_change": "none",
+  "on_failure": "bad numbers are refused",
+  "authorization": "experiment script needs a signed start",
+  "tests": "test_operator_language, 12 tests",
+  "known_limit": "Built and tested, never run as an experiment",
+  "status": "BUILT, NOT RUN"
+ },
+ {
+  "stage": "5 Selection during development",
+  "code": "PR 12: meta_improver/search.py `search`",
+  "input_and_output": "candidates and development tasks in; one finalist out",
+  "state_change": "none",
+  "on_failure": "invalid quality stops the run",
+  "authorization": "none of its own",
+  "tests": "test_player, test_reproducible_search",
+  "known_limit": "One third of all final settings end at the edge of the allowed range",
+  "status": "WORKS"
+ },
+ {
+  "stage": "6 Start of a campaign",
+  "code": "PR 13: governance/campaign_gate.py `run`, permit.py; PR 12: governance/entry.py `permit`",
+  "input_and_output": "frozen protocol and signed token in; open execution out",
+  "state_change": "token: unused to used; execution: STARTED",
+  "on_failure": "refused, nothing is computed",
+  "authorization": "one signed, single-use approval for commit, tree, target, arguments and compute limit",
+  "tests": "authorization_v2, 120 tests; test_script_approval, 38 tests",
+  "known_limit": "Two different gates on two branches. On main there is none",
+  "status": "PARTIAL"
+ },
+ {
+  "stage": "7 Isolated execution",
+  "code": "PR 13: campaign_gate.py `snapshot`, `_child`; verification/sandbox",
+  "input_and_output": "approved commit in; process with a counted budget out",
+  "state_change": "STARTED to COMPLETED, FAILED or UNKNOWN",
+  "on_failure": "killed or lost runs are recorded, tokens stay used",
+  "authorization": "inherited from stage 6",
+  "tests": "test_crash, 16 tests",
+  "known_limit": "Same user, same machine. Hostile code in the process can replace the check (RT-03)",
+  "status": "PARTIAL"
+ },
+ {
+  "stage": "8 Exam draw",
+  "code": "PR 12: authorization.py `open_exam`",
+  "input_and_output": "fixed candidate and approval in; seed and attempt number out",
+  "state_change": "EXAM written to the ledger",
+  "on_failure": "a second exam for the same candidate is refused",
+  "authorization": "own signed approval",
+  "tests": "test_exam, test_stage33_adversarial",
+  "known_limit": "In local-dev mode the program draws its own seed",
+  "status": "WORKS"
+ },
+ {
+  "stage": "9 Evaluation",
+  "code": "PR 12: evaluation_engine/evaluator.py, meta_improver/yields.py",
+  "input_and_output": "candidate, parent and 180 new tasks in; paired rows out",
+  "state_change": "receipt stored",
+  "on_failure": "non-finite or missing rows are refused",
+  "authorization": "through stage 8",
+  "tests": "test_paired_evaluation, test_player",
+  "known_limit": "Evaluator and candidate run under the same user. All tasks are synthetic",
+  "status": "WORKS"
+ },
+ {
+  "stage": "10 Statistical exam",
+  "code": "PR 12: improvement_engine/gate.py `paired_gate`",
+  "input_and_output": "paired rows and attempt number in; eligible or not, with reason, out",
+  "state_change": "none",
+  "on_failure": "too few rows means not eligible",
+  "authorization": "none; a pure function",
+  "tests": "test_paired_evaluation, test_exam",
+  "known_limit": "Error is limited per parent, not for a whole lineage or program",
+  "status": "WORKS"
+ },
+ {
+  "stage": "11 Receipt check",
+  "code": "PR 12: authorization.py `verify_receipt`, verification/receipt_verifier.py",
+  "input_and_output": "receipt in; VERIFIED or refused out",
+  "state_change": "receipt: RECORDED to VERIFIED",
+  "on_failure": "stays unverified, cannot be used",
+  "authorization": "none",
+  "tests": "test_execution_receipts, test_receipt_replay",
+  "known_limit": "The checker starts as another process of the same user",
+  "status": "WORKS"
+ },
+ {
+  "stage": "12 Proposal for adoption",
+  "code": "PR 12: authorization.py `propose_adoption`",
+  "input_and_output": "candidate, parent, two receipts and rule in; proposal hash out",
+  "state_change": "PENDING",
+  "on_failure": "wrong parent, rule, receipt or exam is refused",
+  "authorization": "none; it only stores",
+  "tests": "test_adoption_integrity, test_stage33_adversarial",
+  "known_limit": "-",
+  "status": "WORKS"
+ },
+ {
+  "stage": "13 Approval of adoption",
+  "code": "PR 12: `SignedApprover`, scripts/sign_approval.py",
+  "input_and_output": "proposal hash in; signature out",
+  "state_change": "approval REGISTERED",
+  "on_failure": "waits, then refuses",
+  "authorization": "a person with the approver key",
+  "tests": "test_real_loop",
+  "known_limit": "In all runs so far the same operator held every key, on the same machine",
+  "status": "MECHANISM ONLY"
+ },
+ {
+  "stage": "14 Adoption",
+  "code": "PR 12: authorization.py `commit_adoption`",
+  "input_and_output": "proposal and approval in; new incumbent version out",
+  "state_change": "PENDING to COMMITTED in one database transaction",
+  "on_failure": "all or nothing; refusals are written down",
+  "authorization": "signature for exactly this proposal, single use",
+  "tests": "test_real_loop, test_stage33_adversarial",
+  "known_limit": "Does not exist on the PR 13 line",
+  "status": "WORKS"
+ },
+ {
+  "stage": "15 Rejection",
+  "code": "PR 12: authorization.py `reject_adoption`; run_rsix.py",
+  "input_and_output": "proposal and reason in",
+  "state_change": "PENDING to REJECTED",
+  "on_failure": "-",
+  "authorization": "none needed",
+  "tests": "test_real_loop",
+  "known_limit": "Candidates that fail the exam are kept in the run record, without a proposal",
+  "status": "WORKS"
+ },
+ {
+  "stage": "16 Evidence",
+  "code": "PR 12: authorization.py `export`, `_event`; PR 13: campaign_gate.py `make_receipt`, scripts/campaign_witness.py",
+  "input_and_output": "events in; hash chain, receipt and signed witness line out",
+  "state_change": "append only",
+  "on_failure": "a damaged chain stops the next step",
+  "authorization": "none",
+  "tests": "test_evidence, test_ledger, test_witness_log",
+  "known_limit": "The witness ran on the same machine. A ledger replaced as a whole is noticed only with a head kept elsewhere",
+  "status": "PARTIAL"
+ },
+ {
+  "stage": "17 Inheritance of the result",
+  "code": "PR 12: run_rsix.py `run_all`, authorization.py `incumbent`",
+  "input_and_output": "last adopted version in; next parent out",
+  "state_change": "none",
+  "on_failure": "stale parent: proposal becomes REJECTED",
+  "authorization": "only COMMITTED versions",
+  "tests": "test_real_loop, test_lineages",
+  "known_limit": "-",
+  "status": "WORKS"
+ },
+ {
+  "stage": "18 Inheritance of search knowledge",
+  "code": "PR 12: meta_improver/learn.py, authorization.py `check_knowledge`; memory.py `clean`",
+  "input_and_output": "counters in; checked counters out",
+  "state_change": "own adoption record SEARCH_MEMORY",
+  "on_failure": "values outside fixed limits are refused",
+  "authorization": "signed, like stage 14",
+  "tests": "test_adaptive_engine, test_meta_engine",
+  "known_limit": "Scrambled knowledge worked as well as learned knowledge, so its value is not shown",
+  "status": "WORKS, VALUE NOT SHOWN"
+ },
+ {
+  "stage": "19 Improvement of the improver",
+  "code": "PR 12: meta_improver/search.py applied to policies; stage20.33-meta-learning/recursion_arms.py",
+  "input_and_output": "policy in; policy that searched for a better policy out",
+  "state_change": "as 12 to 14",
+  "on_failure": "as 10",
+  "authorization": "as 6 and 14",
+  "tests": "test_recursion_audit, test_meta_engine",
+  "known_limit": "Better than the original, not shown better than a fixed improver or blind search",
+  "status": "WORKS, SECOND ORDER NOT SHOWN"
+ },
+ {
+  "stage": "20 Decision about a whole experiment",
+  "code": "PR 12: decide.py; this package: analysis/adoption_decision.py",
+  "input_and_output": "protocol and lineage results in; verdict out",
+  "state_change": "none",
+  "on_failure": "invalid or unauthorised experiments never reach the statistics",
+  "authorization": "adoption still needs a signature",
+  "tests": "selftest, 28 cases; calibration, 96,000 simulated experiments",
+  "known_limit": "The six-outcome rule is a prototype and is not connected",
+  "status": "PROTOTYPE"
+ }
+]
