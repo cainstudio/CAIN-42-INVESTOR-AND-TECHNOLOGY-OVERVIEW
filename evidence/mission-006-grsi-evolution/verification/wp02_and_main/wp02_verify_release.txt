@@ -1,0 +1,6 @@
+usage: verify_release.py [-h] [--root ROOT] --manifest-sha256 MANIFEST_SHA256
+verify_release.py: error: the following arguments are required: --manifest-sha256
+----------------------------------------------------------------------
+Ran 33 tests in 14.543s
+
+OK

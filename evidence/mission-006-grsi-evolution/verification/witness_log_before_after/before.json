@@ -1,0 +1,166 @@
+[
+ {
+  "case": "one witnessed campaign",
+  "kind": "honest",
+  "seqs": [
+   1,
+   2,
+   3
+  ],
+  "verdicts": {
+   "baseline_c2414c1": "PASS",
+   "M002_P0.1": "PASS",
+   "M002_P0.3": "PASS",
+   "M004_WP01": "PASS"
+  }
+ },
+ {
+  "case": "second witnessed campaign, same ledger",
+  "kind": "honest",
+  "seqs": [
+   1,
+   2,
+   3,
+   3,
+   4,
+   5
+  ],
+  "verdicts": {
+   "baseline_c2414c1": "PASS",
+   "M002_P0.1": "FAIL:witness_log_not_contiguous",
+   "M002_P0.3": "FAIL:witness_log_not_contiguous",
+   "M004_WP01": "PASS"
+  }
+ },
+ {
+  "case": "first campaign, checked after the second",
+  "kind": "honest",
+  "seqs": [
+   1,
+   2,
+   3,
+   3,
+   4,
+   5
+  ],
+  "verdicts": {
+   "baseline_c2414c1": "PASS",
+   "M002_P0.1": "FAIL:witness_log_not_contiguous",
+   "M002_P0.3": "FAIL:witness_log_not_contiguous",
+   "M004_WP01": "PASS"
+  }
+ },
+ {
+  "case": "witnessed campaign after an unwitnessed rehearsal",
+  "kind": "honest",
+  "seqs": [
+   1,
+   2,
+   3,
+   3,
+   4,
+   5,
+   7,
+   8,
+   9
+  ],
+  "verdicts": {
+   "baseline_c2414c1": "PASS",
+   "M002_P0.1": "FAIL:witness_log_not_contiguous",
+   "M002_P0.3": "FAIL:witness_log_not_contiguous",
+   "M004_WP01": "PASS"
+  }
+ },
+ {
+  "case": "old export, log reversed (S13-F01)",
+  "kind": "attack",
+  "seqs": [
+   5,
+   4,
+   3,
+   3,
+   2,
+   1
+  ],
+  "verdicts": {
+   "baseline_c2414c1": "PASS",
+   "M002_P0.1": "FAIL:witness_log_not_contiguous",
+   "M002_P0.3": "FAIL:witness_log_not_contiguous",
+   "M004_WP01": "PASS"
+  }
+ },
+ {
+  "case": "last entry duplicated",
+  "kind": "attack",
+  "seqs": [
+   1,
+   2,
+   3,
+   3
+  ],
+  "verdicts": {
+   "baseline_c2414c1": "PASS",
+   "M002_P0.1": "FAIL:witness_log_not_contiguous",
+   "M002_P0.3": "FAIL:witness_log_not_contiguous",
+   "M004_WP01": "PASS"
+  }
+ },
+ {
+  "case": "middle entry removed",
+  "kind": "attack",
+  "seqs": [
+   1,
+   3
+  ],
+  "verdicts": {
+   "baseline_c2414c1": "PASS",
+   "M002_P0.1": "FAIL:witness_log_not_contiguous",
+   "M002_P0.3": "FAIL:witness_log_not_contiguous",
+   "M004_WP01": "PASS"
+  }
+ },
+ {
+  "case": "time of an earlier entry changed",
+  "kind": "attack",
+  "seqs": [
+   1,
+   2,
+   3
+  ],
+  "verdicts": {
+   "baseline_c2414c1": "PASS",
+   "M002_P0.1": "PASS",
+   "M002_P0.3": "FAIL:witness_signature",
+   "M004_WP01": "PASS"
+  }
+ },
+ {
+  "case": "first entry removed",
+  "kind": "attack",
+  "seqs": [
+   2,
+   3
+  ],
+  "verdicts": {
+   "baseline_c2414c1": "PASS",
+   "M002_P0.1": "FAIL:witness_log_not_contiguous",
+   "M002_P0.3": "FAIL:witness_log_not_contiguous",
+   "M004_WP01": "PASS"
+  }
+ },
+ {
+  "case": "old export, log cut at the same place (S13-F02)",
+  "kind": "known limit",
+  "seqs": [
+   1,
+   2,
+   3
+  ],
+  "verdicts": {
+   "baseline_c2414c1": "PASS",
+   "M002_P0.1": "PASS",
+   "M002_P0.3": "PASS",
+   "M004_WP01": "PASS"
+  }
+ }
+]

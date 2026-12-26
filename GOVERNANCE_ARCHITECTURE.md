@@ -24,3 +24,6 @@ Core doctrine: **NO AUTHORIZATION → NO EXECUTION**.
 
 ## Required evidence for stronger claims
 See `SCAN_14_PREP.md` (Track 1–3) and `security/operational-risk-register.md`.
+
+## What the code does today
+[The loop stage by stage, 26 December 2026](evidence/mission-006-grsi-evolution/architecture/ACTUAL_GRSI_ARCHITECTURE.md), and [the attacks that still work](evidence/mission-006-grsi-evolution/governance/GOVERNANCE_AND_SECURITY_HARDENING.md). No RSI-X program contains MCPGate or ClawX yet.

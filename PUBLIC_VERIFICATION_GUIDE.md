@@ -49,3 +49,6 @@ git checkout e49e58dd679c0f1297c8a4c00f3d167e4bae0f54   # Scan 10 anchor (exampl
 - C1/C2 reproducibility/evidence-integrity certification is not C3 security certification.
 - A passing docs/manifest check is not governance enforcement or scientific RSI proof.
 - AGI/RSI/Level E/universal governance remain NOT ESTABLISHED unless new qualifying evidence is published.
+
+## Mission 006
+Commands to check the files and recompute the statistics are in the [package](evidence/mission-006-grsi-evolution/README.md#check-it-yourself).

@@ -1,0 +1,347 @@
+diff --git a/.github/workflows/release-evidence.yml b/.github/workflows/release-evidence.yml
+index 0f39363..b0055a9 100644
+--- a/.github/workflows/release-evidence.yml
++++ b/.github/workflows/release-evidence.yml
+@@ -20,7 +20,7 @@ jobs:
+           fetch-depth: 0
+       - name: Check pinned manifest and policy snapshots
+         run: |
+-          python3 -B verification/verify_release.py --manifest-sha256 130ac2c6354120bc74aca6b87c635f213a141d0e89f74d10091d7c011d7168c9
++          python3 -B verification/verify_release.py --manifest-sha256 7881f4fc3b60a9d44a68556302496581383cb02c51adcbceeed39a8d86ce7c90
+           python3 -B -m unittest discover -s verification -p 'test_*.py' -v
+       - name: Quick verify, forgeries and both campaigns run again
+         run: bash quick_verify.sh --commit "$(git rev-parse HEAD)"
+diff --git a/.github/workflows/stage20-36-2-authorization.yml b/.github/workflows/stage20-36-2-authorization.yml
+index 4da1e95..b77511d 100644
+--- a/.github/workflows/stage20-36-2-authorization.yml
++++ b/.github/workflows/stage20-36-2-authorization.yml
+@@ -25,7 +25,7 @@ jobs:
+           python3 -I -S -B "$PWD/verification/name_invariance.py" --raw "$RUNNER_TEMP/rename.json"
+       - name: Pinned release files and earlier forgery tests
+         run: |
+-          python3 -B verification/verify_release.py --manifest-sha256 130ac2c6354120bc74aca6b87c635f213a141d0e89f74d10091d7c011d7168c9
++          python3 -B verification/verify_release.py --manifest-sha256 7881f4fc3b60a9d44a68556302496581383cb02c51adcbceeed39a8d86ce7c90
+           python3 -B -m unittest discover -s verification -p 'test_*.py' -v
+       - name: Published campaigns repeated byte for byte, and evidence forgeries
+         run: bash quick_verify.sh --commit "$(git rev-parse HEAD)"
+@@ -38,7 +38,7 @@ jobs:
+     strategy:
+       fail-fast: false
+       matrix:
+-        part: [tokens, bypass, ledger, crash, evidence, rename, paths, format]
++        part: [tokens, bypass, ledger, crash, evidence, rename, paths, format, witness_log]
+     steps:
+       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+         with:
+diff --git a/EVIDENCE_MANIFEST.sha256 b/EVIDENCE_MANIFEST.sha256
+index 19d8074..f3d74d7 100644
+--- a/EVIDENCE_MANIFEST.sha256
++++ b/EVIDENCE_MANIFEST.sha256
+@@ -1,4 +1,4 @@
+-9d449228b40061cda9968346443195c05068561275c3a90f767305daadc1e917  .github/workflows/release-evidence.yml
++721a2d2d94c795a1c5aeab35b76f1f54127da07c9c2483fe11e67bf1c0b96403  .github/workflows/release-evidence.yml
+ 0ad3f240b962585a69914eac2d4f03735d443c89269803246be671ea122e9661  FIFTH_SCAN_README.md
+ fa73176dbf44360e49cf59662ed0cebe7716427e50be5e882d2fc5c30d8d74cb  FOURTH_SCAN_README.md
+ 8cb178450485384411cb3e215d2b9c9013512f6e06d899c2da6c5c8105dddde3  PREVIOUS_FINDINGS_REMEDIATION_MATRIX.md
+@@ -12,7 +12,7 @@ fa73176dbf44360e49cf59662ed0cebe7716427e50be5e882d2fc5c30d8d74cb  FOURTH_SCAN_RE
+ 163920b920096b20897a952beb2359acf1b4fab035309884b65ddce4fc1f996e  experiments/second_order_correction_2026-12-23/evidence/policy_invariance.json
+ 80441c54268cc21b891af2e542c5aedab0549044336213cb486faa095e8c0435  experiments/second_order_correction_2026-12-23/evidence/policy_rename_test.txt
+ 22d70f5c7fdae9900822e3359838ec2d7a992d8120ee67012acada1fefeca558  experiments/second_order_correction_2026-12-23/evidence/rename.py
+-f42f9bb82a06d3968bac3a7a1055ee8ecacad80ab9453193dc4e1872519a4548  quick_verify.sh
++1bab738c0fc6954e994faf0d2af557ece9302385e54c620e4b5c0b4a4d2958ea  quick_verify.sh
+ 19eaf43821a7660ec323a87c8457bf74823beb296c39f5e01aa8a683aa50f061  second_scan_evidence/asset-reproduction.exit
+ f57d00ab618576e96238549aaa614626e1ac0b1de733e7aaae3eba86b6ebdefd  second_scan_evidence/asset-reproduction.jsonl
+ 53440f925e734b8962fc24ab21581ca6f8b5c454b7a047d3a4c5e685f424ec4e  second_scan_evidence/asset-reproduction.stderr
+@@ -87,12 +87,12 @@ cf2f062043edb0d3f96d85e0a4cf21a71eb7540d845ae0fc0a8cb7a8e00226a5  second_scan_ev
+ d77424fb9630b4e1c35d1f6ec5f23b2e985bb6b2547b34e6e5b83edb6f03fd93  second_scan_evidence/rse3-offline-final.log
+ b136ecfbb05247aecf39a8c1cec34cfca01abc47234cbc73c8ec9a01f2f2e23e  second_scan_evidence/stage25.65-local.log
+ 568356506988505b9893e42c97464ce29b8016ee7068b46937009ecf8408af3d  second_scan_evidence/superorganism-v7.check.log
+-130ac2c6354120bc74aca6b87c635f213a141d0e89f74d10091d7c011d7168c9  verification/SHA256SUMS.txt
++7881f4fc3b60a9d44a68556302496581383cb02c51adcbceeed39a8d86ce7c90  verification/SHA256SUMS.txt
+ 2d66a6fe2a62079ec8d9055da3cd2331a87cad717084d78b1bf52b51f6584d26  verification/companion_releases.json
+ e68757b90060903c6a14774588e9ae06d2f0cdc0f98884b96390f9df7593374c  verification/offline_verifier.py
+ 93e8d569925688c38d6d1bdb1650376354952c052a5b1ae34bce621ebd481234  verification/reexecute.py
+ 781866df8625c85b1974907eea53367ac7cb5f4434d4ae14deb04af00d05c505  verification/replay_rse3_grid.py
+ 5e2decc4549313102e95ca795e7bbd2bb1915a441e6aa3ae2dc20f62fa0130d5  verification/tamper_tests/tamper_test.py
+-c2dad961828576fca40ede98fe499e34e3778b26e75f6f50656650f3d762705f  verification/test_verify_release.py
++f3483e8958ef8ea47d257ff49502b8216eff385ac4bd0c8225031ca5992b8070  verification/test_verify_release.py
+ 75e7d5659cbc265e34ea79ed682aaea4ee6f7e7ed27413741f88239395049fb7  verification/verify_companion_assets.py
+ f726a25275035314cf5a2ce322f25ac26c9b8fab2a11b4919a3eb973a4b50afa  verification/verify_release.py
+diff --git a/governance/execution_paths.json b/governance/execution_paths.json
+index 265d847..c85a36a 100644
+--- a/governance/execution_paths.json
++++ b/governance/execution_paths.json
+@@ -1439,6 +1439,21 @@
+     "main": false
+    }
+   },
++  "tests/authorization_v2/test_witness_log.py": {
++   "class": "NOT APPLICABLE",
++   "why": "tests; no exemption: what they start is checked like everything else",
++   "found": {
++    "kind": "python",
++    "engine": [
++     ".conftest"
++    ],
++    "starts": [
++     "subprocess"
++    ],
++    "guarded": [],
++    "main": false
++   }
++  },
+   "verification/authenticate.py": {
+    "class": "NOT APPLICABLE",
+    "why": "reads, compares or lists files",
+diff --git a/quick_verify.sh b/quick_verify.sh
+index 86507bc..6773a1f 100755
+--- a/quick_verify.sh
++++ b/quick_verify.sh
+@@ -7,7 +7,7 @@ umask 077
+ #   bash quick_verify.sh                      asks GitHub for the current commit
+ #   bash quick_verify.sh --commit <full id>   uses an id you obtained elsewhere (--expected-commit is the same)
+ #   --expected-manifest-sha256 <hex>          also compares verification/SHA256SUMS.txt with a digest you obtained elsewhere
+-pin=130ac2c6354120bc74aca6b87c635f213a141d0e89f74d10091d7c011d7168c9
++pin=7881f4fc3b60a9d44a68556302496581383cb02c51adcbceeed39a8d86ce7c90
+ args=(); while [ $# -gt 0 ]; do
+   if [ "$1" = --expected-manifest-sha256 ]; then pin=${2:-missing}; shift; [ $# -gt 0 ] && shift; else args+=("$1"); shift; fi
+ done
+diff --git a/scripts/campaign_witness.py b/scripts/campaign_witness.py
+index b984ca3..6daa142 100644
+--- a/scripts/campaign_witness.py
++++ b/scripts/campaign_witness.py
+@@ -5,6 +5,7 @@
+ 
+ HOME holds `witness.key` (Ed25519, made by the operator of that machine) and `log.jsonl`, its own append-only signed log. It approves nothing. It
+ refuses a ledger history that does not continue the one it saw last: an older copy put back, a fork, a cut or changed event.
++`{"ask": "latest", "ledger_id": ...}` also gives `log_head`, the hash of its last entry: tell it to whoever checks evidence, through a separate channel.
+ It imports no RSI-X code. On the same machine under the same account it is not independent.
+ """
+ import fcntl, hashlib, json, os, subprocess, sys, tempfile, time
+@@ -26,7 +27,7 @@ def answer(home, q):
+     prev, last, ledger = "0" * 64, None, q["ledger_id"]; need(isinstance(ledger, str) and len(ledger) == 32, "bad_ledger_id"); number = 0
+     for number, line in enumerate((home / "log.jsonl").read_text().splitlines(), 1):
+         e = json.loads(line); need(e["number"] == number and e["prev"] == prev, "witness_log_damaged"); prev = sha(canon({k: v for k, v in e.items() if k != "signature"})); last = e if e["ledger_id"] == ledger else last
+-    if q["ask"] == "latest": return {"seq": last["seq"] if last else 0}
++    if q["ask"] == "latest": return {"seq": last["seq"] if last else 0, "log_head": prev}
+     need(q["ask"] == "checkpoint", "bad_request"); seq, head = (last["seq"], last["head"]) if last else (0, "0" * 64)
+     for r in q["events"]:
+         b = json.loads(r["body_json"]); need(r["seq"] == b["seq"] == seq + 1 and r["prev"] == head and sha((r["prev"] + r["body_json"]).encode()) == r["hash"], "history_does_not_continue"); need(seq or (b["event"], b["ledger_id"]) == ("CREATE", ledger), "history_must_start_at_creation"); seq, head = r["seq"], r["hash"]
+diff --git a/scripts/test_the_tests.py b/scripts/test_the_tests.py
+index eaffe60..76c9785 100644
+--- a/scripts/test_the_tests.py
++++ b/scripts/test_the_tests.py
+@@ -13,7 +13,7 @@ import argparse, ast, hashlib, json, os, queue, re, shutil, subprocess, sys, tem
+ from pathlib import Path
+ ROOT = Path(__file__).resolve().parents[1]
+ FILES = {"improver/governance/permit.py": "permit", "improver/governance/campaign_gate.py": "gate", "verification/campaign_receipt_verifier.py": "verifier"}
+-ORDER = {"permit": ["bypass", "ledger", "crash", "tokens", "evidence", "rename", "format", "paths"], "gate": ["tokens", "ledger", "crash", "evidence", "bypass", "rename", "format", "paths"], "verifier": ["evidence", "tokens", "format", "crash", "ledger", "rename", "paths", "bypass"]}
++ORDER = {"permit": ["bypass", "ledger", "crash", "tokens", "evidence", "rename", "format", "paths"], "gate": ["tokens", "ledger", "crash", "evidence", "bypass", "rename", "format", "paths"], "verifier": ["witness_log", "evidence", "tokens", "format", "crash", "ledger", "rename", "paths", "bypass"]}
+ 
+ 
+ def changes():
+diff --git a/tests/authorization_v2/test_witness_log.py b/tests/authorization_v2/test_witness_log.py
+new file mode 100644
+index 0000000..b2cebc4
+--- /dev/null
++++ b/tests/authorization_v2/test_witness_log.py
+@@ -0,0 +1,66 @@
++"""The witness's log as evidence: honest logs of the real witness must pass, every change to one must not. Logs with repeated and skipped ledger numbers
++are normal: the witness is asked before and after each run and signs all new events at once."""
++import copy, json, subprocess, sys
++import pytest
++from .conftest import ROOT, newkey, ok, sh, verifier
++
++
++def go(w, name, **kind):
++    """One campaign with its evidence as it was right after its end."""
++    kind = kind or {"kind": "exploratory"}; ok(w.run(w.token(name=name, **kind), env=w.wit if kind["kind"] != "rehearsal" else None))
++    place = next(d for d in w.ledger.glob("runs/*") if f"exec-{name}-" in d.name); r = json.loads((place / "receipt.json").read_text())
++    return {"receipt": r, "protocol": w.p, "files": place / "repo", "log": place / "output.txt", "export": w.export()}
++
++
++def judge(w, run, log, **more):
++    code, out = w.verify(**{**run, "witness_log": log, **more}); return out.get("why") or out["result"]
++
++
++def resign(w, entries, key=None):
++    """What someone who holds a witness key could write: numbers, chain and signatures made to fit again."""
++    out, prev = [], "0" * 64
++    for n, e in enumerate(entries, 1):
++        body = {**{k: v for k, v in e.items() if k != "signature"}, "number": n, "prev": prev}; f = w.tmp / "m"; f.write_bytes(verifier.canon(body)); prev = verifier.sha(body)
++        out.append({**body, "signature": subprocess.run(["openssl", "pkeyutl", "-sign", "-rawin", "-inkey", key or w.dir / "witness/witness.key", "-in", f], check=True, capture_output=True).stdout.hex()})
++    return out
++
++
++def head(e): return verifier.sha({k: v for k, v in e.items() if k != "signature"})
++
++
++def test_honest_logs_pass_and_changed_ones_do_not(w, attack):
++    log0 = w.witness_log(); one = go(w, "dev-1"); early = w.witness_log(); two = go(w, "dev-2"); go(w, "reh-1", kind="rehearsal"); three = go(w, "dev-3"); log = w.witness_log(); mine = [e["seq"] for e in log if e["ledger_id"] == one["export"]["ledger_id"]]
++    assert mine == [1, 2, 3, 3, 4, 5, 7, 8, 9]                                      # repeated and skipped numbers in an honest log
++    for run in (one, two, three): assert judge(w, {**run, "export": three["export"]}, log) == "PASS"
++    attack("evidence", "honest log with repeated and skipped ledger numbers", "PASS", "PASS for 3 campaigns")
++    n = len(log0); mid = n + 1; changed = copy.deepcopy(log); changed[mid]["time"] -= 999; sig = copy.deepcopy(log); sig[mid]["signature"] = "0" * 128
++    for name, bad, why in [("reversed", log[::-1], "witness_log_number:1"), ("two entries exchanged", [*log[:mid], log[mid + 1], log[mid], *log[mid + 2:]], f"witness_log_number:{mid + 1}"), ("last entry repeated", log + log[-1:], f"witness_log_number:{len(log) + 1}"),
++                           ("entry removed", log[:mid] + log[mid + 1:], f"witness_log_number:{mid + 1}"), ("first entry removed", log[1:], "witness_log_number:1"), ("time changed", changed, f"witness_log_signature:{mid + 1}"), ("signature of an earlier entry changed", sig, f"witness_log_signature:{mid + 1}"), ("empty", [], "INDETERMINATE")]:
++        said = judge(w, {**three}, bad); assert said == why, (name, said); attack("evidence", f"witness log: {name}", why, said)
++    said = judge(w, one, log); assert said == "ledger_older_than_the_witness", said; said = judge(w, one, log[::-1]); assert said != "PASS"; attack("evidence", "old export with the log reversed to hide it (S13-F01)", "FAIL", said)
++    # cut at the end: invisible in the files alone, visible with the head that the witness itself gives
++    assert judge(w, one, early) == "PASS"; code, out = w.verify(**one, witness_log=early); assert any("--witness-head" in x for x in out["not_shown"])
++    now = json.loads(sh(sys.executable, "-B", ROOT / "scripts/campaign_witness.py", w.dir / "witness", cwd=w.tmp, input=json.dumps({"ask": "latest", "ledger_id": one["export"]["ledger_id"]})).stdout)["log_head"]; assert now == head(log[-1])
++    def with_head(run, l, h): f = lambda x: w.path(x); r = sh(sys.executable, "-I", "-B", ROOT / "verification/campaign_receipt_verifier.py", "receipt", f(run["receipt"]), "--trust", f(w.trust), "--repo", w.repo, "--protocol", f(run["protocol"]), "--export", f(run["export"]), "--files", run["files"], "--log", run["log"], "--witness-log", f("".join(json.dumps(e) + "\n" for e in l)), "--witness-head", h, cwd=w.tmp); return json.loads(r.stdout)
++    said = with_head(one, early, now)["why"]; assert said == "witness_log_older_than_its_head"; attack("evidence", "old export and log cut at the same place (S13-F02), checked with the witness's own head", "FAIL", said)
++    good = with_head(three, log, now); assert good["result"] == "PASS" and not any("--witness-head" in x for x in good["not_shown"]); assert with_head(three, log, head(early[-1]))["result"] == "PASS"      # asked earlier: the log went on since
++
++
++def test_chain_order_and_keys_are_each_checked(w, attack):
++    run = go(w, "dev-1"); log = w.witness_log(); n = len(log); key, pem = newkey(w.tmp, "other")
++    check = lambda l, trust=w.trust, **kw: verifier.check_witness_log(l, trust, **kw)
++    def bad(l, why, name, trust=w.trust):
++        with pytest.raises(verifier.Bad, match=f"^{why}") as e: check(l, trust)
++        attack("evidence", f"witness log: {name}", why, e.value)
++    check(log); check(resign(w, log)); chain = copy.deepcopy(log); chain[-1]["prev"] = "1" * 64; body = {k: v for k, v in chain[-1].items() if k != "signature"}; f = w.tmp / "m"; f.write_bytes(verifier.canon(body)); chain[-1]["signature"] = subprocess.run(["openssl", "pkeyutl", "-sign", "-rawin", "-inkey", w.dir / "witness/witness.key", "-in", f], check=True, capture_output=True).stdout.hex()
++    bad(chain, "witness_log_chain", "signed entry that does not follow the one before"); bad(resign(w, [*log, log[-2]]), "witness_log_goes_back", "signed, ledger goes back"); bad(resign(w, [*log, {**log[-1], "head": "2" * 64}]), "witness_log_goes_back", "signed, two histories with the same number")
++    bad(resign(w, log, key), "witness_log_signature", "signed by an unknown key"); t = copy.deepcopy(w.trust); t["witnesses"][0]["status"] = "revoked"; bad(log, "witness_log_signature", "signed by a revoked key", t)
++    t = copy.deepcopy(w.trust); t["witnesses"][0]["status"] = "retired"; check(log, t); t["witnesses"].append({"identity": "new", "public_key_pem": pem, "status": "active"}); later = {**log[-1], "ledger_id": "3" * 32, "seq": 1}      # another ledger, after a change of keys
++    check(log + resign_last(w, log, later, key), t)
++    for change in ({"number": "1"}, {"seq": True}, {"kind": "note"}, {"extra": 1}): bad([*log[:-1], {**log[-1], **change}], "(form|fields):witness_log", f"wrong form {change}")
++    text = "".join(json.dumps(e) + "\n" for e in log[:-1]) + json.dumps(log[-1])[:-1] + ', "seq": 1}\n'; f = w.path(text); r = sh(sys.executable, "-I", "-B", ROOT / "verification/campaign_receipt_verifier.py", "receipt", w.path(run["receipt"]), "--trust", w.path(w.trust), "--export", w.path(run["export"]), "--witness-log", f, cwd=w.tmp); assert json.loads(r.stdout)["why"] == "duplicate_name"; attack("evidence", "witness log: a name given twice", "FAIL", "duplicate_name")
++
++
++def resign_last(w, before, entry, key):
++    body = {**{k: v for k, v in entry.items() if k != "signature"}, "number": len(before) + 1, "prev": head(before[-1])}; f = w.tmp / "m"; f.write_bytes(verifier.canon(body))
++    return [{**body, "signature": subprocess.run(["openssl", "pkeyutl", "-sign", "-rawin", "-inkey", key, "-in", f], check=True, capture_output=True).stdout.hex()}]
+diff --git a/verification/SHA256SUMS.txt b/verification/SHA256SUMS.txt
+index ae73e63..2b93c28 100644
+--- a/verification/SHA256SUMS.txt
++++ b/verification/SHA256SUMS.txt
+@@ -394,13 +394,13 @@ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  improver/gover
+ 400f09b2a79c25b9b5849e7f54d8043d8400faac609bc36778f4e97777506f8c  improver/governance/campaign_gate.py
+ 56dcce6e422ee947f7574ee179af1bc2b349ce02b152023429a0af411aa7df20  improver/governance/permit.py
+ fe2d96cc917d96b7eb75a9431c5445edaa51f15c67e2aa6b82a71d45ceba01d1  scripts/campaign_run.py
+-7e9939b73f0aae42d389eb93da69d4d958c7cf342158da980c6ac00816a1f29b  scripts/campaign_witness.py
++ac65d6ec8889affbf6501113fb1d8c4209f3517f4d8de0488f3b87fc07e4807d  scripts/campaign_witness.py
+ b5567a0fc0d1fa5a06bdb4b9cdb97c2aedf0958dd9c152bf96aef44fbcb2dfdb  scripts/sign_campaign.py
+ 63db47502dac0f7c37daa0e7d88a69b98eaf35c5ce0bb835ddb8c838ba1b1047  scripts/update_allowed_checks.py
+ 66227cef1f8a0fba1e96b92308fabaf8c446cfd9bac848693616a60047234477  scripts/update_pins.py
+-8526bbbfcb24a9efaeec89d94c032cce19583169521539b36f01c5b749799278  verification/campaign_receipt_verifier.py
++38e4976da3d47376b106351e295683be764d7f3759e701aac577afe59c96c670  verification/campaign_receipt_verifier.py
+ 32e92afc2c3886872d664e2b83844b77699d63c85ffc85a375e5f311a403922e  verification/name_invariance.py
+-d961a33e66793e5585b90e6d9fac8940cb978155239015d8967b9b465dfc7c99  governance/execution_paths.json
++101b7443cf295ca35fb842ab92aa492155b7f8b174111bbd3950ad3c709b5a5e  governance/execution_paths.json
+ f44263866f8225542175b24afec5a3ed443317a55071f25bb61b4fadd991c088  scripts/check_execution_paths.py
+ f723fa8b08870373f5fdfe4256565e924f985d2a878fc609d1f92947ecbeb37f  scripts/list_execution_paths.py
+-7c53f17bd693178af6b5f371bcd36dd7d4482976785d0a9a05825e908ccf1fe6  scripts/test_the_tests.py
++27f9ec3ea2460f01acd5cb6bfb75e127ca89c08c420cbd518ee50045273786e7  scripts/test_the_tests.py
+diff --git a/verification/campaign_receipt_verifier.py b/verification/campaign_receipt_verifier.py
+index 981a16f..af8ed33 100644
+--- a/verification/campaign_receipt_verifier.py
++++ b/verification/campaign_receipt_verifier.py
+@@ -4,7 +4,7 @@ Imports nothing from RSI-X. Needs Python 3, git and openssl.
+ 
+     campaign_receipt_verifier.py token   TOKEN.json   --trust TRUST.json --repo CLONE --protocol PROTOCOL.json [--export LEDGER.json]
+     campaign_receipt_verifier.py receipt RECEIPT.json --trust TRUST.json --repo CLONE --protocol PROTOCOL.json --export LEDGER.json --files FOLDER [--log OUTPUT.txt] [--witness-log LOG.jsonl]
+-                                                      [--commit SHA]
++                                                      [--witness-head HASH] [--commit SHA]
+ 
+ Result: PASS (exit 0), FAIL (1: something contradicts), INDETERMINATE (2: nothing contradicts, but evidence is missing; the list says what).
+ Take the trust file from the reviewed repository, not from the machine that ran the campaign. `--repo` is your own clone.
+@@ -13,6 +13,10 @@ It does not read any success message; it recomputes: hashes, the approver's and
+ protocol's hash, that the token allowed exactly this commit, protocol, campaign, action, target and limits, the ledger's hash chain, one start and one
+ end for one token, times, limits, revocation, and the written files.
+ 
++The witness log must be the whole log, as the witness keeps it, from its first entry: each entry is numbered, names the hash of the one before and is
++signed. So a changed, exchanged, repeated or removed entry is noticed, except entries removed from the end. Only `--witness-head` shows those: the hash
++of a log entry (`log_head`), asked from the witness directly and not taken from whoever hands over the evidence.
++
+ It cannot show: that the numbers are right (repeat the run for that); that the program really ran and its output was not made by hand on the same
+ machine; that approver and witness are other people or on other machines; that nothing else ran without a receipt; that a ledger never shown to the
+ witness was not replaced.
+@@ -47,11 +51,14 @@ def canon(x): return json.dumps(x, sort_keys=True, separators=(",", ":"), ensure
+ def sha(x): return hashlib.sha256(canon(x)).hexdigest()
+ 
+ 
+-def load(path):
++def parse(text, name):
+     def pairs(items): need(len({k for k, _ in items}) == len(items), "duplicate_name"); return dict(items)
+     def bad(_): raise Bad("not_a_number")
+-    try: return json.loads(Path(path).read_bytes().decode("utf-8"), object_pairs_hook=pairs, parse_constant=bad)
+-    except (ValueError, RecursionError): raise Bad(f"malformed:{Path(path).name}") from None
++    try: return json.loads(text.decode("utf-8"), object_pairs_hook=pairs, parse_constant=bad)
++    except (ValueError, RecursionError): raise Bad(f"malformed:{name}") from None
++
++
++def load(path): return parse(Path(path).read_bytes(), Path(path).name)
+ 
+ 
+ def form(x, want, at):
+@@ -122,6 +129,16 @@ def check_entry(e, token, trust, head):
+     need(e["ledger_id"] == token["binding"]["ledger_id"] and e["head"] == head, "witness_entry_for_something_else"); need(k["status"] in ("active", "retired") and signed(k["public_key_pem"], canon({x: y for x, y in e.items() if x != "signature"}), e["signature"]), "witness_signature")
+ 
+ 
++def check_witness_log(log, trust, head=None):
++    """The witness's own chain over all its ledgers. A ledger's `seq` may stay the same (asked twice) or jump (several events at once), never go back."""
++    prev, seen, hashes = "0" * 64, {}, set(); keys = [k["public_key_pem"] for k in trust["witnesses"] if k["status"] in ("active", "retired")]
++    for n, e in enumerate(log, 1):
++        form(e, ENTRY, "witness_log"); need(e["number"] == n, f"witness_log_number:{n}"); need(e["prev"] == prev, f"witness_log_chain:{n}"); body = {k: v for k, v in e.items() if k != "signature"}
++        need(any(signed(k, canon(body), e["signature"]) for k in keys), f"witness_log_signature:{n}"); seq, at = seen.get(e["ledger_id"], (0, None))
++        need(e["seq"] > seq or (e["seq"], e["head"]) == (seq, at), f"witness_log_goes_back:{n}"); seen[e["ledger_id"]] = (e["seq"], e["head"]); prev = sha(body); hashes.add(prev)
++    need(head is None or head in hashes, "witness_log_older_than_its_head")
++
++
+ def verify_token(t, trust, repo=None, protocol=None, export=None, commit=None, now=None):
+     now = int(time.time()) if now is None else now; missing = check_token(t, trust, repo, protocol, commit); v, b = t["validity"], t["binding"]; need(v["issued_at_utc"] <= now + v["max_clock_skew_seconds"] and now <= v["expires_at_utc"], "outside_its_time")
+     need(key_of(trust["approvers"], t["approver"]["identity"], t["approver"]["public_key_sha256"])["status"] == "active", "approver_key_retired")
+@@ -132,7 +149,7 @@ def verify_token(t, trust, repo=None, protocol=None, export=None, commit=None, n
+     return missing
+ 
+ 
+-def verify_receipt(r, trust, export=None, repo=None, protocol=None, files=None, log=None, witness_log=None, commit=None):
++def verify_receipt(r, trust, export=None, repo=None, protocol=None, files=None, log=None, witness_log=None, commit=None, witness_head=None):
+     form(r, RECEIPT, "receipt"); need(sha({k: v for k, v in r.items() if k != "receipt_hash"}) == r["receipt_hash"], "receipt_hash"); a, p, x = r["authorization_ref"], r["provenance"], r["execution_accounting"]
+     need(x["terminal_state"] in ("COMPLETED", "FAILED", "INTERRUPTED", "UNKNOWN"), "end_state")
+     if export is None: return ["export: token, signature, single use and the recorded end are not checked"]
+@@ -155,7 +172,7 @@ def verify_receipt(r, trust, export=None, repo=None, protocol=None, files=None,
+         if p["witness_start_entry"]: check_entry(p["witness_start_entry"], t, trust, sh)
+         if witness_log is None: missing.append("witness-log: the end is not confirmed by the witness")
+         else:
+-            last = [e for e in witness_log if e.get("ledger_id") == b["ledger_id"]]; at = [e for e in last if e.get("head") == eh or (e.get("seq", 0) > f["seq"] and any(h == e["head"] for h, _, _ in events))]
++            check_witness_log(witness_log, trust, witness_head); last = [e for e in witness_log if e["ledger_id"] == b["ledger_id"]]; at = [e for e in last if e["head"] == eh or (e["seq"] > f["seq"] and any(h == e["head"] for h, _, _ in events))]
+             if at: check_entry(at[0], t, trust, at[0]["head"])
+             else: missing.append("witness-log: the witness has not seen the end")
+             need(all(any(h == e["head"] and y["seq"] == e["seq"] for h, _, y in events) for e in last if e["seq"] <= len(events)), "ledger_differs_from_what_the_witness_saw"); need(not last or last[-1]["seq"] <= len(events), "ledger_older_than_the_witness")
+@@ -175,16 +192,17 @@ def verify_receipt(r, trust, export=None, repo=None, protocol=None, files=None,
+ 
+ def main():
+     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter); ap.add_argument("what", choices=["token", "receipt"]); ap.add_argument("file")
+-    for o in ("trust", "repo", "protocol", "export", "files", "log", "witness-log", "commit"): ap.add_argument(f"--{o}")
++    for o in ("trust", "repo", "protocol", "export", "files", "log", "witness-log", "witness-head", "commit"): ap.add_argument(f"--{o}")
+     a = ap.parse_args(); say = lambda result, **more: print(json.dumps({"result": result, "checked": a.what, **more}, indent=1))
+     try:
+         x = load(a.file)
+         if not a.trust: say("INDETERMINATE", missing=["trust: without the trusted keys nothing can be concluded"]); return 2
+         kw = dict(trust=load(a.trust), repo=a.repo, protocol=load(a.protocol) if a.protocol else None, export=load(a.export) if a.export else None, commit=a.commit)
+         if a.what == "token": missing = verify_token(x, **kw)
+-        else: missing = verify_receipt(x, files=a.files, log=a.log, witness_log=[json.loads(l) for l in Path(a.witness_log).read_text().splitlines()] if a.witness_log else None, **kw)
++        else: missing = verify_receipt(x, files=a.files, log=a.log, witness_log=[parse(l, "witness-log") for l in Path(a.witness_log).read_bytes().splitlines()] if a.witness_log else None, witness_head=a.witness_head, **kw)
+         if missing: say("INDETERMINATE", missing=missing); return 2
+-        say("PASS", **({"state": x["execution_accounting"]["terminal_state"]} if a.what == "receipt" else {}), not_shown=["that the numbers are right", "that approver and witness are other people or on other machines", "that nothing else ran without a receipt"]); return 0
++        cut = ["that the witness log was not cut at its end (--witness-head)"] if a.what == "receipt" and x["provenance"]["binding"]["witness"] and not a.witness_head else []
++        say("PASS", **({"state": x["execution_accounting"]["terminal_state"]} if a.what == "receipt" else {}), not_shown=["that the numbers are right", "that approver and witness are other people or on other machines", "that nothing else ran without a receipt", *cut]); return 0
+     except Bad as why: say("FAIL", why=str(why)); return 1
+     except (KeyError, TypeError, ValueError, AttributeError, IndexError, RecursionError) as exc: say("FAIL", why=f"malformed:{type(exc).__name__}"); return 1
+     except OSError as exc: say("INDETERMINATE", missing=[f"a tool or file could not be used: {type(exc).__name__}"]); return 2
+diff --git a/verification/test_verify_release.py b/verification/test_verify_release.py
+index 2582f23..4fc4d47 100644
+--- a/verification/test_verify_release.py
++++ b/verification/test_verify_release.py
+@@ -8,7 +8,7 @@ from verify_release import check_generation, load_json, parse_manifest, validate
+ 
+ 
+ ROOT = Path(__file__).resolve().parents[1]
+-MANIFEST_PIN = "130ac2c6354120bc74aca6b87c635f213a141d0e89f74d10091d7c011d7168c9"
++MANIFEST_PIN = "7881f4fc3b60a9d44a68556302496581383cb02c51adcbceeed39a8d86ce7c90"
+ 
+ 
+ class VerifyReleaseTests(unittest.TestCase):

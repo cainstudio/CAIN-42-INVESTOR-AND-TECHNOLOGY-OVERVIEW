@@ -24,3 +24,5 @@ Labels (used exactly as defined): DOCUMENTED | LOCALLY_REPRODUCED | CI_VERIFIED 
 | V3.2 architecture-review manifest | N/A | LOCALLY_REPRODUCED | `V32_ARCHITECTURE_REVIEW_SHA256_MANIFEST.txt`: 30/30 OK on this host. |
 | "44/45 public-package integrity result; discrepancy involving verification_report.json" | preserve as reported | DOCUMENTED (not re-verified here) | Known record referenced by release instruction; original discrepancy must be preserved, not silently repaired. |
 | Universal/comprehensive RSI governance | NOT_ESTABLISHED | DOCUMENTED | Scan 13 Claim 8 NOT ESTABLISHED; scope/boundaries/independent verification not met. |
+
+**Claims of 26 December 2026,** each with commit, command, result and limits: [Mission 006 registry](evidence/mission-006-grsi-evolution/manifests/PUBLIC_CLAIM_REGISTRY.md).

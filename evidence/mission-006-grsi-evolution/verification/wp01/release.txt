@@ -1,0 +1,8 @@
+{"ok": true, "manifest_sha256": "7881f4fc3b60a9d44a68556302496581383cb02c51adcbceeed39a8d86ce7c90", "verified_entries": 406, "verified_policy_generations": 11}
+exit 0
+................................
+----------------------------------------------------------------------
+Ran 32 tests in 12.569s
+
+OK
+exit 0

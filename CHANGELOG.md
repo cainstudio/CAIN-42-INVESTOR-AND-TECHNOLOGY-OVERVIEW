@@ -1,6 +1,13 @@
 # Changelog
 Newest first. Verdicts are the auditor's; fixes are CAIN's own work and stay marked "not retested" until someone outside CAIN has checked them.
 
+## 26 December 2026
+
+| What | Result |
+|---|---|
+| **[Mission 006: state of governed recursive self-improvement](evidence/mission-006-grsi-evolution/README.md)** | New analysis of stored runs, 12 kinds of attack, 42 stages. Second-order improvement: not shown. Two repairs are open as pull requests [15](https://github.com/cainstudio/cain-42-rsi-x/pull/15) and [16](https://github.com/cainstudio/cain-42-rsi-x/pull/16) |
+| Correction | The verifier patches of Mission 002, P0.1 and P0.3, refuse honest witness logs once a ledger holds a second campaign. They should not be merged. Their files stay unchanged |
+
 ## 25 December 2026
 
 | What | Result |

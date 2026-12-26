@@ -1,0 +1,13 @@
+{"authentic": true, "commit": "e81a2d2f53867fc1fff9a39672ea4ac438a16022", "source": "live refs/heads/main on GitHub", "tree": "f3d4293fc3d1441703f9e018068d3899842500de"}
+CAIN-42 RSI-X QUICK VERIFY
+repo=WORK/q12
+commit=e81a2d2f53867fc1fff9a39672ea4ac438a16022
+python=Python 3.14.4
+logs=WORK/tmp/cain-quick-verify.C0CD27N9
+elapsed_ms=46923
+PASS  pinned_release (148ms)
+PASS  offline_verifier (22037ms)
+PASS  tamper_test (24220ms)
+PASS  independent_recompute_protocol (484ms)
+summary: PASS=4 FAIL=0 NOT_RUN=0
+VERDICT=PASS (specific checks only; NOT scientific validation; NOT external replication)
