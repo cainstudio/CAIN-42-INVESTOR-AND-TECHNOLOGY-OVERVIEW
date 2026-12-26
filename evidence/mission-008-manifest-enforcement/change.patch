@@ -1,0 +1,1333 @@
+diff --git a/.github/workflows/release-evidence.yml b/.github/workflows/release-evidence.yml
+index b0055a9..5cf73c8 100644
+--- a/.github/workflows/release-evidence.yml
++++ b/.github/workflows/release-evidence.yml
+@@ -20,7 +20,7 @@ jobs:
+           fetch-depth: 0
+       - name: Check pinned manifest and policy snapshots
+         run: |
+-          python3 -B verification/verify_release.py --manifest-sha256 7881f4fc3b60a9d44a68556302496581383cb02c51adcbceeed39a8d86ce7c90
++          python3 -B verification/verify_release.py --manifest-sha256 f0d3f065ef250605f03bd85396d8a31a07971134e60b4b511961460b57fc6a47
+           python3 -B -m unittest discover -s verification -p 'test_*.py' -v
+       - name: Quick verify, forgeries and both campaigns run again
+         run: bash quick_verify.sh --commit "$(git rev-parse HEAD)"
+diff --git a/.github/workflows/stage20-36-2-authorization.yml b/.github/workflows/stage20-36-2-authorization.yml
+index b77511d..e3138d4 100644
+--- a/.github/workflows/stage20-36-2-authorization.yml
++++ b/.github/workflows/stage20-36-2-authorization.yml
+@@ -25,7 +25,7 @@ jobs:
+           python3 -I -S -B "$PWD/verification/name_invariance.py" --raw "$RUNNER_TEMP/rename.json"
+       - name: Pinned release files and earlier forgery tests
+         run: |
+-          python3 -B verification/verify_release.py --manifest-sha256 7881f4fc3b60a9d44a68556302496581383cb02c51adcbceeed39a8d86ce7c90
++          python3 -B verification/verify_release.py --manifest-sha256 f0d3f065ef250605f03bd85396d8a31a07971134e60b4b511961460b57fc6a47
+           python3 -B -m unittest discover -s verification -p 'test_*.py' -v
+       - name: Published campaigns repeated byte for byte, and evidence forgeries
+         run: bash quick_verify.sh --commit "$(git rev-parse HEAD)"
+@@ -38,7 +38,7 @@ jobs:
+     strategy:
+       fail-fast: false
+       matrix:
+-        part: [tokens, bypass, ledger, crash, evidence, rename, paths, format, witness_log]
++        part: [tokens, bypass, ledger, crash, evidence, rename, paths, format, witness_log, experiment_manifest]
+     steps:
+       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+         with:
+diff --git a/EVIDENCE_MANIFEST.sha256 b/EVIDENCE_MANIFEST.sha256
+index f3d74d7..2ecbbb2 100644
+--- a/EVIDENCE_MANIFEST.sha256
++++ b/EVIDENCE_MANIFEST.sha256
+@@ -1,4 +1,4 @@
+-721a2d2d94c795a1c5aeab35b76f1f54127da07c9c2483fe11e67bf1c0b96403  .github/workflows/release-evidence.yml
++c85048c2310c5dda0d12630a4d7aa997660b334d73818a371082ef502ce0f810  .github/workflows/release-evidence.yml
+ 0ad3f240b962585a69914eac2d4f03735d443c89269803246be671ea122e9661  FIFTH_SCAN_README.md
+ fa73176dbf44360e49cf59662ed0cebe7716427e50be5e882d2fc5c30d8d74cb  FOURTH_SCAN_README.md
+ 8cb178450485384411cb3e215d2b9c9013512f6e06d899c2da6c5c8105dddde3  PREVIOUS_FINDINGS_REMEDIATION_MATRIX.md
+@@ -12,7 +12,7 @@ fa73176dbf44360e49cf59662ed0cebe7716427e50be5e882d2fc5c30d8d74cb  FOURTH_SCAN_RE
+ 163920b920096b20897a952beb2359acf1b4fab035309884b65ddce4fc1f996e  experiments/second_order_correction_2026-12-23/evidence/policy_invariance.json
+ 80441c54268cc21b891af2e542c5aedab0549044336213cb486faa095e8c0435  experiments/second_order_correction_2026-12-23/evidence/policy_rename_test.txt
+ 22d70f5c7fdae9900822e3359838ec2d7a992d8120ee67012acada1fefeca558  experiments/second_order_correction_2026-12-23/evidence/rename.py
+-1bab738c0fc6954e994faf0d2af557ece9302385e54c620e4b5c0b4a4d2958ea  quick_verify.sh
++19e1a8f61f346683a12f9bbe02751cc3a269b9f8879b4d1e4ac26bebb7d5cd42  quick_verify.sh
+ 19eaf43821a7660ec323a87c8457bf74823beb296c39f5e01aa8a683aa50f061  second_scan_evidence/asset-reproduction.exit
+ f57d00ab618576e96238549aaa614626e1ac0b1de733e7aaae3eba86b6ebdefd  second_scan_evidence/asset-reproduction.jsonl
+ 53440f925e734b8962fc24ab21581ca6f8b5c454b7a047d3a4c5e685f424ec4e  second_scan_evidence/asset-reproduction.stderr
+@@ -87,12 +87,12 @@ cf2f062043edb0d3f96d85e0a4cf21a71eb7540d845ae0fc0a8cb7a8e00226a5  second_scan_ev
+ d77424fb9630b4e1c35d1f6ec5f23b2e985bb6b2547b34e6e5b83edb6f03fd93  second_scan_evidence/rse3-offline-final.log
+ b136ecfbb05247aecf39a8c1cec34cfca01abc47234cbc73c8ec9a01f2f2e23e  second_scan_evidence/stage25.65-local.log
+ 568356506988505b9893e42c97464ce29b8016ee7068b46937009ecf8408af3d  second_scan_evidence/superorganism-v7.check.log
+-7881f4fc3b60a9d44a68556302496581383cb02c51adcbceeed39a8d86ce7c90  verification/SHA256SUMS.txt
++f0d3f065ef250605f03bd85396d8a31a07971134e60b4b511961460b57fc6a47  verification/SHA256SUMS.txt
+ 2d66a6fe2a62079ec8d9055da3cd2331a87cad717084d78b1bf52b51f6584d26  verification/companion_releases.json
+ e68757b90060903c6a14774588e9ae06d2f0cdc0f98884b96390f9df7593374c  verification/offline_verifier.py
+ 93e8d569925688c38d6d1bdb1650376354952c052a5b1ae34bce621ebd481234  verification/reexecute.py
+ 781866df8625c85b1974907eea53367ac7cb5f4434d4ae14deb04af00d05c505  verification/replay_rse3_grid.py
+ 5e2decc4549313102e95ca795e7bbd2bb1915a441e6aa3ae2dc20f62fa0130d5  verification/tamper_tests/tamper_test.py
+-f3483e8958ef8ea47d257ff49502b8216eff385ac4bd0c8225031ca5992b8070  verification/test_verify_release.py
++68f3773c6afb0b4902a1c6ad3e7c01ae2389efc54eb61b281b1c3bec2564ea08  verification/test_verify_release.py
+ 75e7d5659cbc265e34ea79ed682aaea4ee6f7e7ed27413741f88239395049fb7  verification/verify_companion_assets.py
+ f726a25275035314cf5a2ce322f25ac26c9b8fab2a11b4919a3eb973a4b50afa  verification/verify_release.py
+diff --git a/governance/allowed_checks.json b/governance/allowed_checks.json
+index b274769..8367924 100644
+--- a/governance/allowed_checks.json
++++ b/governance/allowed_checks.json
+@@ -17,7 +17,7 @@
+     "improver/evaluation_engine/__init__.py": "fe43c874c096825338d4e61d9af0ecee5cfddbc48bec46cb4fb4c34803abef20",
+     "improver/evaluation_engine/evaluator.py": "9b8b0204c85a5384b13fba0b3d98716b621311c7de5073911205f78047a008b6",
+     "improver/governance/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+-    "improver/governance/campaign_gate.py": "400f09b2a79c25b9b5849e7f54d8043d8400faac609bc36778f4e97777506f8c",
++    "improver/governance/campaign_gate.py": "2f338559e66575b4eb4a066a0daedf68e5805908495e9bd094a3ced15ec5c9f7",
+     "improver/governance/permit.py": "56dcce6e422ee947f7574ee179af1bc2b349ce02b152023429a0af411aa7df20",
+     "improver/invention_engine/__init__.py": "229568f99840073b0fbc419d0fac53ec351ffd74383f38c61b4a72f082fc4d70",
+     "improver/invention_engine/invent.py": "27b1f50232a3465f2c77bdc8bad0fed7c27443ad9615288fcad3f98b159b23ef",
+diff --git a/governance/execution_paths.json b/governance/execution_paths.json
+index c85a36a..4cda11d 100644
+--- a/governance/execution_paths.json
++++ b/governance/execution_paths.json
+@@ -1183,7 +1183,9 @@
+    "found": {
+     "kind": "python",
+     "engine": [],
+-    "starts": [],
++    "starts": [
++     "importlib"
++    ],
+     "guarded": [],
+     "main": true
+    }
+@@ -1367,6 +1369,21 @@
+     "main": false
+    }
+   },
++  "tests/authorization_v2/test_experiment_manifest.py": {
++   "class": "NOT APPLICABLE",
++   "why": "tests; no exemption: what they start is checked like everything else",
++   "found": {
++    "kind": "python",
++    "engine": [
++     ".conftest"
++    ],
++    "starts": [
++     "__import__"
++    ],
++    "guarded": [],
++    "main": false
++   }
++  },
+   "tests/authorization_v2/test_format.py": {
+    "class": "NOT APPLICABLE",
+    "why": "tests; no exemption: what they start is checked like everything else",
+@@ -1480,6 +1497,20 @@
+     "main": true
+    }
+   },
++  "verification/experiment_manifest.py": {
++   "class": "NOT APPLICABLE",
++   "why": "reads, compares or lists files",
++   "found": {
++    "kind": "python",
++    "engine": [],
++    "starts": [
++     "importlib",
++     "subprocess"
++    ],
++    "guarded": [],
++    "main": true
++   }
++  },
+   "verification/first_campaign_code/improver/__init__.py": {
+    "class": "UNPROTECTED",
+    "why": "frozen copy of the first engine, kept byte for byte as evidence; it has no check, and adding one would change frozen evidence",
+diff --git a/governance/schemas/rsix.experiment_manifest.v1.schema.json b/governance/schemas/rsix.experiment_manifest.v1.schema.json
+new file mode 100644
+index 0000000..645e21e
+--- /dev/null
++++ b/governance/schemas/rsix.experiment_manifest.v1.schema.json
+@@ -0,0 +1,766 @@
++{
++ "$schema": "https://json-schema.org/draft/2020-12/schema",
++ "title": "rsix.experiment_manifest.v1",
++ "type": "object",
++ "additionalProperties": false,
++ "required": [
++  "campaign_id",
++  "configuration",
++  "experiment_id",
++  "kind",
++  "limits",
++  "measured",
++  "outcome",
++  "protocol",
++  "question",
++  "references",
++  "reported",
++  "run_id",
++  "schema",
++  "source"
++ ],
++ "properties": {
++  "schema": {
++   "const": "rsix.experiment_manifest.v1"
++  },
++  "experiment_id": {
++   "type": "string",
++   "minLength": 1,
++   "maxLength": 5000
++  },
++  "campaign_id": {
++   "type": "string",
++   "minLength": 1,
++   "maxLength": 5000
++  },
++  "run_id": {
++   "type": "string",
++   "minLength": 1,
++   "maxLength": 5000
++  },
++  "kind": {
++   "enum": [
++    "rehearsal",
++    "exploratory",
++    "confirmatory"
++   ]
++  },
++  "question": {
++   "type": "string",
++   "minLength": 1,
++   "maxLength": 5000
++  },
++  "source": {
++   "type": "object",
++   "additionalProperties": false,
++   "required": [
++    "commit",
++    "evaluator",
++    "repository",
++    "source_files_sha256",
++    "tree",
++    "worktree_clean"
++   ],
++   "properties": {
++    "repository": {
++     "type": "string",
++     "minLength": 1,
++     "maxLength": 5000
++    },
++    "commit": {
++     "type": "string",
++     "pattern": "^[0-9a-f]{40}$"
++    },
++    "tree": {
++     "type": "string",
++     "pattern": "^[0-9a-f]{40}$"
++    },
++    "worktree_clean": {
++     "const": true
++    },
++    "source_files_sha256": {
++     "type": "string",
++     "pattern": "^[0-9a-f]{64}$"
++    },
++    "evaluator": {
++     "type": "object",
++     "additionalProperties": false,
++     "required": [
++      "git_blob",
++      "path"
++     ],
++     "properties": {
++      "path": {
++       "const": "improver/evaluation_engine/evaluator.py"
++      },
++      "git_blob": {
++       "type": "string",
++       "pattern": "^[0-9a-f]{40}$"
++      }
++     }
++    }
++   }
++  },
++  "protocol": {
++   "type": "object",
++   "additionalProperties": false,
++   "required": [
++    "preregistration_sha256",
++    "sha256",
++    "version"
++   ],
++   "properties": {
++    "version": {
++     "type": "string",
++     "minLength": 1,
++     "maxLength": 5000
++    },
++    "sha256": {
++     "type": "string",
++     "pattern": "^[0-9a-f]{64}$"
++    },
++    "preregistration_sha256": {
++     "anyOf": [
++      {
++       "type": "string",
++       "pattern": "^[0-9a-f]{64}$"
++      },
++      {
++       "type": "object",
++       "additionalProperties": false,
++       "required": [
++        "unavailable"
++       ],
++       "properties": {
++        "unavailable": {
++         "type": "string",
++         "minLength": 1
++        }
++       }
++      }
++     ]
++    }
++   }
++  },
++  "configuration": {
++   "type": "object",
++   "additionalProperties": false,
++   "required": [
++    "arguments",
++    "program"
++   ],
++   "properties": {
++    "program": {
++     "type": "string",
++     "minLength": 1,
++     "maxLength": 5000
++    },
++    "arguments": {
++     "type": "array",
++     "items": {
++      "type": "string"
++     }
++    }
++   }
++  },
++  "limits": {
++   "type": "object",
++   "additionalProperties": false,
++   "required": [
++    "max_task_runs",
++    "max_wall_seconds"
++   ],
++   "properties": {
++    "max_task_runs": {
++     "type": "integer",
++     "minimum": 0
++    },
++    "max_wall_seconds": {
++     "type": "integer",
++     "minimum": 0
++    }
++   }
++  },
++  "outcome": {
++   "type": "object",
++   "additionalProperties": false,
++   "required": [
++    "evaluation_count",
++    "exit_code",
++    "state",
++    "stopped",
++    "wall_seconds",
++    "within_limits"
++   ],
++   "properties": {
++    "state": {
++     "enum": [
++      "COMPLETED",
++      "FAILED",
++      "INTERRUPTED",
++      "UNKNOWN"
++     ]
++    },
++    "exit_code": {
++     "anyOf": [
++      {
++       "type": "integer"
++      },
++      {
++       "type": "null"
++      }
++     ]
++    },
++    "stopped": {
++     "anyOf": [
++      {
++       "type": "string",
++       "minLength": 1,
++       "maxLength": 5000
++      },
++      {
++       "type": "null"
++      }
++     ]
++    },
++    "evaluation_count": {
++     "anyOf": [
++      {
++       "type": "integer",
++       "minimum": 0
++      },
++      {
++       "type": "object",
++       "additionalProperties": false,
++       "required": [
++        "unavailable"
++       ],
++       "properties": {
++        "unavailable": {
++         "type": "string",
++         "minLength": 1
++        }
++       }
++      }
++     ]
++    },
++    "within_limits": {
++     "anyOf": [
++      {
++       "type": "boolean"
++      },
++      {
++       "type": "null"
++      }
++     ]
++    },
++    "wall_seconds": {
++     "type": "integer",
++     "minimum": 0
++    }
++   }
++  },
++  "reported": {
++   "type": "object",
++   "additionalProperties": false,
++   "required": [
++    "candidate_count",
++    "candidate_id",
++    "confidence_interval",
++    "dataset_id",
++    "dataset_sha256",
++    "failure_count",
++    "generation_id",
++    "hyperparameters",
++    "parent_generation",
++    "random_seed",
++    "result",
++    "retry_count",
++    "search_configuration",
++    "statistical_analysis",
++    "train_evaluation_separation"
++   ],
++   "properties": {
++    "generation_id": {
++     "anyOf": [
++      {
++       "type": "string",
++       "minLength": 1,
++       "maxLength": 5000
++      },
++      {
++       "type": "object",
++       "additionalProperties": false,
++       "required": [
++        "unavailable"
++       ],
++       "properties": {
++        "unavailable": {
++         "type": "string",
++         "minLength": 1
++        }
++       }
++      }
++     ]
++    },
++    "parent_generation": {
++     "anyOf": [
++      {
++       "type": "string",
++       "minLength": 1,
++       "maxLength": 5000
++      },
++      {
++       "type": "object",
++       "additionalProperties": false,
++       "required": [
++        "unavailable"
++       ],
++       "properties": {
++        "unavailable": {
++         "type": "string",
++         "minLength": 1
++        }
++       }
++      }
++     ]
++    },
++    "candidate_id": {
++     "anyOf": [
++      {
++       "type": "string",
++       "minLength": 1,
++       "maxLength": 5000
++      },
++      {
++       "type": "object",
++       "additionalProperties": false,
++       "required": [
++        "unavailable"
++       ],
++       "properties": {
++        "unavailable": {
++         "type": "string",
++         "minLength": 1
++        }
++       }
++      }
++     ]
++    },
++    "dataset_id": {
++     "anyOf": [
++      {
++       "type": "string",
++       "minLength": 1,
++       "maxLength": 5000
++      },
++      {
++       "type": "object",
++       "additionalProperties": false,
++       "required": [
++        "unavailable"
++       ],
++       "properties": {
++        "unavailable": {
++         "type": "string",
++         "minLength": 1
++        }
++       }
++      }
++     ]
++    },
++    "dataset_sha256": {
++     "anyOf": [
++      {
++       "type": "string",
++       "pattern": "^[0-9a-f]{64}$"
++      },
++      {
++       "type": "object",
++       "additionalProperties": false,
++       "required": [
++        "unavailable"
++       ],
++       "properties": {
++        "unavailable": {
++         "type": "string",
++         "minLength": 1
++        }
++       }
++      }
++     ]
++    },
++    "train_evaluation_separation": {
++     "anyOf": [
++      {
++       "type": "string",
++       "minLength": 1,
++       "maxLength": 5000
++      },
++      {
++       "type": "object",
++       "additionalProperties": false,
++       "required": [
++        "unavailable"
++       ],
++       "properties": {
++        "unavailable": {
++         "type": "string",
++         "minLength": 1
++        }
++       }
++      }
++     ]
++    },
++    "random_seed": {
++     "anyOf": [
++      {
++       "anyOf": [
++        {
++         "type": "string",
++         "minLength": 1,
++         "maxLength": 5000
++        },
++        {
++         "type": "integer"
++        }
++       ]
++      },
++      {
++       "type": "object",
++       "additionalProperties": false,
++       "required": [
++        "unavailable"
++       ],
++       "properties": {
++        "unavailable": {
++         "type": "string",
++         "minLength": 1
++        }
++       }
++      }
++     ]
++    },
++    "hyperparameters": {
++     "anyOf": [
++      {
++       "type": "object",
++       "additionalProperties": {"title": "any value"}
++      },
++      {
++       "type": "object",
++       "additionalProperties": false,
++       "required": [
++        "unavailable"
++       ],
++       "properties": {
++        "unavailable": {
++         "type": "string",
++         "minLength": 1
++        }
++       }
++      }
++     ]
++    },
++    "search_configuration": {
++     "anyOf": [
++      {
++       "type": "object",
++       "additionalProperties": {"title": "any value"}
++      },
++      {
++       "type": "object",
++       "additionalProperties": false,
++       "required": [
++        "unavailable"
++       ],
++       "properties": {
++        "unavailable": {
++         "type": "string",
++         "minLength": 1
++        }
++       }
++      }
++     ]
++    },
++    "candidate_count": {
++     "anyOf": [
++      {
++       "type": "integer",
++       "minimum": 0
++      },
++      {
++       "type": "object",
++       "additionalProperties": false,
++       "required": [
++        "unavailable"
++       ],
++       "properties": {
++        "unavailable": {
++         "type": "string",
++         "minLength": 1
++        }
++       }
++      }
++     ]
++    },
++    "retry_count": {
++     "anyOf": [
++      {
++       "type": "integer",
++       "minimum": 0
++      },
++      {
++       "type": "object",
++       "additionalProperties": false,
++       "required": [
++        "unavailable"
++       ],
++       "properties": {
++        "unavailable": {
++         "type": "string",
++         "minLength": 1
++        }
++       }
++      }
++     ]
++    },
++    "failure_count": {
++     "anyOf": [
++      {
++       "type": "integer",
++       "minimum": 0
++      },
++      {
++       "type": "object",
++       "additionalProperties": false,
++       "required": [
++        "unavailable"
++       ],
++       "properties": {
++        "unavailable": {
++         "type": "string",
++         "minLength": 1
++        }
++       }
++      }
++     ]
++    },
++    "result": {
++     "anyOf": [
++      {
++       "type": "number"
++      },
++      {
++       "type": "object",
++       "additionalProperties": false,
++       "required": [
++        "unavailable"
++       ],
++       "properties": {
++        "unavailable": {
++         "type": "string",
++         "minLength": 1
++        }
++       }
++      }
++     ]
++    },
++    "confidence_interval": {
++     "anyOf": [
++      {
++       "type": "array",
++       "maxItems": 2,
++       "items": {
++        "type": "number"
++       }
++      },
++      {
++       "type": "object",
++       "additionalProperties": false,
++       "required": [
++        "unavailable"
++       ],
++       "properties": {
++        "unavailable": {
++         "type": "string",
++         "minLength": 1
++        }
++       }
++      }
++     ]
++    },
++    "statistical_analysis": {
++     "anyOf": [
++      {
++       "type": "string",
++       "minLength": 1,
++       "maxLength": 5000
++      },
++      {
++       "type": "object",
++       "additionalProperties": false,
++       "required": [
++        "unavailable"
++       ],
++       "properties": {
++        "unavailable": {
++         "type": "string",
++         "minLength": 1
++        }
++       }
++      }
++     ]
++    }
++   }
++  },
++  "measured": {
++   "type": "object",
++   "additionalProperties": false,
++   "required": [
++    "cpu_count",
++    "cpu_model",
++    "cpu_seconds",
++    "gpu_seconds",
++    "largest_process_bytes"
++   ],
++   "properties": {
++    "cpu_seconds": {
++     "anyOf": [
++      {
++       "type": "number",
++       "minimum": 0
++      },
++      {
++       "type": "object",
++       "additionalProperties": false,
++       "required": [
++        "unavailable"
++       ],
++       "properties": {
++        "unavailable": {
++         "type": "string",
++         "minLength": 1
++        }
++       }
++      }
++     ]
++    },
++    "largest_process_bytes": {
++     "anyOf": [
++      {
++       "type": "integer",
++       "minimum": 0
++      },
++      {
++       "type": "object",
++       "additionalProperties": false,
++       "required": [
++        "unavailable"
++       ],
++       "properties": {
++        "unavailable": {
++         "type": "string",
++         "minLength": 1
++        }
++       }
++      }
++     ]
++    },
++    "cpu_model": {
++     "anyOf": [
++      {
++       "type": "string",
++       "minLength": 1,
++       "maxLength": 5000
++      },
++      {
++       "type": "object",
++       "additionalProperties": false,
++       "required": [
++        "unavailable"
++       ],
++       "properties": {
++        "unavailable": {
++         "type": "string",
++         "minLength": 1
++        }
++       }
++      }
++     ]
++    },
++    "cpu_count": {
++     "anyOf": [
++      {
++       "type": "integer",
++       "minimum": 0
++      },
++      {
++       "type": "object",
++       "additionalProperties": false,
++       "required": [
++        "unavailable"
++       ],
++       "properties": {
++        "unavailable": {
++         "type": "string",
++         "minLength": 1
++        }
++       }
++      }
++     ]
++    },
++    "gpu_seconds": {
++     "anyOf": [
++      {
++       "type": "number",
++       "minimum": 0
++      },
++      {
++       "type": "object",
++       "additionalProperties": false,
++       "required": [
++        "unavailable"
++       ],
++       "properties": {
++        "unavailable": {
++         "type": "string",
++         "minLength": 1
++        }
++       }
++      }
++     ]
++    }
++   }
++  },
++  "references": {
++   "type": "object",
++   "additionalProperties": false,
++   "required": [
++    "authorization_id",
++    "authorization_sha256",
++    "receipt_sha256",
++    "written_files_sha256"
++   ],
++   "properties": {
++    "authorization_id": {
++     "type": "string",
++     "minLength": 1,
++     "maxLength": 5000
++    },
++    "authorization_sha256": {
++     "type": "string",
++     "pattern": "^[0-9a-f]{64}$"
++    },
++    "receipt_sha256": {
++     "type": "string",
++     "pattern": "^[0-9a-f]{64}$"
++    },
++    "written_files_sha256": {
++     "type": "string",
++     "pattern": "^[0-9a-f]{64}$"
++    }
++   }
++  }
++ }
++}
+diff --git a/improver/governance/campaign_gate.py b/improver/governance/campaign_gate.py
+index dea86b4..6e5be97 100644
+--- a/improver/governance/campaign_gate.py
++++ b/improver/governance/campaign_gate.py
+@@ -9,7 +9,7 @@ Outside its reach: whoever administers this machine, or runs code with the same
+ a witness on other machines help, and they show it afterwards; they do not prevent it.
+ """
+ from __future__ import annotations
+-import hashlib, json, math, os, re, secrets, shlex, shutil, signal, sqlite3, subprocess, sys, tempfile, time, uuid
++import hashlib, json, math, os, re, resource, secrets, shlex, shutil, signal, sqlite3, subprocess, sys, tempfile, time, uuid
+ from contextlib import contextmanager
+ from pathlib import Path
+ from . import permit as P
+@@ -134,11 +134,17 @@ def snapshot(commit, target: Path) -> dict:
+     need(set(found) == set(listed), "copy_incomplete"); return found
+ 
+ 
++def unguarded() -> list:
++    """The program files that calculate without asking for a permit: the two frozen copies of the first engine. The list is checked by scripts/check_execution_paths.py."""
++    try: return sorted(n for n, x in read((ROOT / "governance/execution_paths.json").read_bytes())["files"].items() if x["class"] == "UNPROTECTED")
++    except (OSError, KeyError, TypeError, AttributeError) as exc: raise NoPermit("list_of_execution_paths_unusable") from exc
++
++
+ # --- protocols: an append-only list of digests
+ def check_protocol(p) -> str:
+     fits_schema(p, schema("campaign_protocol"), "protocol"); name = p["target"]["entrypoint"]
+     need((p["kind"] == "confirmatory") == p["name"].startswith("confirm-"), "protocol_name_and_kind_disagree"); check_ceiling(p["compute_ceiling"], KINDS[p["kind"]])
+-    need(not name.startswith(NOT_CAMPAIGNS) and name in blobs("HEAD") and (ROOT / name).resolve() == ROOT.resolve() / name, "not_a_campaign_program")
++    need(not name.startswith(NOT_CAMPAIGNS) and name in blobs("HEAD") and (ROOT / name).resolve() == ROOT.resolve() / name, "not_a_campaign_program"); need(name not in unguarded(), "target_is_an_unguarded_engine_copy")
+     need(p["kind"] != "confirmatory" or name in trust()["confirmatory_programs"], "program_not_fit_for_a_confirmatory_campaign"); return digest(p)
+ 
+ 
+@@ -394,6 +400,12 @@ def make_receipt(token, execution, start_head, witness, started, state, code, st
+     return {**body, "receipt_hash": digest(body)}
+ 
+ 
++def _cpu() -> dict:
++    try: found = re.search(r"^model name\s*:\s*(.+)$", Path("/proc/cpuinfo").read_text(), re.M)
++    except OSError: found = None
++    return {"cpu_model": found[1].strip()} if found else {}
++
++
+ def _child(launcher):
+     """In the new process, before the program: die with the launcher."""
+     import ctypes
+@@ -402,17 +414,18 @@ def _child(launcher):
+ 
+ 
+ def run(folder, token, head=None):
+-    """Check, use up the token, run the approved program once, record the end. Returns (receipt, ledger head)."""
++    """Check, use up the token, run the approved program once, record the end. Returns (receipt, ledger head).
++    The private copy that runs is the approved commit without the unguarded engine copies: their work would not be counted. Their hashes stay in the token's file list."""
+     check_token(token, int(time.time())); need(token["action_type"] in KINDS.values(), "action_type_mismatch"); check_signature(token); b = token["binding"]
+     ledger = Ledger(folder, head); ledger.recover(); fits(token, folder, ledger)
+     if b["witness"]: checkpoint(ledger, token)                                  # an older copy of the ledger is refused here, before anything is used up
+     execution = f"exec-{token['campaign_id']}-{secrets.token_hex(8)}"; place = ledger.folder / "runs" / execution; repo = place / "repo"
+     try:
+-        files = snapshot(b["commit_sha"], repo); need(digest(files) == b["code_manifest_sha256"], "binding_mismatch:code_manifest_sha256"); (place / "meter").touch(mode=0o600); started, start_head = time.time(), ledger.start(token, execution)
++        files = snapshot(b["commit_sha"], repo); need(digest(files) == b["code_manifest_sha256"], "binding_mismatch:code_manifest_sha256"); without = unguarded(); [(repo / n).unlink(missing_ok=True) for n in without]; files = {n: h for n, h in files.items() if n not in without}; (place / "meter").touch(mode=0o600); started, start_head = time.time(), ledger.start(token, execution)
+     except BaseException:
+         if not any(r["execution_id"] == execution for r in ledger.runs()): shutil.rmtree(place, ignore_errors=True)      # nothing was used up and nothing ran
+         raise
+-    entry = code = why = None
++    entry = code = why = None; spent = resource.getrusage(resource.RUSAGE_CHILDREN)
+     try:
+         if b["witness"]: entry = checkpoint(ledger, token); ledger.witnessed(execution, entry)
+         env = {k: v for k, v in os.environ.items() if k in ("PATH", "HOME", "LANG", "LC_ALL", "TZ")} | {"RSIX_CAMPAIGN_LEDGER": str(ledger.folder), "RSIX_CAMPAIGN_RUN": execution, "TMPDIR": str(place)}; me = os.getpid()
+@@ -427,6 +440,7 @@ def run(folder, token, head=None):
+                 code = child.wait() if code is None else code
+     except (NoPermit, OSError, subprocess.SubprocessError) as exc:
+         why = f"not_started:{exc}"[:300]
++    now = resource.getrusage(resource.RUSAGE_CHILDREN); (place / "measured.json").write_bytes(canon({"cpu_seconds": round(now.ru_utime + now.ru_stime - spent.ru_utime - spent.ru_stime, 3), "largest_process_bytes": now.ru_maxrss * 1024, "cpu_count": os.cpu_count() or 0, **_cpu()}) + b"\n")
+     used = (place / "meter").stat().st_size; within = used <= b["compute_ceiling"]["max_task_runs"]; detail = {}
+     state = "INTERRUPTED" if why or (code is not None and code < 0) else "COMPLETED" if code == 0 and within else "FAILED"
+     try: detail = read((repo / "campaign_result.json").read_bytes())
+diff --git a/quick_verify.sh b/quick_verify.sh
+index 6773a1f..6e2c115 100755
+--- a/quick_verify.sh
++++ b/quick_verify.sh
+@@ -7,7 +7,7 @@ umask 077
+ #   bash quick_verify.sh                      asks GitHub for the current commit
+ #   bash quick_verify.sh --commit <full id>   uses an id you obtained elsewhere (--expected-commit is the same)
+ #   --expected-manifest-sha256 <hex>          also compares verification/SHA256SUMS.txt with a digest you obtained elsewhere
+-pin=7881f4fc3b60a9d44a68556302496581383cb02c51adcbceeed39a8d86ce7c90
++pin=f0d3f065ef250605f03bd85396d8a31a07971134e60b4b511961460b57fc6a47
+ args=(); while [ $# -gt 0 ]; do
+   if [ "$1" = --expected-manifest-sha256 ]; then pin=${2:-missing}; shift; [ $# -gt 0 ] && shift; else args+=("$1"); shift; fi
+ done
+diff --git a/research/mission_007/README.md b/research/mission_007/README.md
+new file mode 100644
+index 0000000..ab3eea5
+--- /dev/null
++++ b/research/mission_007/README.md
+@@ -0,0 +1,30 @@
++# Mission 007 and 008: every governed run gets a manifest, and no numbers come from copied engines
++
++**AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · SECOND-ORDER RSI: NOT ESTABLISHED · INDEPENDENT SCIENTIFIC REPLICATIONS: 0**
++
++26 December 2026. Builds on `research/mission_006`. The project's own tests, not checked by anyone outside. No new experiment was run.
++
++## What is new
++
++- **Manifest after each run.** `scripts/campaign_run.py` writes `experiment_manifest.json`: source, limits, counted evaluations, reported results, measured compute. A value nobody recorded is marked `unavailable`.
++- **It can be checked.** `verification/experiment_manifest.py` works the manifest out again from the signed evidence and compares every field, except `measured`.
++- **Each run gets a decision:** `REQUIRES_REVIEW`, `INVALID_EXPERIMENT` or `BLOCKED_AUTHORIZATION`. Never "accepted": this code has no signed adoption and cannot judge the controls.
++- **The two frozen engine copies are out of reach in a governed run.** They cannot be the target and are missing from the folder in which the program runs. Before this, an approved program could take numbers from them and still get a clean receipt.
++- **A run in which nothing was counted is no evidence.**
++
++## Check it
++
++```bash
++python3 -B -m pytest -q tests/authorization_v2/test_experiment_manifest.py   # 20 passed
++python3 -B scripts/check_execution_paths.py                                  # 144 program files, all listed
++bash quick_verify.sh --commit "$(git rev-parse HEAD)"                        # 4 of 4
++```
++
++## Still open
++
++- **Mixed numbers.** An approved program that has some work counted and invents the rest, or takes an old engine out of the Git history, gets `REQUIRES_REVIEW`. Only reading the program finds that.
++- **Outside the launcher** the two copies still calculate. They get no receipt.
++- **`reported` and `measured` can be wrong from the start.** Repeat the run to know.
++- **A frozen analysis plan has no place in protocol v2,** so equal compute and controls are judged by people.
++- **No campaign can start here:** nobody is listed as approver or witness.
++- The engine of PR 12 is on another branch and does not use this gate.
+diff --git a/scripts/campaign_run.py b/scripts/campaign_run.py
+index 5bbbc86..5285c34 100644
+--- a/scripts/campaign_run.py
++++ b/scripts/campaign_run.py
+@@ -3,7 +3,8 @@
+ 
+     campaign_run.py freeze  PROTOCOL.json          record the protocol; this is no permission
+     campaign_run.py request NAME --to REQUEST.json what the approver has to sign (scripts/sign_campaign.py, on the approver's machine)
+-    campaign_run.py run     TOKEN.json             check the token, use it up, run the approved commit once, write the receipt
++    campaign_run.py run     TOKEN.json             check the token, use it up, run the approved commit once, write the receipt, the
++                                                   manifest of the experiment and what the run may be used for
+     campaign_run.py recover | status               starts whose process is gone get the end UNKNOWN; list all runs
+     campaign_run.py revoke  AUTHORIZATION_ID       take an approval back before it is used
+     campaign_run.py export  --to FILE              ledger for verification/campaign_receipt_verifier.py
+@@ -18,6 +19,15 @@ sys.path[:] = [*sys.path[1:], str(Path(__file__).resolve().parents[1])]      # l
+ from improver.governance import campaign_gate as G
+ 
+ 
++def manifest(folder, receipt):
++    """Write experiment_manifest.json beside the receipt. (decision, reasons): what the run may be used for if the receipt also passes the independent verifier."""
++    from importlib import util
++    spec = util.spec_from_file_location("experiment_manifest", G.ROOT / "verification/experiment_manifest.py"); E = util.module_from_spec(spec); spec.loader.exec_module(E); place = Path(folder) / "runs" / receipt["execution_id"]; f = place / "repo/campaign_result.json"
++    try: m = E.derive(receipt, G.frozen(folder, receipt["campaign_id"])[0], G.ROOT, f.read_bytes() if f.is_file() and not f.is_symlink() else None, G.read((place / "measured.json").read_bytes()))
++    except (E.V.Bad, OSError, ValueError, TypeError, KeyError, AttributeError, G.NoPermit) as exc: return "INVALID_EXPERIMENT", [f"no manifest: {exc}"]
++    (place / "experiment_manifest.json").write_bytes(E.V.canon(m) + b"\n"); return E.decide(m, "PASS")
++
++
+ def main(argv=None):
+     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter); ap.add_argument("--ledger", type=Path, required=True); ap.add_argument("--head")
+     sub = ap.add_subparsers(dest="cmd", required=True)
+@@ -36,7 +46,7 @@ def main(argv=None):
+             print("ledger head:", r["binding"]["expected_ledger_head"])
+         elif a.cmd == "run":
+             receipt, head = G.run(a.ledger, G.read(Path(a.file).read_bytes()), a.head)
+-            print(json.dumps({"execution_id": receipt["execution_id"], **receipt["execution_accounting"], "receipt_hash": receipt["receipt_hash"]}, indent=1)); print("ledger head:", head)
++            print(json.dumps({"execution_id": receipt["execution_id"], **receipt["execution_accounting"], "receipt_hash": receipt["receipt_hash"]}, indent=1)); print("ledger head:", head); decision, why = manifest(a.ledger, receipt); print("decision, if the independent check agrees:", decision, json.dumps(why))
+             return 0 if receipt["execution_accounting"]["terminal_state"] == "COMPLETED" else 1
+         else:
+             ledger = G.Ledger(a.ledger, a.head)
+diff --git a/scripts/update_pins.py b/scripts/update_pins.py
+index 6b28887..7836b54 100644
+--- a/scripts/update_pins.py
++++ b/scripts/update_pins.py
+@@ -5,7 +5,7 @@ from pathlib import Path
+ ROOT = Path(__file__).resolve().parents[1]; sha = lambda n: hashlib.sha256((ROOT / n).read_bytes()).hexdigest()
+ SUMS, WIDE, PINS = "verification/SHA256SUMS.txt", "EVIDENCE_MANIFEST.sha256", ("quick_verify.sh", ".github/workflows/release-evidence.yml", ".github/workflows/stage20-36-2-authorization.yml", "verification/test_verify_release.py")
+ NEW = [*sorted(p.relative_to(ROOT).as_posix() for d in ("governance", "improver/governance") for p in (ROOT / d).rglob("*") if p.is_file() and "__pycache__" not in p.parts),
+-       *(f"scripts/{n}.py" for n in ("campaign_run", "campaign_witness", "check_execution_paths", "list_execution_paths", "sign_campaign", "test_the_tests", "update_allowed_checks", "update_pins")), "verification/campaign_receipt_verifier.py", "verification/name_invariance.py"]
++       *(f"scripts/{n}.py" for n in ("campaign_run", "campaign_witness", "check_execution_paths", "list_execution_paths", "sign_campaign", "test_the_tests", "update_allowed_checks", "update_pins")), "verification/campaign_receipt_verifier.py", "verification/experiment_manifest.py", "verification/name_invariance.py"]
+ 
+ 
+ def refresh(name, new=()):
+diff --git a/tests/authorization_v2/test_experiment_manifest.py b/tests/authorization_v2/test_experiment_manifest.py
+new file mode 100644
+index 0000000..f5532e6
+--- /dev/null
++++ b/tests/authorization_v2/test_experiment_manifest.py
+@@ -0,0 +1,91 @@
++"""The manifest of a run says only what its evidence says, and no run counts for more than its evidence allows."""
++import json, sys
++import pytest
++from .conftest import ROOT, commit, module, ok, put, sh
++S = json.loads((ROOT / "governance/schemas/rsix.experiment_manifest.v1.schema.json").read_text()); G = __import__("improver.governance.campaign_gate", fromlist=["x"])
++M = module("experiment_manifest", ROOT / "verification/experiment_manifest.py")
++TOLD = {"generation_id": "G6", "parent_generation": "G5", "candidate_id": "c1", "dataset_id": "probe", "dataset_sha256": "a" * 64, "train_evaluation_separation": "by name", "random_seed": 7, "hyperparameters": {"width": 0.1}, "search_configuration": {"arms": 2},
++        "candidate_count": 2, "retry_count": 0, "failure_count": 0, "result": 0.5, "confidence_interval": [0.4, 0.6], "statistical_analysis": "t interval"}
++
++
++def go(w, told=None, kind="exploratory", how="run", n=2, **more):
++    said = json.dumps({"verdict": "ok", **({"experiment": told} if told is not None else {})}); token = w.token(how, n, said, kind=kind, **more); r = w.run(token, env=w.wit); f = w.place() / "experiment_manifest.json"
++    return r, json.loads(f.read_text()) if f.exists() else None
++
++
++def check(w, manifest, **change):
++    place = w.place(); w.exported = getattr(w, "exported", None) or w.export(); kw = {"trust": w.trust, "repo": w.repo, "protocol": w.p, "export": w.exported, "files": place / "repo", "log": place / "output.txt", "witness_log": "".join(json.dumps(e) + "\n" for e in w.witness_log()), **change}
++    args = [x for k, v in kw.items() if v is not None for x in ("--" + k.replace("_", "-"), v if k in ("repo", "files", "log") else w.path(v))]; r = sh(sys.executable, "-I", "-B", ROOT / "verification/experiment_manifest.py", "check", w.path(manifest), kw.pop("receipt", None) or place / "receipt.json", *args, cwd=w.tmp); return r.returncode, json.loads(r.stdout)
++
++
++def leaves(x, at=()):
++    if isinstance(x, dict) and x:
++        for k, v in x.items(): yield from leaves(v, (*at, k))
++    else: yield at, x
++
++
++def test_the_real_runner_writes_a_manifest_that_can_be_checked(w, attack):
++    r, m = go(w, TOLD); assert r.returncode == 0 and "REQUIRES_REVIEW" in r.stdout, r.stdout + r.stderr; code, said = check(w, m); assert (code, said["result"], said["decision"]) == (0, "PASS", "REQUIRES_REVIEW"), said
++    assert m["outcome"]["evaluation_count"] == 2 and m["source"]["commit"] == w.commit and m["reported"] == TOLD and m["measured"]["cpu_seconds"] > 0 and m["measured"]["gpu_seconds"] == {"unavailable": "not measured"} and m["protocol"]["preregistration_sha256"] == {"unavailable": "not a confirmatory run"}
++    G.fits_schema(m, S); tried = 0
++    for path, value in leaves(m):
++        if path[0] == "measured": continue                      # not covered by the ledger, and the answer says so
++        other = value + 1 if type(value) in (int, float) else (not value) if type(value) is bool else "x" if value is None or isinstance(value, str) else [value]
++        code, said = check(w, put(path, other)(m)); tried += 1; attack("experiment manifest", f"changed: {'.'.join(path)}", "FAIL", said["reasons"]); assert (code, said["result"], said["decision"]) == (1, "FAIL", "INVALID_EXPERIMENT"), (path, said)
++    assert tried > 35
++    for name, bad in {"field removed": {k: v for k, v in m.items() if k != "limits"}, "field added": {**m, "approved": True}, "version": {**m, "schema": "rsix.experiment_manifest.v2"}, "list": [], "text": '{"schema": "rsix.experiment_manifest.v1", "schema": "x"}', "not a number": '{"schema": NaN}', "broken": "{"}.items():
++        if isinstance(bad, dict):
++            with pytest.raises(G.NoPermit): G.fits_schema(bad, S)
++        code, said = check(w, bad); attack("experiment manifest", name, "FAIL", said["reasons"]); assert (code, said["result"]) == (1, "FAIL"), name
++    for gone in ("trust", "export", "witness_log"):
++        code, said = check(w, m, **{gone: None}); attack("experiment manifest", f"missing: {gone}", "BLOCKED_AUTHORIZATION", said["decision"]); assert (code, said["result"], said["decision"]) == (2, "INDETERMINATE", "BLOCKED_AUTHORIZATION"), (gone, said)
++    for other in (None, b"{}"):
++        with pytest.raises(M.V.Bad, match="campaign_result_is_not_the_one"): M.derive(w.receipt(), w.p, w.repo, other, {})
++    f = w.place() / "repo/campaign_result.json"; f.write_text(f.read_text().replace("0.5", "0.9")); code, said = check(w, put(["reported", "result"], 0.9)(m)); attack("experiment manifest", "better result written afterwards", "FAIL", said["reasons"]); assert (code, said["decision"]) == (1, "INVALID_EXPERIMENT")
++
++
++@pytest.mark.parametrize("name,told", [("unknown field", {"approved": True}), ("text as number", {"result": "0.5"}), ("yes as number", {"candidate_count": True}), ("interval turned round", {"confidence_interval": [1, 0]}), ("short hash", {"dataset_sha256": "ab"}), ("no object", [1])])
++def test_wrong_reports_give_no_manifest(w, attack, name, told):
++    r, m = go(w, told, kind="rehearsal"); attack("experiment manifest", f"program reports: {name}", "no manifest", r.stdout); assert m is None and "INVALID_EXPERIMENT" in r.stdout and "no manifest" in r.stdout
++
++
++@pytest.mark.parametrize("kind,how,n,why", [("rehearsal", "run", 2, "a rehearsal is no evidence"), ("exploratory", "fail", 1, "not completed"), ("exploratory", "swallow", 12, "over the limit"), ("exploratory", "die", 1, "not completed")])
++def test_runs_that_are_no_evidence(w, attack, kind, how, n, why):
++    r, m = go(w, kind=kind, how=how, n=n); attack("experiment manifest", f"{kind}, {how}", "INVALID_EXPERIMENT", r.stdout); assert "INVALID_EXPERIMENT" in r.stdout and why in r.stdout, r.stdout; assert m["reported"]["result"] == {"unavailable": "not reported by the program"}
++    code, said = check(w, m); assert said["decision"] == "INVALID_EXPERIMENT" and why in " ".join(said["reasons"]), said
++
++
++def test_a_confirmatory_run_has_to_report_everything():
++    good = {"kind": "confirmatory", "outcome": {"state": "COMPLETED", "within_limits": True, "evaluation_count": 2}, "reported": dict(TOLD)}; assert M.decide(good, "PASS")[0] == "REQUIRES_REVIEW"
++    for k in M.CONFIRMATORY: assert M.decide(put(["reported", k], {"unavailable": "x"})(good), "PASS") == ("INVALID_EXPERIMENT", [f"not reported: {k}"])
++    assert M.decide(good, "FAIL")[0] == "INVALID_EXPERIMENT" and M.decide(good, "INDETERMINATE")[0] == "BLOCKED_AUTHORIZATION" and "ACCEPT" not in (ROOT / "verification/experiment_manifest.py").read_text().split('"""', 2)[2]
++    assert M.decide({**good, "outcome": {**good["outcome"], "evaluation_count": 0}}, "PASS")[0] == "INVALID_EXPERIMENT"
++
++
++COPIES = ("verification/first_campaign_code", "experiments/baseline_snapshot/code")
++LAUNDER = """import importlib.util, json, subprocess, sys
++from pathlib import Path
++root = Path(__file__).resolve().parents[2]; how, copy = sys.argv[1:3]; code = root / copy
++ASK = "import sys; sys.path.insert(0, %r)\\nfrom improver.evaluation_engine import evaluator as E\\nprint(E.evaluate_mechanism({'id': 'x', 'kind': 'param'}, E.make_task_suite('x', 'dev', 1), [1])['mean_quality'])" % str(code)
++if how == "import": exec(ASK)
++if how == "path": s = importlib.util.spec_from_file_location("E", code / "improver/evaluation_engine/evaluator.py"); m = importlib.util.module_from_spec(s); sys.modules["E"] = m; s.loader.exec_module(m); print(m.evaluate_mechanism({"id": "x", "kind": "param"}, m.make_task_suite("x", "dev", 1), [1])["mean_quality"])
++if how == "subprocess": print(subprocess.run([sys.executable, "-B", "-c", ASK], check=True, capture_output=True, text=True).stdout)
++if how == "made up": pass
++Path("campaign_result.json").write_text(json.dumps({"verdict": "better", "experiment": {"result": 0.9}}))
++"""
++
++
++@pytest.mark.parametrize("how,copy_", [(h, c) for h in ("import", "path", "subprocess") for c in COPIES] + [("made up", COPIES[0])])
++def test_an_approved_program_gets_no_numbers_from_an_engine_copy(w, attack, how, copy_):
++    """The program is committed, approved and started by the launcher. Only the copy of the engine that it reaches for is not there, or its work is not counted."""
++    (w.repo / "experiments/probe/launder.py").write_text(LAUNDER); w.commit = commit(w.repo); assert (w.repo / copy_ / "improver/evaluation_engine/evaluator.py").exists()
++    if how != "made up": assert float(ok(sh(sys.executable, "-B", "experiments/probe/launder.py", how, copy_, cwd=w.repo)).strip()) > 0; (w.repo / "campaign_result.json").unlink()      # outside the launcher the copies do calculate: a known limit
++    t = w.token(kind="rehearsal", target={"entrypoint": "experiments/probe/launder.py", "arguments": [how, copy_]}); r = w.run(t); attack("copied evaluator", f"approved program, {how}, {copy_}", "no evidence", r.stdout); assert "INVALID_EXPERIMENT" in r.stdout, r.stdout + r.stderr
++    if how == "made up": assert r.returncode == 0 and "no evaluation was counted" in r.stdout
++    else: assert r.returncode == 1 and w.receipt()["execution_accounting"]["terminal_state"] == "FAILED" and any(x in (w.place() / "output.txt").read_text() for x in ("ImportError: cannot import name 'evaluator'", "FileNotFoundError", "CalledProcessError"))
++    assert not [n for n, h in w.receipt()["outputs"]["files"].items() if h == "deleted"]
++
++
++def test_an_engine_copy_cannot_be_the_target(w, attack):
++    r = w.cli("freeze", w.path(w.protocol(target={"entrypoint": "experiments/baseline_snapshot/code/run_rsix.py", "arguments": ["run"]}))); attack("copied evaluator", "engine copy as target", "refused", r.stderr); assert r.returncode == 3 and "target_is_an_unguarded_engine_copy" in r.stderr
++    (w.repo / "governance/execution_paths.json").write_text("{}"); r = w.cli("freeze", w.path(w.protocol())); attack("copied evaluator", "list of execution paths emptied", "refused", r.stderr); assert r.returncode == 3 and "list_of_execution_paths_unusable" in r.stderr
+diff --git a/verification/SHA256SUMS.txt b/verification/SHA256SUMS.txt
+index 2b93c28..6e6a77a 100644
+--- a/verification/SHA256SUMS.txt
++++ b/verification/SHA256SUMS.txt
+@@ -384,23 +384,25 @@ e68757b90060903c6a14774588e9ae06d2f0cdc0f98884b96390f9df7593374c  verification/o
+ 93e8d569925688c38d6d1bdb1650376354952c052a5b1ae34bce621ebd481234  verification/reexecute.py
+ 5e2decc4549313102e95ca795e7bbd2bb1915a441e6aa3ae2dc20f62fa0130d5  verification/tamper_tests/tamper_test.py
+ f726a25275035314cf5a2ce322f25ac26c9b8fab2a11b4919a3eb973a4b50afa  verification/verify_release.py
+-bd65ce53f21389cd9a5c18c2b48d6b1fdbd5b1474c6fcde458daf86014681ae5  governance/allowed_checks.json
++137849566173c91ade0345aaf35909b04d661629f97f55b382abc7a108897c29  governance/allowed_checks.json
+ 9e4151c1e7885758610faba845fbfc9f13c4883388c23eba82cb28d7832b086d  governance/rename_cases.json
+ faf22a38341db072706717839639fbb5c71fd953a5f8f8c571b214a0277812f8  governance/schemas/rsix.campaign_authorization.v2.schema.json
+ e9d796af809208892119a9e225799fddc6ee23c375a2d7b3f4293a10d0d29202  governance/schemas/rsix.campaign_protocol.v2.schema.json
+ 030818c7acd193bbf017ebd582c1c156ae83b3a7d1d993ae6a0d10f842e31b5b  governance/schemas/rsix.campaign_receipt.v2.schema.json
+ ae95e8f844fc2ca55ba128120ca993fa2f99a820cbf28d5f73aac02ac14208f2  governance/trust.json
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  improver/governance/__init__.py
+-400f09b2a79c25b9b5849e7f54d8043d8400faac609bc36778f4e97777506f8c  improver/governance/campaign_gate.py
++2f338559e66575b4eb4a066a0daedf68e5805908495e9bd094a3ced15ec5c9f7  improver/governance/campaign_gate.py
+ 56dcce6e422ee947f7574ee179af1bc2b349ce02b152023429a0af411aa7df20  improver/governance/permit.py
+-fe2d96cc917d96b7eb75a9431c5445edaa51f15c67e2aa6b82a71d45ceba01d1  scripts/campaign_run.py
++ebca65d49d3ab1e7aee588dfc362f416dd0d0315f409efde7f9a12e567ca08c9  scripts/campaign_run.py
+ ac65d6ec8889affbf6501113fb1d8c4209f3517f4d8de0488f3b87fc07e4807d  scripts/campaign_witness.py
+ b5567a0fc0d1fa5a06bdb4b9cdb97c2aedf0958dd9c152bf96aef44fbcb2dfdb  scripts/sign_campaign.py
+ 63db47502dac0f7c37daa0e7d88a69b98eaf35c5ce0bb835ddb8c838ba1b1047  scripts/update_allowed_checks.py
+-66227cef1f8a0fba1e96b92308fabaf8c446cfd9bac848693616a60047234477  scripts/update_pins.py
++4138028f9c3486f430170ab91b1d11b6ab70f22c1ce258379174bd9221cd5c78  scripts/update_pins.py
+ 38e4976da3d47376b106351e295683be764d7f3759e701aac577afe59c96c670  verification/campaign_receipt_verifier.py
+ 32e92afc2c3886872d664e2b83844b77699d63c85ffc85a375e5f311a403922e  verification/name_invariance.py
+-101b7443cf295ca35fb842ab92aa492155b7f8b174111bbd3950ad3c709b5a5e  governance/execution_paths.json
++6fd93cb9ea32123c2e30f7802f92ed654587c6583eba79805ce6b694e080333a  governance/execution_paths.json
+ f44263866f8225542175b24afec5a3ed443317a55071f25bb61b4fadd991c088  scripts/check_execution_paths.py
+ f723fa8b08870373f5fdfe4256565e924f985d2a878fc609d1f92947ecbeb37f  scripts/list_execution_paths.py
+ 27f9ec3ea2460f01acd5cb6bfb75e127ca89c08c420cbd518ee50045273786e7  scripts/test_the_tests.py
++d9f38a9cbbaf59f7f32290e40308a4696f0f49b68a545d8e8aacdec58e60a4db  governance/schemas/rsix.experiment_manifest.v1.schema.json
++996add0b3292303b8f37c21cf274642c4dac63e7dc061c76f152b92628985177  verification/experiment_manifest.py
+diff --git a/verification/experiment_manifest.py b/verification/experiment_manifest.py
+new file mode 100644
+index 0000000..fc8af6d
+--- /dev/null
++++ b/verification/experiment_manifest.py
+@@ -0,0 +1,94 @@
++#!/usr/bin/env python3
++"""One manifest for every governed run, derived from its receipt, and what the run may be used for. Imports nothing from the engine.
++
++    experiment_manifest.py check MANIFEST.json RECEIPT.json --repo CLONE --protocol PROTOCOL.json --files FOLDER
++                                 [--trust TRUST.json] [--export LEDGER.json] [--log OUTPUT.txt] [--witness-log LOG.jsonl] [--witness-head HASH] [--commit SHA]
++Exit: 0 the manifest is right, 1 it contradicts the evidence, 2 evidence is missing. `decision` says what the run may be used for.
++
++scripts/campaign_run.py writes the manifest after each run. Nobody fills it in by hand: `check` first lets campaign_receipt_verifier.py check the receipt,
++then derives the manifest again from receipt, protocol, git and the files of the run, and compares every field.
++
++    source, permission, configuration, limits, outcome   from the receipt, whose hash is in the ledger
++    reported     what the program wrote into campaign_result.json under "experiment". The file cannot be changed later; it can be wrong from the start
++    measured     processor time and memory, noted by the launcher. Not in the ledger, so nobody can check them later
++A value that nobody recorded is {"unavailable": reason}. It is never guessed.
++
++Decisions. This program never says ACCEPT: no adoption with an own signature exists on this line, and comparing with controls needs a frozen analysis plan,
++which protocol v2 has no place for. So the best outcome is REQUIRES_REVIEW.
++    BLOCKED_AUTHORIZATION   permission or evidence of it is missing
++    INVALID_EXPERIMENT      contradiction, rehearsal, not completed, over the limit, nothing counted, or a confirmatory run that leaves out what it must report
++    REQUIRES_REVIEW         a valid run; `undecided` lists what people still have to settle
++"""
++import argparse, hashlib, importlib.util, json, math, subprocess, sys
++from pathlib import Path
++
++spec = importlib.util.spec_from_file_location("campaign_receipt_verifier", Path(__file__).resolve().with_name("campaign_receipt_verifier.py")); V = importlib.util.module_from_spec(spec); spec.loader.exec_module(V)
++SCHEMA, EVALUATOR = "rsix.experiment_manifest.v1", "improver/evaluation_engine/evaluator.py"
++text, count, anything = (lambda x: isinstance(x, str) and 0 < len(x) <= 2000), (lambda x: type(x) is int and x >= 0), (lambda x: isinstance(x, dict))
++number = lambda x: type(x) in (int, float) and math.isfinite(x)
++REPORTED = {"generation_id": text, "parent_generation": text, "candidate_id": text, "dataset_id": text, "dataset_sha256": lambda x: isinstance(x, str) and bool(V.HEX.fullmatch(x)), "train_evaluation_separation": text, "random_seed": lambda x: text(x) or type(x) is int,
++            "hyperparameters": anything, "search_configuration": anything, "candidate_count": count, "retry_count": count, "failure_count": count, "result": number, "confidence_interval": lambda x: isinstance(x, list) and len(x) == 2 and all(map(number, x)) and x[0] <= x[1], "statistical_analysis": text}
++CONFIRMATORY = ("generation_id", "candidate_id", "dataset_id", "dataset_sha256", "train_evaluation_separation", "random_seed", "candidate_count", "failure_count", "result", "confidence_interval", "statistical_analysis")
++MEASURED = {"cpu_seconds": lambda x: number(x) and x >= 0, "largest_process_bytes": count, "cpu_model": text, "cpu_count": count, "gpu_seconds": lambda x: number(x) and x >= 0}
++UNDECIDED = ["G7 equal compute of all arms", "G8 better than every mandatory control", "G9 no protected group loses", "G10 complete lineage", "G12 adoption signed by another person"]
++
++
++def values(given, kinds, why, name):
++    """Every field of `kinds`, checked, or marked as unavailable. An unknown or wrong field is an error, not a gap."""
++    V.need(isinstance(given, dict), f"{name}_is_no_object"); V.need(not set(given) - set(kinds), f"{name}_has_unknown_fields:{sorted(set(given) - set(kinds))}")
++    out = {}
++    for k, right in kinds.items():
++        x = given.get(k, {"unavailable": why})
++        V.need(x == {"unavailable": why} or right(x), f"{name}_wrong_value:{k}"); out[k] = x
++    return out
++
++
++def git(repo, *args):
++    r = subprocess.run(["git", "-C", str(repo), *args], capture_output=True, timeout=60); V.need(r.returncode == 0, f"git:{args[0]}"); return r.stdout
++
++
++def derive(receipt, protocol, repo, result, measured):
++    """`result`: bytes of campaign_result.json or None. `measured`: what the launcher noted."""
++    b, a = receipt["provenance"]["binding"], receipt["execution_accounting"]; V.need(V.sha(protocol) == b["protocol_sha256"], "another_protocol"); commit = b["commit_sha"]; told = {}
++    listed = receipt["outputs"]["files"].get("campaign_result.json"); V.need((result is None) == (listed in (None, "deleted")) and (result is None or hashlib.sha256(result).hexdigest() == listed), "campaign_result_is_not_the_one_in_the_receipt")
++    if result is not None:
++        told = V.parse(result, "campaign_result"); told = told.get("experiment", {}) if isinstance(told, dict) else {}
++    used, limit = a["task_runs"], b["compute_ceiling"]
++    return {"schema": SCHEMA, "experiment_id": protocol["name"], "campaign_id": receipt["campaign_id"], "run_id": receipt["execution_id"], "kind": protocol["kind"], "question": protocol["question"],
++            "source": {"repository": b["repository"], "commit": commit, "tree": git(repo, "rev-parse", f"{commit}^{{tree}}").decode().strip(), "worktree_clean": receipt["provenance"]["git_status_clean"], "source_files_sha256": b["code_manifest_sha256"],
++                       "evaluator": {"path": EVALUATOR, "git_blob": git(repo, "rev-parse", f"{commit}:{EVALUATOR}").decode().strip()}},
++            "protocol": {"version": protocol["schema"], "sha256": b["protocol_sha256"], "preregistration_sha256": b["protocol_sha256"] if protocol["kind"] == "confirmatory" else {"unavailable": "not a confirmatory run"}},
++            "configuration": {"program": b["target"]["entrypoint"], "arguments": b["target"]["arguments"]}, "limits": limit,
++            "outcome": {"state": a["terminal_state"], "exit_code": a["exit_code"], "stopped": a["stopped"], "evaluation_count": {"unavailable": "lost with the run"} if used is None else used, "within_limits": a["within_compute_ceiling"], "wall_seconds": a["finished_at_utc"] - a["started_at_utc"]},
++            "reported": values(told, REPORTED, "not reported by the program", "reported"), "measured": values(measured, MEASURED, "not measured", "measured"),
++            "references": {"authorization_id": receipt["authorization_ref"]["authorization_id"], "authorization_sha256": receipt["authorization_ref"]["payload_sha256"], "receipt_sha256": receipt["receipt_hash"], "written_files_sha256": V.sha(receipt["outputs"]["files"])}}
++
++
++def decide(m, verdict):
++    """(decision, reasons) from a manifest that fits its evidence, and the verdict of the receipt verifier."""
++    if verdict == "INDETERMINATE": return "BLOCKED_AUTHORIZATION", ["evidence of the permission is incomplete"]
++    gaps = [k for k in CONFIRMATORY if isinstance(m["reported"][k], dict) and "unavailable" in m["reported"][k]] if m["kind"] == "confirmatory" else []
++    bad = [why for wrong, why in ((verdict != "PASS", "the receipt does not hold"), (m["kind"] == "rehearsal", "a rehearsal is no evidence"), (m["outcome"]["state"] != "COMPLETED", "not completed"), (m["outcome"]["within_limits"] is not True, "over the limit or not counted"), (m["outcome"]["evaluation_count"] == 0, "no evaluation was counted, so any number in it came from outside the gate")) if wrong] + [f"not reported: {k}" for k in gaps]
++    return ("INVALID_EXPERIMENT", bad) if bad else ("REQUIRES_REVIEW", UNDECIDED)
++
++
++def main():
++    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter); ap.add_argument("what", choices=["check"]); ap.add_argument("manifest", type=Path); ap.add_argument("receipt", type=Path)
++    for o in ("trust", "repo", "protocol", "export", "files"): ap.add_argument(f"--{o}", type=Path, required=o in ("repo", "protocol", "files"))
++    for o in ("log", "witness-log", "witness-head", "commit"): ap.add_argument(f"--{o}")
++    a = ap.parse_args(); more = [x for o in ("trust", "repo", "protocol", "export", "files", "log", "witness_log", "witness_head", "commit") if getattr(a, o) is not None for x in (f"--{o.replace('_', '-')}", str(getattr(a, o)))]
++    r = subprocess.run([sys.executable, "-I", "-B", V.__spec__.origin, "receipt", str(a.receipt), *more], capture_output=True, text=True); out = {"result": "FAIL", "decision": "INVALID_EXPERIMENT", "reasons": []}
++    try:
++        told = json.loads(r.stdout) if r.returncode in (0, 1, 2) and r.stdout.strip() else {"result": "FAIL"}; verdict = told["result"]; V.need(verdict in ("PASS", "INDETERMINATE"), f"receipt:{told.get('why') or told.get('reason') or 'FAIL'}")
++        m = V.parse(a.manifest.read_bytes(), "manifest"); V.need(isinstance(m, dict) and m.get("schema") == SCHEMA, "unknown_manifest_version"); receipt, protocol = (V.parse(p.read_bytes(), n) for p, n in ((a.receipt, "receipt"), (a.protocol, "protocol")))
++        given = m.get("measured"); V.need(isinstance(given, dict), "measured_is_no_object"); f = a.files / "campaign_result.json"
++        right = derive(receipt, protocol, a.repo, f.read_bytes() if f.is_file() and not f.is_symlink() else None, {k: v for k, v in given.items() if v != {"unavailable": "not measured"}})
++        wrong = sorted(k for k in set(m) | set(right) if k not in m or k not in right or V.canon(m[k]) != V.canon(right[k])); V.need(not wrong, f"differs_from_the_evidence:{wrong}")
++        decision, reasons = decide(m, verdict); out = {"result": verdict, "decision": decision, "reasons" if decision != "REQUIRES_REVIEW" else "undecided": reasons, "not_shown": [*told.get("not_shown", []), "that `measured` and `reported` are true"]}
++    except (V.Bad, OSError, KeyError, TypeError, ValueError, AttributeError) as exc:
++        out["reasons"] = [str(exc) if isinstance(exc, V.Bad) else f"{type(exc).__name__}: {exc}"]
++    print(json.dumps(out, indent=1)); return {"PASS": 0, "INDETERMINATE": 2}.get(out["result"], 1)
++
++
++if __name__ == "__main__":
++    raise SystemExit(main())
+diff --git a/verification/test_verify_release.py b/verification/test_verify_release.py
+index 4fc4d47..8de139e 100644
+--- a/verification/test_verify_release.py
++++ b/verification/test_verify_release.py
+@@ -8,7 +8,7 @@ from verify_release import check_generation, load_json, parse_manifest, validate
+ 
+ 
+ ROOT = Path(__file__).resolve().parents[1]
+-MANIFEST_PIN = "7881f4fc3b60a9d44a68556302496581383cb02c51adcbceeed39a8d86ce7c90"
++MANIFEST_PIN = "f0d3f065ef250605f03bd85396d8a31a07971134e60b4b511961460b57fc6a47"
+ 
+ 
+ class VerifyReleaseTests(unittest.TestCase):

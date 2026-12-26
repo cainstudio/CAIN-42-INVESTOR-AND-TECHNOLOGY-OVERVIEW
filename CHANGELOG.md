@@ -6,6 +6,7 @@ Newest first. Verdicts are the auditor's; fixes are CAIN's own work and stay mar
 | What | Result |
 |---|---|
 | **[Mission 006: state of governed recursive self-improvement](evidence/mission-006-grsi-evolution/README.md)** | New analysis of stored runs, 12 kinds of attack, 42 stages. Second-order improvement: not shown. Two repairs are open as pull requests [15](https://github.com/cainstudio/cain-42-rsi-x/pull/15) and [16](https://github.com/cainstudio/cain-42-rsi-x/pull/16) |
+| **[Mission 008: a checkable manifest for every governed run](evidence/mission-008-manifest-enforcement/README.md)** | Gap found and closed: an approved program could take numbers from an old engine copy and still get a clean receipt. CAIN's own 140 attack tests pass. Open as pull request [18](https://github.com/cainstudio/cain-42-rsi-x/pull/18). No new experiment, no better improver shown |
 | Correction | The verifier patches of Mission 002, P0.1 and P0.3, refuse honest witness logs once a ledger holds a second campaign. They should not be merged. Their files stay unchanged |
 
 ## 25 December 2026

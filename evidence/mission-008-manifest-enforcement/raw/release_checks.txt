@@ -1,0 +1,10 @@
+{"ok": true, "manifest_sha256": "f0d3f065ef250605f03bd85396d8a31a07971134e60b4b511961460b57fc6a47", "verified_entries": 408, "verified_policy_generations": 11}
+OK
+PASS  pinned_release (172ms)
+PASS  offline_verifier (23465ms)
+PASS  tamper_test (24613ms)
+PASS  independent_recompute_protocol (514ms)
+summary: PASS=4 FAIL=0 NOT_RUN=0
+VERDICT=PASS (specific checks only; NOT scientific validation; NOT external replication)
+ "ok": true
+}

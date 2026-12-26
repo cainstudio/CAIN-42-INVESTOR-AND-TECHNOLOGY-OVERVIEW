@@ -1,0 +1,10 @@
+{
+ "commit": "eb091e36dd2da3eade474398b6df6d92541fbb93",
+ "approved program imports an engine copy": {
+  "state": "COMPLETED",
+  "task_runs_counted": 0,
+  "number_printed": "0.632964425377727",
+  "receipt_verifier": "PASS"
+ },
+ "engine copy as target": "accepted"
+}

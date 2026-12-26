@@ -1,0 +1,55 @@
+{
+ "schema": "cain42.public_claims.v1",
+ "date": "2026-12-26",
+ "status": {
+  "AGI": "NOT_ESTABLISHED",
+  "RSI": "EXPERIMENTAL",
+  "FULL_RSI": "NOT_ESTABLISHED",
+  "SECOND_ORDER_RSI": "NOT_ESTABLISHED",
+  "SUSTAINED_COMPOUNDING_RSI": "NOT_ESTABLISHED",
+  "LEVEL_E": "NOT_ESTABLISHED",
+  "UNIVERSAL_GOVERNANCE_ENFORCEMENT": "NOT_ESTABLISHED",
+  "INDEPENDENT_EXTERNAL_SCIENTIFIC_REPLICATIONS": 0
+ },
+ "claims": [
+  {
+   "claim_id": "M8-01",
+   "exact_wording": "The launcher writes a manifest after each governed run, and a separate program works it out again from the evidence.",
+   "category": "LOCALLY_TESTED",
+   "source_repository": "cainstudio/cain-42-rsi-x",
+   "source_commit": "c844efe12456120055f9aec10a0e6b32b1428d13",
+   "evidence_file": "raw/example_check.json",
+   "verification_command": "python3 -B -m pytest -q tests/authorization_v2/test_experiment_manifest.py",
+   "verification_result": "20 passed",
+   "limitations": "`reported` and `measured` can be wrong from the start"
+  },
+  {
+   "claim_id": "M8-02",
+   "exact_wording": "An approved program cannot import the two frozen engine copies in a governed run, and neither can be its target.",
+   "category": "LOCALLY_TESTED",
+   "source_repository": "cainstudio/cain-42-rsi-x",
+   "source_commit": "c844efe12456120055f9aec10a0e6b32b1428d13",
+   "evidence_file": "raw/attack_results.jsonl",
+   "verification_command": "python3 -B -m pytest -q tests/authorization_v2/test_experiment_manifest.py",
+   "verification_result": "3 ways to load them, each with both copies: refused",
+   "limitations": "It can still take an old engine out of the Git history. Outside the launcher the copies calculate"
+  },
+  {
+   "claim_id": "M8-03",
+   "exact_wording": "A run without a counted evaluation is not treated as evidence.",
+   "category": "LOCALLY_TESTED",
+   "source_repository": "cainstudio/cain-42-rsi-x",
+   "source_commit": "c844efe12456120055f9aec10a0e6b32b1428d13",
+   "evidence_file": "raw/attack_results.jsonl",
+   "verification_command": "python3 -B -m pytest -q tests/authorization_v2/test_experiment_manifest.py",
+   "verification_result": "passed",
+   "limitations": "A program with some counted work and invented numbers needs a human reader"
+  }
+ ],
+ "must_not_be_claimed": [
+  "Every way around the gate is closed",
+  "A new generation was accepted",
+  "The improver became better at improving",
+  "Checked by someone outside"
+ ]
+}

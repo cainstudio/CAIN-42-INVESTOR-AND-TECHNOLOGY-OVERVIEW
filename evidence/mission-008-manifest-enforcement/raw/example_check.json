@@ -1,0 +1,18 @@
+{
+ "result": "PASS",
+ "decision": "REQUIRES_REVIEW",
+ "undecided": [
+  "G7 equal compute of all arms",
+  "G8 better than every mandatory control",
+  "G9 no protected group loses",
+  "G10 complete lineage",
+  "G12 adoption signed by another person"
+ ],
+ "not_shown": [
+  "that the numbers are right",
+  "that approver and witness are other people or on other machines",
+  "that nothing else ran without a receipt",
+  "that the witness log was not cut at its end (--witness-head)",
+  "that `measured` and `reported` are true"
+ ]
+}

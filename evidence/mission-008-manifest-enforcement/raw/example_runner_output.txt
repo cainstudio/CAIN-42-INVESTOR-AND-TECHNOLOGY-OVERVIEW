@@ -1,0 +1,14 @@
+{
+ "execution_id": "exec-probe-1-d2a8c9f06d825436",
+ "started_at_utc": 1798249913,
+ "finished_at_utc": 1798249914,
+ "terminal_state": "COMPLETED",
+ "exit_code": 0,
+ "stopped": null,
+ "task_runs": 2,
+ "within_compute_ceiling": true,
+ "rename_delta": null,
+ "receipt_hash": "982bac701c21c1ccd67de25cb597028a5d45c2a58e3e5b1772f1f8cad770aa04"
+}
+ledger head: e1aec2f3323d9af4f3b92d611c6c68fcddc363fb219da33296a8e3f8ee005cf6
+decision, if the independent check agrees: REQUIRES_REVIEW ["G7 equal compute of all arms", "G8 better than every mandatory control", "G9 no protected group loses", "G10 complete lineage", "G12 adoption signed by another person"]

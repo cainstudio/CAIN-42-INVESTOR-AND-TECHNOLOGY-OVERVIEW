@@ -1,0 +1,8 @@
+noticed | copies stay in the run folder | 1 failed, 18 deselected in 2.09s
+noticed | engine copy allowed as target | 1 failed, 19 deselected in 1.09s
+noticed | zero counted work accepted | 1 failed, 18 deselected in 0.15s
+MISSED 0 | result file not compared with receipt | 1 passed, 19 deselected in 22.64s
+noticed | manifest fields not compared | 1 failed, 19 deselected in 3.33s
+noticed | rehearsal accepted | 1 failed, 16 deselected in 1.90s
+noticed | confirmatory gaps accepted | 1 failed, 19 deselected in 0.15s
+noticed | result file not compared with receipt | 1 failed, 19 deselected in 22.40s

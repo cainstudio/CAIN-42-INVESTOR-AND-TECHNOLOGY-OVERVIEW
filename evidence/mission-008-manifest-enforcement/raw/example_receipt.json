@@ -1,0 +1,81 @@
+{
+ "action_type": "RUN_DEV_CAMPAIGN",
+ "authorization_ref": {
+  "approver_identity": "owner",
+  "approver_key_sha256": "71e24ccaa092e568a3495bfc6237f6ff1d0f29f624c0e5b99a7d7786f4913e89",
+  "authorization_id": "auth-0f0e918ddabf429b9876bcc354915c77",
+  "payload_sha256": "73c97a84ea40e9586b9551c35fded91e89a6fbd9623cd64e53c5851bd869e617"
+ },
+ "campaign_id": "probe-1",
+ "epistemic_labels": {
+  "AGI": "NOT ESTABLISHED",
+  "FULL_RSI_X_LOOP": "NOT ESTABLISHED",
+  "INDEPENDENT_EXTERNAL_REPLICATIONS": 0,
+  "LEVEL_E": "NOT ESTABLISHED",
+  "RSI": "EXPERIMENTAL"
+ },
+ "execution_accounting": {
+  "exit_code": 0,
+  "finished_at_utc": 1798249914,
+  "rename_delta": null,
+  "started_at_utc": 1798249913,
+  "stopped": null,
+  "task_runs": 2,
+  "terminal_state": "COMPLETED",
+  "within_compute_ceiling": true
+ },
+ "execution_id": "exec-probe-1-d2a8c9f06d825436",
+ "outputs": {
+  "files": {
+   "campaign_result.json": "a6a5752698713a8dfc74baa915dc141ccebea5ff39992a21da0df79d93dd17d1",
+   "probe_result.txt": "a5c1cfe46c1574c6775c69f337463623bac3d5969650e9ec68ccba1311170701"
+  },
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "verdict": "ok"
+ },
+ "provenance": {
+  "binding": {
+   "code_manifest_sha256": "5ea8fe58717523f928ef4553b31c1b6832ca2fdd6d4cb8c4ec56d98ef9221033",
+   "commit_sha": "4f493a9392f65593730ce04a208f52030b7b922a",
+   "compute_ceiling": {
+    "max_task_runs": 10,
+    "max_wall_seconds": 60
+   },
+   "expected_ledger_head": "728f10be9edf3bb546725d309ffb2008693b61425d200581c176dfa3b9bbd348",
+   "ledger_id": "f1f3dae9716e4febb36dff56f0327a57",
+   "protocol_registry_head": "a09d72ccc727e84ac03e1f83eaacb8826d8654627f6f06af09f4ca451d06c838",
+   "protocol_sha256": "66678db62ad9630777ac31c2b248a3ff664025207ede92299e90e51df325dfb5",
+   "repository": "cainstudio/cain-42-rsi-x",
+   "require_clean_worktree": true,
+   "root_commit": "4d443f380f23ded0d206a48cffe9a691cac7385f",
+   "target": {
+    "arguments": [
+     "run",
+     "2",
+     "{\"verdict\": \"ok\", \"experiment\": {\"generation_id\": \"G6\", \"parent_generation\": \"G5\", \"candidate_id\": \"c1\", \"dataset_id\": \"probe\", \"dataset_sha256\": \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\", \"train_evaluation_separation\": \"by name\", \"random_seed\": 7, \"hyperparameters\": {\"width\": 0.1}, \"search_configuration\": {\"arms\": 2}, \"candidate_count\": 2, \"retry_count\": 0, \"failure_count\": 0, \"result\": 0.5, \"confidence_interval\": [0.4, 0.6], \"statistical_analysis\": \"t interval\"}}"
+    ],
+    "entrypoint": "experiments/probe/probe.py"
+   },
+   "witness": {
+    "identity": "witness",
+    "public_key_sha256": "ee0a531512b3832a059223e798f422698bec8562b4229039319b37355a896406"
+   }
+  },
+  "git_status_clean": true,
+  "ledger_head_after_start": "c46f547fa5c9fe89aa19319a6663b98ea7b6c809338e4c1b1c51c3ebf1990482",
+  "witness_on_another_host": "NOT VERIFIED",
+  "witness_start_entry": {
+   "head": "c46f547fa5c9fe89aa19319a6663b98ea7b6c809338e4c1b1c51c3ebf1990482",
+   "kind": "checkpoint",
+   "ledger_id": "f1f3dae9716e4febb36dff56f0327a57",
+   "number": 2,
+   "prev": "9328549593e7f467c88a9c8bc803efc346d8c2c10f6333977ad7881baf7cc793",
+   "seq": 2,
+   "signature": "fe35a287a18fa62d328e2c9a912565cd733cf87bc7aa8b45f4f074adcf37de04e5b808184639c0cbde142031df05a0beca71a7d7970dac75a43456351394e20c",
+   "time": 1798249913
+  }
+ },
+ "receipt_hash": "982bac701c21c1ccd67de25cb597028a5d45c2a58e3e5b1772f1f8cad770aa04",
+ "receipt_id": "rcpt-a99fe2465bc141e987c91b1bf05c6a64",
+ "schema": "rsix.campaign_receipt.v2"
+}

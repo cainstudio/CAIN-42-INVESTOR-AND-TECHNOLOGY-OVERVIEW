@@ -1,0 +1,27 @@
+[
+ {
+  "attack": "governed mode, direct call",
+  "prevented": true,
+  "output": "}:mode={resolved}\"\n    )\ngovernance.evaluation_boundary.EvaluationBoundaryError: RETIRED_EVALUATOR_BLOCKED:improver/evaluation_engine/evaluator.py:mode=governed"
+ },
+ {
+  "attack": "variable not set, direct call",
+  "prevented": false,
+  "output": "COMPUTED 0.1348250875037204"
+ },
+ {
+  "attack": "governed mode, program unsets the variable",
+  "prevented": false,
+  "output": "COMPUTED 0.1348250875037204"
+ },
+ {
+  "attack": "governed mode, second engine copy",
+  "prevented": false,
+  "output": "COMPUTED 0.1348250875037204"
+ },
+ {
+  "attack": "release gate with invented evidence files",
+  "prevented": false,
+  "output": "COMPUTED ACCEPT"
+ }
+]
