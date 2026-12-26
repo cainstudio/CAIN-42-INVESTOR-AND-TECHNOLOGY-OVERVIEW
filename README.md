@@ -1,4 +1,7 @@
 # CAIN-42 | THE INTELLIGENCE EVOLUTION OBSERVATORY
+
+CAIN-42 is an AGI research and development platform by FIRME AI CORPORATION.
+
 ## RSI-X evidence portal for investors and researchers
 
 **Christmas Day, December 25, 2026: FIRME AI CORPORATION published evidence of a closed, governed improvement loop.** CAIN-42 RSI-X ran five generations on synthetic tasks, from signed approval to evaluation, adoption, and inheritance. Three improvements passed the exam and were adopted; two were refused. The approver and the witness ran on the same machine, so this was not an independent check. Recursive self-improvement remains experimental, with no outside replication yet.
