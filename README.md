@@ -1,6 +1,6 @@
 # CAIN-42 | THE INTELLIGENCE EVOLUTION OBSERVATORY
 
-CAIN-42 is an AGI research and development platform by FIRME AI CORPORATION.
+CAIN-42 is an experimental research platform for governed recursive self-improvement, by FIRME AI Corporation.
 
 ## RSI-X evidence portal for investors and researchers
 
